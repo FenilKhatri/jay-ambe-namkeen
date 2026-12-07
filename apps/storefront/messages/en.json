@@ -1,0 +1,2104 @@
+{
+  "common": {
+    "skipToContent": "Skip to content",
+    "language": "Language"
+  },
+  "app": {
+    "auth": {
+      "forgotPassword": {
+        "page": {
+          "resetYourPassword": "Reset your <em0>password</em0>",
+          "enterTheEmailYouSigned": "Enter the email you signed up with and we’ll send you a secure link."
+        }
+      },
+      "layout": {
+        "brassBowlsOfFreshlyMade": "Brass bowls of freshly made Gujarati namkeen",
+        "sinceTheFirstBatch": "Since the first batch",
+        "everyPackIsFriedFresh": "Every pack is fried fresh, sealed the same day, and delivered with <em0>care</em0>."
+      },
+      "login": {
+        "page": {
+          "welcomeBack": "Welcome back",
+          "signInToYourPantry": "Sign in to <em0>your pantry</em0>",
+          "trackOrdersSaveFavouritesAnd": "Track orders, save favourites and check out faster.",
+          "newHereCreateAnAccount": "New here? <link0>Create an account</link0>"
+        }
+      },
+      "register": {
+        "page": {
+          "joinUs": "Join us",
+          "createYourAccount": "Create your <em0>account</em0>",
+          "saveAddressesReorderFavouritesAnd": "Save addresses, reorder favourites and follow every delivery.",
+          "alreadyHaveAnAccountSign": "Already have an account? <link0>Sign in</link0>"
+        }
+      },
+      "resetPassword": {
+        "page": {
+          "chooseANewPassword": "Choose a new <em0>password</em0>",
+          "pickSomethingYouHavenT": "Pick something you haven’t used here before."
+        }
+      },
+      "verifyEmail": {
+        "page": {
+          "confirmingYourEmail": "Confirming your <em0>email</em0>",
+          "oneMomentWhileWeConfirm": "One moment while we confirm your address."
+        }
+      }
+    },
+    "store": {
+      "account": {
+        "addresses": {
+          "page": {
+            "addressRemoved": "Address removed",
+            "couldNotRemove": "Could not remove",
+            "addressesJayAmbeNamkeen": "Addresses · Jay Ambe Namkeen",
+            "savedAddresses": "Saved <em0>addresses</em0>",
+            "addAddress": "Add address",
+            "noSavedAddresses": "No saved addresses",
+            "saveYourHomeOrOffice": "Save your home or office for faster checkout.",
+            "addAnAddress": "Add an address",
+            "editAddress": "Edit address",
+            "addressSaved": "Address saved",
+            "removeThisAddress": "Remove this address?",
+            "keep": "Keep",
+            "remove": "Remove"
+          },
+          "components": {
+            "addressCard": {
+              "default": "Default",
+              "outsideDeliveryArea": "Outside delivery area",
+              "near": "Near {landmark}",
+              "mapPinSaved": "Map pin saved",
+              "edit": "Edit",
+              "remove": "Remove"
+            }
+          }
+        },
+        "notifications": {
+          "page": {
+            "notifications": "Notifications"
+          }
+        },
+        "orders": {
+          "page": {
+            "ordersJayAmbeNamkeen": "Orders · Jay Ambe Namkeen",
+            "yourOrders": "Your <em0>orders</em0>",
+            "noOrdersYet": "No orders yet",
+            "whenYouPlaceAnOrder": "When you place an order it will appear here with live delivery updates.",
+            "pack": "{orderNumber} · {date} · {itemCount} pack{value}",
+            "loadOlderOrders": "Load older orders",
+            "startShopping": "Start shopping"
+          },
+          "orderId": {
+            "page": {
+              "orderNotFound": "Order not found",
+              "thisOrderDoesnTExist": "This order doesn’t exist or belongs to a different account.",
+              "jayAmbeNamkeen": "{orderNumber} · Jay Ambe Namkeen",
+              "thankYouYourOrderIs": "Thank you — your order is in!",
+              "weLlConfirmItShortly": "We’ll confirm it shortly. You’ll get live updates here and in your notifications. Pay on delivery by UPI/QR or cash.",
+              "allOrders": "← All orders",
+              "placed": "Placed {dateTime}",
+              "progress": "Progress",
+              "cancellationReason": "Cancellation reason: {cancelReason}",
+              "summary": "Summary",
+              "instructions": "Instructions",
+              "edit": "Edit",
+              "noSpecialInstructions": "No special instructions.",
+              "getHelpWithThisOrder": "Get help with this order",
+              "replacement": "Replacement",
+              "return": "Return",
+              "returnWindowOpenUntil": "Return window open until {dateTime}",
+              "cancelOrder": "Cancel order"
+            },
+            "components": {
+              "orderAddress": {
+                "deliveryAddress": "Delivery address",
+                "near": "<br0></br0>Near {landmark}",
+                "viewPinOnGoogleMaps": "View pin on Google Maps"
+              },
+              "orderFeedback": {
+                "howDidWeDo": "How did we do?",
+                "rate": "Rate"
+              },
+              "orderItems": {
+                "items": "Items",
+                "buyAgain": "Buy again",
+                "reviewProduct": "Review product",
+                "reviewed": "Reviewed",
+                "reorderAll": "Reorder all"
+              },
+              "orderPayment": {
+                "payment": "Payment",
+                "status": "Status",
+                "preferred": "Preferred",
+                "decideAtDelivery": "Decide at delivery",
+                "paidVia": "Paid via",
+                "received": "Received"
+              },
+              "orderReturns": {
+                "returnsReplacements": "Returns & replacements",
+                "ourResponse": "Our response: {resolutionNote}"
+              }
+            }
+          }
+        },
+        "page": {
+          "yourAccountJayAmbeNamkeen": "Your account · Jay Ambe Namkeen",
+          "yourAccount": "Your account",
+          "namaste": "Namaste,",
+          "pleaseConfirmYourEmailAddress": "Please confirm your email address (",
+          "verificationEmailSent": "Verification email sent",
+          "couldNotSend": "Could not send",
+          "resendLink": "Resend link",
+          "recentOrders": "Recent orders",
+          "allOrders": "All orders",
+          "noOrdersYetStartWith": "No orders yet. <link0>Start with our best sellers</link0>."
+        },
+        "support": {
+          "page": {
+            "supportJayAmbeNamkeen": "Support · Jay Ambe Namkeen",
+            "helpSupport": "Help & <em0>support</em0>",
+            "newRequest": "New request",
+            "noConversationsYet": "No conversations yet",
+            "questionsAboutAnOrderA": "Questions about an order, a delivery or a product? We’re here to help.",
+            "conversation": "Conversation",
+            "order": " · Order {orderNumber}",
+            "selectAConversationToRead": "Select a conversation to read and reply.",
+            "startAConversation": "Start a conversation"
+          },
+          "components": {
+            "newTicketDialog": {
+              "requestSent": "Request sent",
+              "ourTeamWillReplyHere": "Our team will reply here shortly.",
+              "notSent": "Not sent",
+              "contactSupport": "Contact support",
+              "weUsuallyReplyWithinA": "We usually reply within a few hours during working hours.",
+              "topic": "Topic",
+              "relatedOrder": "Related order",
+              "notAboutASpecificOrder": "Not about a specific order",
+              "subject": "Subject",
+              "message": "Message",
+              "cancel": "Cancel",
+              "send": "Send"
+            }
+          }
+        },
+        "components": {
+          "passwordCard": {
+            "passwordUpdated": "Password updated",
+            "otherDevicesHaveBeenSigned": "Other devices have been signed out.",
+            "passwordNotChanged": "Password not changed",
+            "changePassword": "Change password",
+            "setAPassword": "Set a password",
+            "youSignInWithGoogle": "You sign in with Google. Add a password to also sign in with your email.",
+            "currentPassword": "Current password",
+            "newPassword": "New password",
+            "confirmNewPassword": "Confirm new password",
+            "updatePassword": "Update password"
+          },
+          "profileCard": {
+            "profileUpdated": "Profile updated",
+            "profileNotUpdated": "Profile not updated",
+            "profile": "Profile",
+            "fullName": "Full name",
+            "mobile": "Mobile",
+            "whatsapp": "WhatsApp",
+            "email": "Email",
+            "contactSupportToChangeYour": "Contact support to change your email.",
+            "saveChanges": "Save changes"
+          }
+        }
+      },
+      "cart": {
+        "page": {
+          "breadcrumb": "Breadcrumb",
+          "home": "Home",
+          "cart": "Cart",
+          "yourCart": "Your <em0>cart</em0>"
+        }
+      },
+      "categories": {
+        "page": {
+          "noCategoriesYet": "No categories yet",
+          "ourPantryIsBeingStocked": "Our pantry is being stocked — please check back soon.",
+          "shopByCategory": "Shop by category",
+          "explore": "Explore"
+        },
+        "slug": {
+          "page": {
+            "home": "Home",
+            "shop": "Shop",
+            "inThisCollection": "{productCount} {value} in this collection"
+          }
+        }
+      },
+      "checkout": {
+        "page": {
+          "secureCheckout": "Secure checkout",
+          "almostThere": "Almost <em0>there</em0>",
+          "signInToCheckOut": "Sign in to check out"
+        }
+      },
+      "contact": {
+        "page": {
+          "callUs": "Call us",
+          "wePickUpDuringShop": "We pick up during shop hours",
+          "whatsapp": "WhatsApp",
+          "quickestForOrderQuestions": "Quickest for order questions",
+          "email": "Email",
+          "weReplyWithinADay": "We reply within a day",
+          "talkToARealPerson": "Talk to a <em0>real person</em0>",
+          "weReASmallFamily": "We’re a small family team. Call, WhatsApp or send a message — whichever is easiest for you.",
+          "alreadyOrdered": "Already ordered?",
+          "messageUsFromYourAccount": "Message us from your account so we can see your order details.",
+          "sendUsAMessage": "Send us a message",
+          "questionsBulkAndGiftingOrders": "Questions, bulk and gifting orders, or feedback on a batch.",
+          "home": "Home",
+          "contact": "Contact",
+          "hearFromYou": "hear from you",
+          "ordersBulkAndFestiveGifting": "Orders, bulk and festive gifting, or feedback on a batch — our team reads every message.",
+          "weDLoveToHear": "We’d love to <em>hear from you</em>",
+          "heroAlt": "Brass plate of bhakharwadi with spices"
+        },
+        "components": {
+          "contactFaqs": {
+            "goodToKnow": "Good to <em0>know</em0>",
+            "deliveryCostQ": "How much is delivery?",
+            "deliveryCostThreshold": "Delivery is free on orders of {threshold} or more. Smaller orders have a {charge} delivery charge.",
+            "deliveryCostFree": "Delivery is free on every order.",
+            "whereQ": "Where do you deliver?",
+            "whereDefault": "We deliver to selected PIN codes.",
+            "whereConfirm": "Enter your PIN code at checkout to confirm.",
+            "payQ": "How do I pay?",
+            "payA": "You pay when your order arrives — scan our UPI QR code or pay in cash. There is nothing to pay online.",
+            "wrongQ": "What if something is wrong with my order?",
+            "wrongA": "Open the order in your account within {hours} hours of delivery and request a {kind, select, replacement {replacement} other {return}}. We’ll take care of it.",
+            "wrongContact": "Contact us from your order page and our team will help."
+          }
+        }
+      },
+      "loading": {
+        "loading": "Loading"
+      },
+      "privacyPolicy": {
+        "page": {
+          "policies": "Policies",
+          "privacy": "Privacy",
+          "whatWeCollect": "What we collect",
+          "accountDetailsNameEmailMobile": "Account details: name, email, mobile and WhatsApp numbers.",
+          "deliveryDetailsSavedAddressesAnd": "Delivery details: saved addresses and, only if you choose to drop a pin or share your location, map coordinates.",
+          "orderHistoryReviewsFeedbackAnd": "Order history, reviews, feedback and support conversations.",
+          "howWeUseIt": "How we use it",
+          "toDeliverYourOrdersContact": "To deliver your orders, contact you about them, provide support and improve our products. Delivery coordinates are visible only to authorised store staff handling your order.",
+          "location": "Location",
+          "weNeverTrackYourLocation": "We never track your location. Your browser’s location is used only when you tap “Use my location” at checkout, after your browser asks for permission.",
+          "security": "Security",
+          "passwordsAreStoredAsStrong": "Passwords are stored as strong one-way hashes. Sessions use secure, HttpOnly cookies. Access to customer data by our staff is permission-controlled and logged.",
+          "yourChoices": "Your choices",
+          "youCanUpdateYourProfile": "You can update your profile and addresses at any time from your account, or contact us to request a copy or deletion of your data."
+        }
+      },
+      "products": {
+        "slug": {
+          "page": {
+            "breadcrumb": "Breadcrumb",
+            "home": "Home",
+            "shop": "Shop",
+            "bestSeller": "Best seller",
+            "featured": "Featured",
+            "review": "review",
+            "friedFreshInSmallBatches": "Fried fresh in small batches",
+            "sealedTheSameDay": "Sealed the same day",
+            "payOnDelivery": "Pay on delivery",
+            "fromTheSameShelf": "From the same shelf",
+            "youMayAlso": "You may also"
+          },
+          "productDetails": {
+            "readTheFullPolicy": "Read the full policy"
+          }
+        }
+      },
+      "returnPolicy": {
+        "page": {
+          "whenYouCanAsk": "When you can ask",
+          "requestsMustBeRaisedWithin": "Requests must be raised within {returnWindowHours} hours of delivery, from the order page in your account.",
+          "replacementsAreAvailable": "Replacements are available",
+          "replacementsAreCurrentlyNotOffered": "Replacements are currently not offered",
+          "returnsAreAvailable": "Returns are available",
+          "returnsAreCurrentlyNotOffered": "Returns are currently not offered",
+          "forDamagedItemsPleaseAttach": "For damaged items, please attach a clear photo of the pack.",
+          "eligibleReasons": "Eligible reasons",
+          "asFoodProductsOpenedPacks": "As food products, opened packs cannot be returned for change of mind.",
+          "howItWorks": "How it works",
+          "openTheOrderInYour": "Open the order in <link0>your account</link0>, choose “Return” or “Replacement”, select the items and tell us what went wrong. {storeName} will review the request and keep you updated through notifications. Payments collected on delivery are refunded the same way they were made once a return is completed.",
+          "policies": "Policies",
+          "returns": "Returns &"
+        }
+      },
+      "shippingPolicy": {
+        "page": {
+          "deliveryCharges": "Delivery charges",
+          "freeDeliveryOnOrdersOf": "Free delivery on orders of {paise} or more.",
+          "ordersBelowHaveADelivery": "Orders below {paise} have a delivery charge of {paise2}.",
+          "deliveryIsFreeOnEvery": "Delivery is free on every order.",
+          "theMinimumOrderValueIs": "The minimum order value is {paise}.",
+          "deliveryEligibilityIsCalculatedOn": "Delivery eligibility is calculated on your item subtotal after product discounts.",
+          "deliveryTime": "Delivery time",
+          "youLlReceiveLiveUpdates": "{estimatedDeliveryText}. You’ll receive live updates in your account as your order is confirmed, packed and sent out.",
+          "whereWeDeliver": "Where we deliver",
+          "ourDeliveryAreasAreBeing": "Our delivery areas are being set up. Enter your PIN code at checkout to check availability.",
+          "paymentOnDelivery": "Payment on delivery",
+          "payOurDeliveryTeamBy": "Pay our delivery team by UPI / QR or cash when your order arrives. See our <link0>return policy</link0> if anything isn’t right.",
+          "policies": "Policies",
+          "shipping": "Shipping"
+        }
+      },
+      "terms": {
+        "page": {
+          "policies": "Policies",
+          "termsOf": "Terms of",
+          "orders": "Orders",
+          "placingAnOrderIsAn": "Placing an order is an offer to buy. An order is accepted when we confirm it. Prices, delivery charges and availability are confirmed by our system at the moment you place the order.",
+          "deliveryArea": "Delivery area",
+          "weDeliverOnlyToPin": "We deliver only to PIN codes listed as serviceable at checkout. Delivery times are estimates.",
+          "payment": "Payment",
+          "paymentIsCollectedOnDelivery": "Payment is collected on delivery by UPI/QR or cash. An order is marked paid only after our team confirms receipt.",
+          "cancellations": "Cancellations",
+          "youCanCancelOnlineUntil": "You can cancel online until your order is being prepared. After that, please contact support.",
+          "reviews": "Reviews",
+          "productReviewsAreLimitedTo": "Product reviews are limited to verified purchases and may be moderated to keep them helpful and respectful."
+        }
+      },
+      "wishlist": {
+        "page": {
+          "nothingSavedYet": "Nothing saved yet",
+          "tapTheHeartOnAny": "Tap the heart on any product to keep it here for later.",
+          "wishlistJayAmbeNamkeen": "Wishlist · Jay Ambe Namkeen",
+          "yourWishlist": "Your <em0>wishlist</em0>",
+          "signInToSeeYour": "Sign in to see your wishlist",
+          "browseProducts": "Browse products"
+        }
+      }
+    },
+    "admin": {
+      "panel": {
+        "audit": {
+          "page": {
+            "when": "When",
+            "who": "Who",
+            "action": "Action",
+            "whatHappened": "What happened",
+            "audit": "Audit",
+            "aPermanentRecordOfSensitive": "A permanent record of sensitive changes — who did what, and when. Entries cannot be edited or deleted.",
+            "searchSummaryNameOrEmail": "Search summary, name or email"
+          }
+        },
+        "banners": {
+          "page": {
+            "uploadTheBannerImage": "Upload the banner image.",
+            "bannerSaved": "Banner saved",
+            "bannerDeleted": "Banner deleted",
+            "couldNotDelete": "Could not delete",
+            "hero": "Hero",
+            "theSlidesAtTheTop": "The slides at the top of the home page. Use wide photos with the subject on the right.",
+            "newBanner": "New banner",
+            "loading": "Loading…",
+            "noBannersYet": "No banners yet",
+            "addABannerToFill": "Add a banner to fill the home page hero.",
+            "deleteThisBanner": "Delete this banner?"
+          },
+          "components": {
+            "bannerCard": {
+              "order": "Order {sortOrder} → {ctaHref}",
+              "live": "Live",
+              "hidden": "Hidden",
+              "edit": "Edit",
+              "delete": "Delete"
+            },
+            "bannerDialog": {
+              "newBanner": "New banner",
+              "editBanner": "Edit banner",
+              "smallHeading": "Small heading",
+              "headline": "Headline",
+              "highlightedWords": "Highlighted words",
+              "shownInGoldItalics": "Shown in gold italics",
+              "sortOrder": "Sort order",
+              "description": "Description",
+              "bannerImageWide": "Banner image (wide)",
+              "mobileImageOptional": "Mobile image (optional)",
+              "buttonText": "Button text",
+              "buttonLink": "Button link",
+              "eGProducts": "e.g. /products",
+              "secondButtonText": "Second button text",
+              "secondButtonLink": "Second button link",
+              "showOnTheHomePage": "Show on the home page",
+              "cancel": "Cancel",
+              "saveBanner": "Save banner"
+            }
+          }
+        },
+        "campaigns": {
+          "page": {
+            "broadcastIsBeingSentTo": "Broadcast is being sent to every customer",
+            "broadcast": "Broadcast",
+            "type": "Type",
+            "delivered": "Delivered",
+            "read": "Read",
+            "status": "Status",
+            "sent": "Sent",
+            "customer": "Customer",
+            "sendAnAnnouncementOrOffer": "Send an announcement or offer to every customer's notification centre.",
+            "newBroadcast": "New broadcast",
+            "announcement": "Announcement",
+            "offer": "Offer",
+            "title": "Title",
+            "message": "Message",
+            "link": "Link",
+            "whereTheNotificationOpensE": "Where the notification opens, e.g. /products",
+            "sendToAllCustomers": "Send to all customers",
+            "thisReachesEveryActiveCustomer": "This reaches every active customer and cannot be recalled.",
+            "sentBroadcasts": "Sent broadcasts"
+          }
+        },
+        "categories": {
+          "page": {
+            "product": "Product",
+            "groupSnacksIntoShelvesCustomers": "Group snacks into shelves customers can browse.",
+            "newCategory": "New category"
+          },
+          "components": {
+            "categoryDialogs": {
+              "newCategory": "New category",
+              "editCategory": "Edit category",
+              "name": "Name",
+              "description": "Description",
+              "image": "Image",
+              "sortOrder": "Sort order",
+              "visibleInTheShop": "Visible in the shop",
+              "cancel": "Cancel",
+              "save": "Save",
+              "delete": "Delete “{value}”?",
+              "thisCategoryHasProductS": "This category has {productCount} product(s). Choose where to move them first.",
+              "moveProductsTo": "Move products to",
+              "chooseACategory": "Choose a category",
+              "thisCannotBeUndone": "This cannot be undone.",
+              "delete2": "Delete"
+            }
+          }
+        },
+        "coupons": {
+          "page": {
+            "couponSaved": "Coupon saved",
+            "couponDeleted": "Coupon deleted",
+            "couldNotDelete": "Could not delete",
+            "deleteCoupon": "Delete coupon {code}?",
+            "discount": "Discount",
+            "codesCustomersEnterInThe": "Codes customers enter in the cart. A coupon that has been used can be switched off but not deleted.",
+            "newCoupon": "New coupon"
+          },
+          "components": {
+            "couponDialog": {
+              "newCoupon": "New coupon",
+              "editCoupon": "Edit coupon",
+              "code": "Code",
+              "description": "Description",
+              "discountType": "Discount type",
+              "percentage": "Percentage",
+              "fixedAmount": "Fixed amount",
+              "percentOff": "Percent off",
+              "amountOff": "Amount off (₹)",
+              "maxDiscount": "Max discount (₹)",
+              "minimumOrder": "Minimum order (₹)",
+              "expiresOn": "Expires on",
+              "totalUses": "Total uses",
+              "blankUnlimited": "Blank = unlimited",
+              "usesPerCustomer": "Uses per customer",
+              "active": "Active",
+              "cancel": "Cancel",
+              "saveCoupon": "Save coupon"
+            }
+          }
+        },
+        "customers": {
+          "page": {
+            "customer": "Customer",
+            "phone": "Phone",
+            "orders": "Orders",
+            "paidSoFar": "Paid so far",
+            "joined": "Joined",
+            "lastSeen": "Last seen",
+            "never": "Never",
+            "status": "Status",
+            "your": "Your",
+            "everyoneWhoHasCreatedAn": "Everyone who has created an account.",
+            "nameEmailOrPhone": "Name, email or phone",
+            "everyone": "Everyone"
+          },
+          "id": {
+            "page": {
+              "customerNotFound": "Customer not found",
+              "accountReactivated": "Account reactivated",
+              "accountSuspended": "Account suspended",
+              "allCustomers": "All customers",
+              "customer": "Customer",
+              "reactivate": "Reactivate",
+              "suspend": "Suspend",
+              "orders": "Orders",
+              "paidSoFar": "Paid so far",
+              "awaitingPayment": "Awaiting payment",
+              "reactivateThisAccount": "Reactivate this account?",
+              "suspendThisAccount": "Suspend this account?",
+              "theyWillBeAbleTo": "They will be able to sign in and order again.",
+              "theyAreSignedOutImmediately": "They are signed out immediately and cannot sign in or order until reactivated.",
+              "reasonKeptInTheAudit": "Reason (kept in the audit log)",
+              "cancel": "Cancel"
+            },
+            "components": {
+              "customerPanels": {
+                "details": "Details",
+                "suspended": "Suspended: {suspendedReason}",
+                "supportConversations": "Support conversations",
+                "noConversations": "No conversations.",
+                "phone": "Phone",
+                "whatsapp": "WhatsApp",
+                "emailVerified": "Email verified",
+                "yes": "Yes",
+                "no": "No",
+                "googleSignIn": "Google sign-in",
+                "linked": "Linked",
+                "joined": "Joined",
+                "lastSeen": "Last seen",
+                "never": "Never",
+                "notifications": "Notifications",
+                "notificationsCount": "{total} ({unread} unread)"
+              }
+            }
+          }
+        },
+        "delivery": {
+          "page": {
+            "areaSaved": "Area saved",
+            "areaRemoved": "Area removed",
+            "couldNotRemove": "Could not remove",
+            "pinCode": "PIN code",
+            "locality": "Locality",
+            "city": "City",
+            "charge": "Charge",
+            "default": "Default",
+            "status": "Status",
+            "delivering": "Delivering",
+            "paused": "Paused",
+            "edit": "Edit {locality}",
+            "remove": "Remove {locality}",
+            "remove2": "Remove {locality} ({pincode})?",
+            "delivery": "Delivery",
+            "customersCanOnlyCheckOut": "Customers can only check out with an address in a PIN code listed here.",
+            "addArea": "Add area",
+            "serviceAreas": "Service areas",
+            "addDeliveryArea": "Add delivery area",
+            "editDeliveryArea": "Edit delivery area",
+            "chargeOverride": "Charge override (₹)",
+            "blankUsesTheDefaultDelivery": "Blank uses the default delivery charge",
+            "notes": "Notes",
+            "deliveringHere": "Delivering here",
+            "cancel": "Cancel",
+            "saveArea": "Save area"
+          },
+          "components": {
+            "deliverySettings": {
+              "deliverySettingsSaved": "Delivery settings saved",
+              "deliveryCharge": "Delivery charge",
+              "acceptDeliveryOrders": "Accept delivery orders",
+              "freeDeliveryFrom": "Free delivery from (₹)",
+              "n0AlwaysFree": "0 = always free",
+              "deliveryCharge2": "Delivery charge (₹)",
+              "minimumOrder": "Minimum order (₹)",
+              "deliveryTimeText": "Delivery time text",
+              "coverageNote": "Coverage note",
+              "saveDeliverySettings": "Save delivery settings"
+            }
+          }
+        },
+        "homepage": {
+          "page": {
+            "homePage": "Home page",
+            "chooseWhatAppearsOnThe": "Choose what appears on the home page, in what order, and the words used. Hero banners are under Banners.",
+            "loading": "Loading…"
+          },
+          "components": {
+            "sectionEditor": {
+              "saved": "{value} saved",
+              "visible": "Visible",
+              "hidden": "Hidden",
+              "showOnTheHomePage": "Show on the home page",
+              "position": "Position",
+              "lowerNumbersAppearHigher": "Lower numbers appear higher",
+              "smallHeading": "Small heading",
+              "title": "Title",
+              "highlightedWords": "Highlighted words",
+              "howManyToShow": "How many to show",
+              "subtitle": "Subtitle",
+              "buttonText": "Button text",
+              "buttonLink": "Button link",
+              "cards": "Cards",
+              "cardTitle": "Card title",
+              "cardText": "Card text",
+              "saveSection": "Save section"
+            }
+          }
+        },
+        "messages": {
+          "page": {
+            "contact": "Contact",
+            "enquiriesSentFromTheContact": "Enquiries sent from the Contact page, including people without an account.",
+            "all": "All",
+            "loading": "Loading…",
+            "noMessages": "No messages",
+            "newEnquiriesFromTheContact": "New enquiries from the Contact page show up here."
+          }
+        },
+        "orders": {
+          "page": {
+            "order": "Order",
+            "placed": "Placed",
+            "customer": "Customer",
+            "items": "Items",
+            "status": "Status",
+            "payment": "Payment",
+            "total": "Total",
+            "confirmPackAndDeliverThen": "Confirm, pack and deliver — then record the payment you collect.",
+            "orderNoNameOrPhone": "Order no., name or phone",
+            "allStatuses": "All statuses",
+            "anyPayment": "Any payment",
+            "unpaid": "Unpaid",
+            "paid": "Paid"
+          },
+          "id": {
+            "page": {
+              "orderNotFound": "Order not found",
+              "allOrders": "All orders",
+              "order": "Order",
+              "placed": "Placed {dateTime}",
+              "progress": "Progress",
+              "moveThisOrder": "Move this order",
+              "noteShownInHistory": "Note (shown in history)",
+              "cancelOrder": "Cancel order",
+              "mark": "Mark {value}"
+            },
+            "components": {
+              "orderPanels": {
+                "items": "Items",
+                "customerDelivery": "Customer & delivery",
+                "openMapPin": "Open map pin"
+              },
+              "paymentPanel": {
+                "payment": "Payment",
+                "method": "Method",
+                "received": "Received",
+                "reference": "Reference",
+                "confirmed": "Confirmed",
+                "customerPrefersRecordWhatYou": "Customer prefers: {value}. Record what you actually collected.",
+                "collectedBy": "Collected by",
+                "amountReceived": "Amount received (₹)",
+                "referenceUpiId": "Reference / UPI ID",
+                "enterTheAmountYouReceived": "Enter the amount you received.",
+                "confirmPaymentReceived": "Confirm payment received",
+                "paymentRecorded": "Payment recorded",
+                "decidingAtDelivery": "deciding at delivery"
+              }
+            }
+          }
+        },
+        "page": {
+          "order": "Order",
+          "customer": "Customer",
+          "status": "Status",
+          "payment": "Payment",
+          "total": "Total",
+          "storeAtAGlance": "Store at a glance",
+          "salesCollected": "Sales collected",
+          "bookedInTotal": "{money} booked in total",
+          "orders": "Orders",
+          "activeDelivered": "{pendingOrders} active, {deliveredOrders} delivered",
+          "awaitingPayment": "Awaiting payment",
+          "toCollect": "{money} to collect",
+          "customers": "Customers",
+          "signedUpSoFar": "Signed up so far",
+          "last14Days": "Last 14 days",
+          "recentOrders": "Recent orders",
+          "noOrdersYet": "No orders yet",
+          "goodMorning": "Good morning",
+          "goodAfternoon": "Good afternoon",
+          "goodEvening": "Good evening",
+          "viewAll": "View all"
+        },
+        "products": {
+          "new": {
+            "page": {
+              "new": "New",
+              "fillInTheBasicsAdd": "Fill in the basics, add at least one pack size, then publish."
+            }
+          },
+          "page": {
+            "your": "Your",
+            "addSnacksSetPackSizes": "Add snacks, set pack sizes and prices, and keep stock honest.",
+            "newProduct": "New product",
+            "searchProducts": "Search products",
+            "allCategories": "All categories",
+            "anyStatus": "Any status",
+            "lowStock": "Low stock",
+            "outOfStock": "Out of stock",
+            "productsAreArchivedRatherThan": "Products are archived rather than deleted so old orders and reviews stay intact. <link0>Manage categories</link0>"
+          },
+          "id": {
+            "page": {
+              "productNotFound": "Product not found",
+              "productRestoredHiddenUntilYou": "Product restored (hidden until you activate it)",
+              "productArchived": "Product archived",
+              "allProducts": "All products",
+              "edit": "Edit",
+              "products": "/products/{slug}",
+              "restore": "Restore",
+              "archive": "Archive"
+            }
+          }
+        },
+        "returns": {
+          "page": {
+            "request": "Request {status}",
+            "returns": "Returns &",
+            "reviewCustomerRequestsApproveOr": "Review customer requests, approve or decline, and put stock back when items are resellable.",
+            "all": "All",
+            "loading": "Loading…",
+            "noRequestsHere": "No requests here",
+            "returnAndReplacementRequestsAppear": "Return and replacement requests appear when customers raise them.",
+            "noteToTheCustomer": "Note to the customer",
+            "putTheItemsBackInto": "Put the items back into stock",
+            "onlyWhenThePacksAre": "Only when the packs are sealed and resellable.",
+            "decline": "Decline",
+            "approve": "Approve",
+            "markCompleted": "Mark completed"
+          },
+          "components": {
+            "returnRow": {
+              "customerPhoto": "Customer photo",
+              "resolution": "Resolution: {resolutionNote}",
+              "decide": "Decide",
+              "markComplete": "Mark complete"
+            }
+          }
+        },
+        "reviews": {
+          "page": {
+            "reviews": "Reviews &",
+            "approveProductReviewsBeforeThey": "Approve product reviews before they go live, and read order, seller and delivery feedback.",
+            "productReviews": "Product reviews",
+            "orderFeedback": "Order feedback"
+          },
+          "components": {
+            "feedback": {
+              "feedback": "{kind} feedback",
+              "all": "All",
+              "loading": "Loading…",
+              "noFeedbackYet": "No feedback yet"
+            },
+            "reviews": {
+              "review": "Review {status}",
+              "couldNotUpdate": "Could not update",
+              "searchReviews": "Search reviews",
+              "all": "All",
+              "loading": "Loading…",
+              "noReviewsHere": "No reviews here",
+              "newReviewsWaitHereFor": "New reviews wait here for your approval before they appear on the shop.",
+              "verifiedBuyer": "Verified buyer",
+              "approve": "Approve",
+              "reject": "Reject",
+              "showOnHomePage": "Show on home page"
+            }
+          }
+        },
+        "settings": {
+          "page": {
+            "store": "Store",
+            "yourNameContactDetailsAnd": "Your name, contact details and returns policy — shown across the storefront."
+          },
+          "components": {
+            "sections": {
+              "storeDetails": "Store details",
+              "storeName": "Store name",
+              "tagline": "Tagline",
+              "aboutTheStore": "About the store",
+              "announcementBar": "Announcement bar",
+              "shownAtTheTopOf": "Shown at the top of every page. Leave blank to hide.",
+              "logo": "Logo",
+              "favicon": "Favicon",
+              "searchTitle": "Search title",
+              "searchDescription": "Search description",
+              "saveStoreDetails": "Save store details",
+              "contactSocial": "Contact & social",
+              "phone": "Phone",
+              "n10DigitMobileNumber": "10-digit mobile number",
+              "whatsapp": "WhatsApp",
+              "email": "Email",
+              "supportHours": "Support hours",
+              "instagramLink": "Instagram link",
+              "facebookLink": "Facebook link",
+              "youtubeLink": "YouTube link",
+              "xLink": "X link",
+              "saveContactDetails": "Save contact details",
+              "returnsReplacements": "Returns & replacements",
+              "allowReturns": "Allow returns",
+              "allowReplacements": "Allow replacements",
+              "requireAPhotoForDamage": "Require a photo for damage claims",
+              "requestWindowHoursAfterDelivery": "Request window (hours after delivery)",
+              "policyNoteShownToCustomers": "Policy note shown to customers",
+              "savePolicy": "Save policy",
+              "storeDetailsSaved": "Store details saved",
+              "contactDetailsSaved": "Contact details saved",
+              "returnsPolicySaved": "Returns policy saved"
+            }
+          }
+        },
+        "support": {
+          "page": {
+            "conversation": "Conversation",
+            "customer": "Customer",
+            "topic": "Topic",
+            "priority": "Priority",
+            "status": "Status",
+            "assigned": "Assigned",
+            "unassigned": "Unassigned",
+            "updated": "Updated",
+            "conversationsStartedFromCustomerAccounts": "Conversations started from customer accounts. Replies arrive in their notification centre.",
+            "subjectTicketNoOrCustomer": "Subject, ticket no. or customer",
+            "all": "All",
+            "mine": "Mine"
+          },
+          "id": {
+            "page": {
+              "conversationNotFound": "Conversation not found",
+              "allConversations": "All conversations"
+            },
+            "components": {
+              "conversation": {
+                "conversation": "Conversation",
+                "attachment": "Attachment",
+                "replyToTheCustomer": "Reply to the customer",
+                "sendReply": "Send reply",
+                "replySent": "Reply sent"
+              },
+              "ticketSidebar": {
+                "handle": "Handle",
+                "status": "Status",
+                "priority": "Priority",
+                "assignedTo": "Assigned to",
+                "unassigned": "Unassigned",
+                "context": "Context",
+                "customer": "Customer",
+                "order": "Order",
+                "product": "Product",
+                "opened": "Opened",
+                "internalNotes": "Internal notes",
+                "onlyYourTeamSeesThese": "Only your team sees these.",
+                "addANote": "Add a note",
+                "saveNote": "Save note",
+                "statusUpdated": "Status updated",
+                "supportStatus": {
+                  "open": "Open",
+                  "pending": "Pending",
+                  "resolved": "Resolved",
+                  "closed": "Closed"
+                },
+                "priorityUpdated": "Priority updated",
+                "supportPriority": {
+                  "low": "Low",
+                  "normal": "Normal",
+                  "high": "High",
+                  "urgent": "Urgent"
+                },
+                "assignmentUpdated": "Assignment updated",
+                "noteAdded": "Note added"
+              }
+            }
+          }
+        },
+        "team": {
+          "page": {
+            "admins": "Admins &",
+            "decideWhoCanSignIn": "Decide who can sign in to this dashboard and what each person is allowed to do.",
+            "admins2": "Admins",
+            "roles": "Roles"
+          },
+          "components": {
+            "admins": {
+              "adminCreatedTheySetUp": "Admin created — they set up two-step sign-in on first login",
+              "adminUpdated": "Admin updated",
+              "couldNotUpdate": "Could not update",
+              "admin": "Admin",
+              "role": "Role",
+              "on": "On",
+              "notYet": "Not yet",
+              "lastSignIn": "Last sign-in",
+              "never": "Never",
+              "status": "Status",
+              "suspend": "Suspend",
+              "reactivate": "Reactivate",
+              "addAdmin": "Add admin",
+              "addAnAdmin": "Add an admin",
+              "name": "Name",
+              "email": "Email",
+              "temporaryPassword": "Temporary password",
+              "atLeast10CharactersWith": "At least 10 characters with letters and numbers. Share it securely.",
+              "chooseARole": "Choose a role",
+              "cancel": "Cancel",
+              "createAdmin": "Create admin"
+            },
+            "roles": {
+              "roleSaved": "Role saved",
+              "roleDeleted": "Role deleted",
+              "couldNotDelete": "Could not delete",
+              "newRole": "New role",
+              "builtInRole": "Built-in role",
+              "customRole": "Custom role",
+              "system": "System",
+              "permissionAdmin": "{length} permission{value} · {memberCount} admin{value2}",
+              "view": "View",
+              "edit": "Edit",
+              "deleteRole": "Delete role {name}?",
+              "delete": "Delete",
+              "role": "Role · {name}",
+              "roleName": "Role name",
+              "description": "Description",
+              "whatThisRoleCanDo": "What this role can do",
+              "close": "Close",
+              "cancel": "Cancel",
+              "saveRole": "Save role"
+            }
+          }
+        },
+        "components": {
+          "dashboardPanels": {
+            "bestSellers": "Best sellers",
+            "noSalesYet": "No sales yet",
+            "bestSellersAppearAfterThe": "Best sellers appear after the first orders.",
+            "sold": "{unitsSold} sold",
+            "lowStock": "Low stock",
+            "everyPackIsAboveIts": "Every pack is above its alert level.",
+            "left": "{stock} left",
+            "newCustomers": "New customers",
+            "noCustomersYet": "No customers yet.",
+            "allProducts": "All products"
+          },
+          "revenueChart": {
+            "ordersBookedPerDayFor": "Orders booked per day for the last 14 days",
+            "bookedCollectedOrders": "{date}: {money} booked, {money2} collected, {orders} orders",
+            "booked": "Booked",
+            "collected": "Collected"
+          }
+        }
+      },
+      "login": {
+        "page": {
+          "staffPortal": "Staff portal",
+          "runTheKitchenTheOrders": "Run the kitchen, the orders and the <em0>shop</em0> from one place.",
+          "admin": "Admin",
+          "signInToTheDashboard": "Sign in to the <em0>dashboard</em0>",
+          "twoStepVerificationIsRequired": "Two-step verification is required for admin accounts."
+        }
+      }
+    },
+    "error": {
+      "somethingWentWrong": "Something went wrong",
+      "aLittleHiccup": "A little <em0>hiccup</em0>",
+      "weCouldnTLoadThis": "We couldn’t load this page. Please try again — if it keeps happening, our team would love to hear about it.",
+      "tryAgain": "Try again",
+      "goHome": "Go home"
+    },
+    "notFound": {
+      "thisPageHasBeenSnacked": "This page has been <em0>snacked on</em0>",
+      "thePageYouReLooking": "The page you’re looking for doesn’t exist or has moved.",
+      "shopTheCollection": "Shop the collection",
+      "home": "Home",
+      "needHelpContactUs": "Need help? Contact us"
+    }
+  },
+  "components": {
+    "about": {
+      "aboutCta": {
+        "tasteTheTradition": "Taste the tradition",
+        "bringingTraditionToYourHome": "Bringing Tradition to Your Home",
+        "exploreOurDeliciousRangeOf": "Explore our delicious range of farsan and experience the authentic taste today!",
+        "shopNow": "Shop Now"
+      },
+      "aboutHero": {
+        "brassBowlsOfSevBhakharwadi": "Brass bowls of sev, bhakharwadi and wafers",
+        "aboutUs": "About Us",
+        "bringingTheTasteOfTradition": "Bringing the Taste of <em0>Tradition</em0> to <em1>Life</em1>",
+        "weArePassionateAboutCreating": "We are passionate about creating authentic, delicious and high-quality farsan, just like home.",
+        "ourStory": "Our Story"
+      },
+      "aboutStory": {
+        "brassBowlOfGujaratiMixture": "Brass bowl of Gujarati mixture with peanuts and cashews",
+        "ourStory": "Our Story",
+        "aLegacyOfTasteA": "A Legacy of Taste,<br0></br0><em1>A Promise of Quality</em1>",
+        "knowMore": "Know More"
+      },
+      "aboutValues": {
+        "ourValues": "Our Values",
+        "traditionQualityHappiness": "Tradition,<br0></br0>Quality & Happiness",
+        "weBelieveInKeepingOur": "We believe in keeping our traditions alive, maintaining uncompromising quality, and spreading happiness with every bite of our farsan."
+      },
+      "aboutWhy": {
+        "whyChooseUs": "Why choose us",
+        "theTasteYouTrust": "The Taste You Trust"
+      }
+    },
+    "account": {
+      "accountNav": {
+        "account": "Account",
+        "signedInAs": "Signed in as",
+        "signOut": "Sign out"
+      },
+      "googleButton": {
+        "continueWithGoogle": "Continue with Google",
+        "or": "or"
+      },
+      "loginForm": {
+        "setUpTwoStepVerification": "Set up two-step verification",
+        "addThisKeyToAn": "Add this key to an authenticator app (Google Authenticator, 1Password, Authy), then enter the 6-digit code.",
+        "openInAuthenticatorApp": "Open in authenticator app",
+        "enterThe6DigitCode": "Enter the 6-digit code from your authenticator app.",
+        "verificationCode": "Verification code",
+        "verifyAndSignIn": "Verify and sign in",
+        "email": "Email",
+        "password": "Password",
+        "forgotYourPassword": "Forgot your password?",
+        "signIn": "Sign in"
+      },
+      "orderActions": {
+        "orderCancelled": "Order cancelled",
+        "couldNotCancel": "Could not cancel",
+        "cancel": "Cancel {orderNumber}?",
+        "cancelledOrdersCanTBe": "Cancelled orders can’t be restored, but you can always order again.",
+        "reason": "Reason",
+        "orderedByMistakeNeedTo": "Ordered by mistake, need to change items…",
+        "keepOrder": "Keep order",
+        "cancelOrder": "Cancel order",
+        "instructionsUpdated": "Instructions updated",
+        "ourTeamHasBeenNotified": "Our team has been notified.",
+        "notUpdated": "Not updated",
+        "deliveryInstructions": "Delivery instructions",
+        "notesForOurTeam": "Notes for our team",
+        "close": "Close",
+        "save": "Save",
+        "thankYouForTheFeedback": "Thank you for the feedback",
+        "notSubmitted": "Not submitted",
+        "yourRating": "Your rating",
+        "comments": "Comments",
+        "cancel2": "Cancel",
+        "submit": "Submit"
+      },
+      "orderTimeline": {
+        "orderProgress": "Order progress"
+      },
+      "passwordForms": {
+        "theLinkExpiresIn30": "The link expires in 30 minutes. Check your spam folder if it doesn’t arrive.",
+        "email": "Email",
+        "sendResetLink": "Send reset link",
+        "thisResetLinkIsIncomplete": "This reset link is incomplete. <link0>Request a new one</link0>.",
+        "yourPasswordHasBeenChanged": "Your password has been changed and all devices have been signed out.",
+        "signIn": "Sign in",
+        "newPassword": "New password",
+        "atLeast10CharactersWith": "At least 10 characters, with letters and numbers.",
+        "confirmNewPassword": "Confirm new password",
+        "setNewPassword": "Set new password",
+        "verifying": "Verifying",
+        "thankYouYourEmailAddress": "Thank you — your email address is confirmed.",
+        "goToYourAccount": "Go to your account"
+      },
+      "registerForm": {
+        "fullName": "Full name",
+        "email": "Email",
+        "mobileNumber": "Mobile number",
+        "usedOnlyForDeliveryUpdates": "Used only for delivery updates.",
+        "password": "Password",
+        "atLeast10CharactersWith": "At least 10 characters, with letters and numbers.",
+        "confirmPassword": "Confirm password",
+        "createAccount": "Create account",
+        "byCreatingAnAccountYou": "By creating an account you agree to our <a0>terms</a0> and <a1>privacy policy</a1>."
+      },
+      "returnDialog": {
+        "uploadFailed": "Upload failed",
+        "requestSubmitted": "Request submitted",
+        "weLlReviewItAnd": "We’ll review it and update you shortly.",
+        "requestNotSubmitted": "Request not submitted",
+        "requestAReturn": "Request a return",
+        "requestAReplacement": "Request a replacement",
+        "selectTheAffectedItemsAnd": "Select the affected items and tell us what went wrong.",
+        "items": "Items",
+        "quantityOf": "Quantity of {name}",
+        "reason": "Reason",
+        "details": "Details",
+        "tellUsWhatHappenedAt": "Tell us what happened (at least 10 characters).",
+        "photosUpTo4": "Photos (up to 4)",
+        "attachedPhoto": "Attached photo",
+        "removePhoto": "Remove photo",
+        "uploading": "Uploading…",
+        "add": "Add",
+        "cancel": "Cancel",
+        "submitRequest": "Submit request"
+      },
+      "status": {
+        "payment": "Payment {value}"
+      }
+    },
+    "admin": {
+      "adminNav": {
+        "admin": "Admin",
+        "viewStorefront": "View storefront"
+      },
+      "adminShell": {
+        "staffOnly": "Staff only",
+        "thisAreaIsForThe": "This area is for the Jay Ambe Namkeen team. Sign in with an admin account.",
+        "goToAdminSignIn": "Go to admin sign in",
+        "closeMenu": "Close menu",
+        "openMenu": "Open menu",
+        "signOut": "Sign out"
+      },
+      "imageField": {
+        "removeImage": "Remove image",
+        "cover": "Cover",
+        "uploading": "Uploading",
+        "addImage": "Add image"
+      },
+      "kit": {
+        "confirm": {
+          "thisCannotBeUndone": "This cannot be undone.",
+          "cancel": "Cancel",
+          "delete": "Delete"
+        },
+        "list": {
+          "nothingHereYet": "Nothing here yet",
+          "pageOfTotal": "Page {page} of {totalPages} · {total} total",
+          "prev": "Prev",
+          "next": "Next",
+          "total": "{total} total"
+        }
+      },
+      "productForm": {
+        "productUpdated": "Product updated",
+        "productCreated": "Product created",
+        "basics": "Basics",
+        "productName": "Product name",
+        "shortDescription": "Short description",
+        "fullDescription": "Full description",
+        "category": "Category",
+        "chooseACategory": "Choose a category",
+        "details": "Details",
+        "ingredients": "Ingredients",
+        "separateWithCommas": "Separate with commas",
+        "highlights": "Highlights",
+        "onePerLine": "One per line",
+        "storage": "Storage",
+        "shelfLife": "Shelf life",
+        "tags": "Tags",
+        "separateWithCommasUsedBy": "Separate with commas — used by search",
+        "searchAppearance": "Search appearance",
+        "seoTitle": "SEO title",
+        "seoDescription": "SEO description",
+        "photos": "Photos",
+        "firstPhotoIsTheCover": "First photo is the cover",
+        "visibility": "Visibility",
+        "visibleInTheShop": "Visible in the shop",
+        "featured": "Featured",
+        "bestSeller": "Best seller",
+        "showOnHomepage": "Show on homepage",
+        "sortOrder": "Sort order",
+        "lowerNumbersAppearFirst": "Lower numbers appear first",
+        "saveChanges": "Save changes",
+        "createProduct": "Create product",
+        "cancel": "Cancel"
+      },
+      "productVariantsPanel": {
+        "packSizesStock": "Pack sizes & stock",
+        "packSize": "Pack size",
+        "unit": "Unit",
+        "price": "Price (₹)",
+        "salePrice": "Sale price (₹)",
+        "stock": "Stock",
+        "lowStockAlert": "Low-stock alert",
+        "active": "Active",
+        "removePack": "Remove pack",
+        "addPack": "Add pack",
+        "sku": "SKU"
+      }
+    },
+    "checkout": {
+      "addressFields": {
+        "fullName": "Full name",
+        "mobileNumber": "Mobile number",
+        "whatsappNumber": "WhatsApp number",
+        "houseFlatBuildingStreet": "House / flat, building, street",
+        "apartmentSocietyOptional": "Apartment, society (optional)",
+        "pinCode": "PIN code",
+        "checkingDelivery": "Checking delivery…",
+        "weDeliverHere": "We deliver here",
+        "sorryWeDonTDeliver": "Sorry, we don’t deliver to this PIN code yet.",
+        "areaLocality": "Area / locality",
+        "city": "City",
+        "state": "State",
+        "landmark": "Landmark"
+      },
+      "addressForm": {
+        "pleaseCheckTheHighlightedFields": "Please check the highlighted fields above.",
+        "saveAs": "Save as",
+        "deliveryPin": "Delivery pin",
+        "makeThisMyDefaultAddress": "Make this my default address",
+        "cancel": "Cancel"
+      },
+      "cartView": {
+        "packEach": "{packLabel} pack · {money} each",
+        "onlyAvailable": " Only {availableQuantity} available.",
+        "changeTo": "Change to {availableQuantity}",
+        "remove": "Remove",
+        "couponApplied": "Coupon applied",
+        "appliedYouSave": "applied · you save",
+        "couponCode": "Coupon code",
+        "enterCode": "Enter code",
+        "apply": "Apply",
+        "yourCartIsEmpty": "Your cart is empty",
+        "freshWafersAndNamkeenAre": "Fresh wafers and namkeen are a few taps away.",
+        "itemsInYourCart": "Items in your cart",
+        "continueShopping": "← Continue shopping",
+        "orderSummary": "Order summary",
+        "proceedToCheckout": "Proceed to checkout",
+        "pleaseResolveTheHighlightedItems": "Please resolve the highlighted items before checking out.",
+        "payOnDeliveryUpiQr": "Pay on delivery · UPI / QR or cash",
+        "startShopping": "Start shopping"
+      },
+      "checkoutSummary": {
+        "yourOrder": "Your order",
+        "needsAttentionInCart": "Needs attention in cart",
+        "placeOrder": "Place order · {money}",
+        "someItemsNeedAttentionReview": "Some items need attention. <link0>Review your cart</link0>.",
+        "finalPricesDeliveryChargeAnd": "Final prices, delivery charge and availability are confirmed by our system when you place the order."
+      },
+      "checkoutView": {
+        "yourCartIsEmpty": "Your cart is empty",
+        "addAFewFavouritesBefore": "Add a few favourites before checking out.",
+        "chooseADeliveryAddress": "Choose a delivery address.",
+        "orderNotPlaced": "Order not placed",
+        "deliveryAddress": "Delivery address",
+        "saveAndDeliverHere": "Save and deliver here",
+        "addressSaved": "Address saved",
+        "thisPinCodeIsOutside": "This PIN code is outside our delivery area, so it can’t be used for this order.",
+        "paymentOnDelivery": "Payment on delivery",
+        "thereSNothingToPay": "There’s nothing to pay now. You’ll pay our delivery partner when your order arrives — tell us what you prefer.",
+        "preferredPaymentMethod": "Preferred payment method",
+        "decideAtDelivery": "Decide at delivery",
+        "chooseWhenYourOrderArrives": "Choose when your order arrives",
+        "scanOurQrWithAny": "Scan our QR with any UPI app",
+        "payOurDeliveryTeamIn": "Pay our delivery team in cash",
+        "deliveryInstructions": "Delivery instructions",
+        "notesForOurTeam": "Notes for our team",
+        "eGPleaseCallBefore": "e.g. Please call before delivery. If 5 packs aren’t available, send 3.",
+        "shopNow": "Shop now"
+      },
+      "locationPicker": {
+        "deliveryLocation": "Delivery location",
+        "pinSetAt": "Pin set at {value}, {value2}",
+        "tapTheMapToDrop": "Tap the map to drop a pin at your door",
+        "useMyLocation": "Use my location",
+        "clear": "Clear",
+        "mapToChooseYourDelivery": "Map to choose your delivery location",
+        "thePinIsOptionalBut": "The pin is optional but helps our delivery team find you. It is only shared with our staff for this delivery.",
+        "geoUnavailable": "Location is not available in this browser.",
+        "geoDenied": "Location permission was declined. You can drop the pin on the map instead.",
+        "geoFailed": "We couldn’t get your location. Please drop the pin on the map."
+      },
+      "orderSummary": {
+        "itemsMrp": "Items (MRP)",
+        "productDiscounts": "Product discounts",
+        "subtotal": "Subtotal",
+        "coupon": "Coupon{value}",
+        "delivery": "Delivery",
+        "total": "Total",
+        "youVeUnlockedFreeDelivery": "You’ve unlocked free delivery.",
+        "add": "Add",
+        "moreForFreeDelivery": "more for free delivery",
+        "otherwise": "(otherwise {money})",
+        "progressToFreeDelivery": "Progress to free delivery"
+      },
+      "savedAddresses": {
+        "savedAddresses": "Saved addresses",
+        "mapPinSaved": "Map pin saved",
+        "outsideOurDeliveryArea": "Outside our delivery area",
+        "addANewAddress": "Add a new address"
+      },
+      "signInPrompt": {
+        "yourCartOrdersAndWishlist": "Your cart, orders and wishlist are saved to your account so they follow you across devices.",
+        "signIn": "Sign in",
+        "createAccount": "Create account",
+        "staffAccount": "Staff account",
+        "youReSignedInWith": "You’re signed in with a staff account. Shopping and customer pages are available to customer accounts only.",
+        "goToDashboard": "Go to dashboard"
+      }
+    },
+    "contact": {
+      "contactForm": {
+        "messageSent": "Message sent",
+        "thankYouForWritingTo": "Thank you for writing to us. Our team reads every message and will reply by email or phone, usually within a day.",
+        "sendAnotherMessage": "Send another message",
+        "yourName": "Your name",
+        "email": "Email",
+        "mobileNumber": "Mobile number",
+        "topic": "Topic",
+        "message": "Message",
+        "tellUsHowWeCan": "Tell us how we can help — order number, quantities for bulk orders, anything useful.",
+        "weOnlyUseYourDetails": "We only use your details to reply to this message.",
+        "sendMessage": "Send message"
+      }
+    },
+    "home": {
+      "categoryArches": {
+        "shopByCategory": "Shop by category"
+      },
+      "heroBanners": {
+        "featured": "Featured",
+        "carousel": "carousel"
+      },
+      "heroCarousel": {
+        "featured": "Featured"
+      },
+      "heroControls": {
+        "showSlideOf": "Show slide {value} of {count}",
+        "previousSlide": "Previous slide",
+        "nextSlide": "Next slide"
+      },
+      "heroSlide": {
+        "of": "{value} of {count}"
+      },
+      "sections": {
+        "categories": {
+          "categories": "Categories",
+          "carousel": "carousel"
+        },
+        "categoryArch": {
+          "explore": "Explore"
+        },
+        "categoryControls": {
+          "previousCategory": "Previous category",
+          "show": "Show {name}",
+          "nextCategory": "Next category"
+        },
+        "cta": {
+          "aLittleSomethingSpecial": "A little something special"
+        },
+        "howItWorks": {
+          "theProcess": "The process",
+          "fromBrowsingToYourDoorstep": "From browsing to your doorstep, ordering takes just a few steps.",
+          "browseProducts": "Browse products"
+        },
+        "products": {
+          "viewAllProducts": "View all products"
+        },
+        "reviewLetter": {
+          "outOf5Stars": "{rating} out of 5 stars",
+          "verifiedPurchase": "Verified purchase",
+          "customer": "Customer"
+        },
+        "reviews": {
+          "previousReview": "Previous review",
+          "nextReview": "Next review",
+          "of": "{value} of {total}"
+        },
+        "story": {
+          "brassBowlOfNamkeenBefore": "Brass bowl of namkeen before a sandstone temple",
+          "ourStory": "Our Story",
+          "aLegacyOfTasteA": "A Legacy of Taste,<br0></br0>A Promise of <em1>Quality</em1>",
+          "knowMore": "Know More"
+        },
+        "whyChooseUs": {
+          "whyChooseUs": "Why choose us"
+        }
+      }
+    },
+    "layout": {
+      "announcementBar": {
+        "freeDeliveryOnOrdersAbove": "Free Delivery on Orders Above {paise}",
+        "freeDeliveryOnEveryOrder": "Free Delivery on Every Order",
+        "authenticGujaratiTaste": "Authentic Gujarati Taste",
+        "callWhatsapp91": "Call / WhatsApp: +91"
+      },
+      "footerBrand": {
+        "facebook": "Facebook",
+        "instagram": "Instagram",
+        "youtube": "YouTube",
+        "followOurJourney": "FOLLOW OUR JOURNEY",
+        "socialMedia": "Social media"
+      },
+      "footerContact": {
+        "letSConnect": "Let's Connect",
+        "haveAQuestionWeD": "Have a question? We'd love to hear from you.",
+        "callUs": "Call us",
+        "whatsapp": "WhatsApp",
+        "email": "Email",
+        "location": "Location"
+      },
+      "headerActions": {
+        "searchProducts": "Search products",
+        "wishlist": "Wishlist",
+        "savedItems": "saved items",
+        "notifications": "Notifications{value}",
+        "yourAccount": "Your account",
+        "signIn": "Sign in",
+        "cart": "Cart{value}",
+        "itemsInCart": "items in cart"
+      },
+      "headerNav": {
+        "primary": "Primary",
+        "shop": "Shop",
+        "categories": "Categories"
+      },
+      "header": {
+        "openMenu": "Open menu"
+      },
+      "legalPage": {
+        "lastUpdated": "Last updated {updated}"
+      },
+      "logo": {
+        "home": "{name} — home"
+      },
+      "mobileMenu": {
+        "mobile": "Mobile",
+        "categories": "Categories",
+        "account": "Account",
+        "signIn": "Sign in",
+        "wishlist": "Wishlist {value}",
+        "orders": "Orders",
+        "notifications": "Notifications {value}",
+        "about": "About",
+        "contact": "Contact"
+      },
+      "newsletterForm": {
+        "youReSubscribedWatchYour": "You’re subscribed. Watch your inbox for our next fresh batch.",
+        "emailAddress": "Email address",
+        "enterYourEmailAddress": "Enter your email address",
+        "subscribe": "Subscribe"
+      },
+      "newsletterSection": {
+        "stayConnected": "Stay connected",
+        "aLittleInspirationDelivered": "A little inspiration, delivered.",
+        "aNoteFromUs": "A NOTE FROM US",
+        "beautifulThingsDeserveToBe": "Beautiful things deserve to be shared.",
+        "theArtOfEverydayLiving": "THE ART OF EVERYDAY LIVING",
+        "aLittleMoreInspiration": "A little more<br0></br0><em1>inspiration.</em1>",
+        "getTheLatestCollectionsThoughtful": "Get the latest collections, thoughtful updates and special offers delivered straight to your inbox.",
+        "somethingLovelyIsOnIts": "SOMETHING LOVELY IS ON ITS WAY",
+        "theNewsletter": "THE NEWSLETTER",
+        "stayInTheKnow": "Stay in the know.",
+        "freshUpdatesExclusiveOffersAnd": "Fresh updates, exclusive offers and a little something special.",
+        "thoughtfulUpdatesOnlyNoUnnecessary": "Thoughtful updates only. No unnecessary clutter in your inbox."
+      },
+      "pageHero": {
+        "breadcrumb": "Breadcrumb",
+        "freeDeliveryAbove": "Free delivery above {paise}",
+        "freeDelivery": "Free delivery",
+        "payOnDelivery": "Pay on delivery",
+        "friedFreshInSmallBatches": "Fried fresh in small batches"
+      },
+      "searchBrowse": {
+        "recentSearches": "Recent searches",
+        "browseCategories": "Browse categories"
+      },
+      "searchDialog": {
+        "searchProducts": "Search products",
+        "searchBananaWafersBhakharwadiNamkeen": "Search banana wafers, bhakharwadi, namkeen…",
+        "searching": "Searching",
+        "closeSearch": "Close search",
+        "in": "In {name}",
+        "matchingProducts": "Matching products",
+        "noMatchesFor": "No matches for “{term}”",
+        "tryAShorterWordOr": "Try a shorter word, or browse a category above.",
+        "toMove": "to move",
+        "toOpen": "to open",
+        "viewAllResultsFor": "View all results for “{term}”",
+        "browseAllProducts": "Browse all products"
+      },
+      "searchResultItem": {
+        "packSizes": " · {length} pack sizes",
+        "from": "from ",
+        "soldOut": "Sold out"
+      },
+      "siteChrome": {
+        "chatWithUsOnWhatsapp": "Chat with us on WhatsApp"
+      },
+      "siteFooter": {
+        "moreThanJustAStore": "MORE THAN JUST A STORE",
+        "rootedInTraditionMadeFor": "Rooted in tradition,<br0></br0><em1>made for today.</em1>",
+        "discoverThoughtfulCreationsTimelessTraditions": "Discover thoughtful creations, timeless traditions and beautiful details that make everyday moments more meaningful.",
+        "explore": "Explore",
+        "home": "Home",
+        "shopAll": "Shop All",
+        "categories": "Categories",
+        "ourStory": "Our Story",
+        "contact": "Contact",
+        "information": "Information",
+        "privacyPolicy": "Privacy Policy",
+        "termsConditions": "Terms & Conditions",
+        "returnPolicy": "Return Policy",
+        "shippingPolicy": "Shipping Policy",
+        "trackAnOrder": "Track an Order",
+        "allRightsReserved": "© {value} {storeName}. All rights reserved.",
+        "madeWith": "Made with",
+        "inGujarat": "in Gujarat",
+        "backToTop": "Back to top",
+        "love": "love"
+      }
+    },
+    "notifications": {
+      "notificationCenter": {
+        "filterNotifications": "Filter notifications",
+        "searchNotifications": "Search notifications",
+        "allTypes": "All types",
+        "selected": "{size} selected",
+        "selectAll": "Select all",
+        "markRead": "Mark read",
+        "markUnread": "Mark unread",
+        "star": "Star",
+        "unstar": "Unstar",
+        "delete": "Delete",
+        "markAllAsRead": "Mark all as read",
+        "youReAllCaughtUp": "You’re all caught up",
+        "noMatchingNotifications": "No matching notifications",
+        "orderUpdatesRepliesAndAnnouncements": "Order updates, replies and announcements will appear here.",
+        "select": "Select {title}",
+        "unread": "(unread)",
+        "markAsUnread": "Mark as unread",
+        "markAsRead": "Mark as read",
+        "deleteNotification": "Delete notification",
+        "loadMore": "Load more"
+      }
+    },
+    "product": {
+      "cartControl": {
+        "currentlySoldOut": "Currently sold out",
+        "addToCart": "Add to Cart",
+        "quantityOf": "Quantity of {label} {packLabel}"
+      },
+      "categoryRail": {
+        "categories": "Categories",
+        "allProducts": "All products"
+      },
+      "filterPanel": {
+        "search": "Search",
+        "searchProducts": "Search products",
+        "nameOrIngredient": "Name or ingredient",
+        "price": "Price",
+        "minimumPrice": "Minimum price",
+        "maximumPrice": "Maximum price",
+        "min": "Min",
+        "apply": "Apply",
+        "packSize": "Pack size",
+        "customerRating": "Customer rating",
+        "minimumRating": "Minimum rating",
+        "anyRating": "Any rating",
+        "n4Above": "4★ & above",
+        "n3Above": "3★ & above",
+        "availability": "Availability",
+        "inStockOnly": "In stock only"
+      },
+      "gallery": {
+        "productImages": "Product images",
+        "showImage": "Show image {value}",
+        "openFullScreenImage": "Open full-screen image",
+        "previousImage": "Previous image",
+        "nextImage": "Next image",
+        "images": "{name} images",
+        "close": "Close"
+      },
+      "productBrowser": {
+        "filters": "Filters",
+        "refine": "Refine",
+        "clearAll": "Clear all",
+        "filters2": "Filters{value}",
+        "product": "product",
+        "removeFilter": "Remove filter",
+        "sort": "Sort:",
+        "nothingMatchesJustYet": "Nothing matches just yet",
+        "tryADifferentSearchOr": "Try a different search, or clear a filter to see more of the pantry.",
+        "clearFilters": "Clear filters",
+        "loadingMoreProducts": "Loading more products",
+        "couldnTLoadMoreRetry": "Couldn’t load more — retry",
+        "thatSTheWholePantry": "That’s the whole pantry.",
+        "refineProducts": "Refine products",
+        "showResults": "Show results"
+      },
+      "productCardBuy": {
+        "regularPrice": "Regular price",
+        "currentlySoldOut": "Currently sold out",
+        "inCart": "{label} in cart",
+        "addToCart": "Add to Cart"
+      },
+      "productCardMedia": {
+        "soldOut": "Sold out",
+        "bestSeller": "Best Seller",
+        "off": "{saving}% off"
+      },
+      "productCard": {
+        "review": "({compactCount} review{value})",
+        "packSizeFor": "Pack size for {name}",
+        "onlyLeft": "Only {availableQuantity} left"
+      },
+      "purchasePanel": {
+        "thisProductIsCurrentlyUnavailable": "This product is currently unavailable.",
+        "linkCopied": "Link copied",
+        "inclusiveOfAllTaxesPer": "Inclusive of all taxes · per {packLabel} pack",
+        "chooseAPackSize": "Choose a pack size",
+        "soldOut": "Sold out",
+        "outOfStockCheckBack": "Out of stock — check back soon.",
+        "onlyPacksLeft": "Only {availableQuantity} packs left",
+        "inStockPackedFresh": "In stock, packed fresh",
+        "inYourCart": "In your cart",
+        "buyNow": "Buy Now",
+        "quantity": "Quantity",
+        "addToCart": "Add to Cart{value}",
+        "freeDeliveryOnOrdersOf": "<strong0>Free delivery</strong0> on orders of {paise} or more. Below that, a {paise2} delivery charge applies.",
+        "freeDeliveryOnEveryOrder": "Free delivery on every order.",
+        "payByUpiQrOr": "{estimatedDeliveryText}. Pay by UPI/QR or cash on delivery.",
+        "shareThisProduct": "Share this product"
+      },
+      "reportProduct": {
+        "thanksForLettingUsKnow": "Thanks for letting us know",
+        "ourTeamWillLookInto": "Our team will look into it. You can follow up under Account → Support.",
+        "reportNotSent": "Report not sent",
+        "reportAProblemWithThis": "Report a problem with this product",
+        "reportAProduct": "Report a product",
+        "subject": "Subject",
+        "eGWrongLabelQuality": "e.g. Wrong label, quality concern",
+        "whatSWrong": "What’s wrong?",
+        "cancel": "Cancel",
+        "sendReport": "Send report"
+      },
+      "reviews": {
+        "youHaveAlreadyReviewedThis": "You have already reviewed this product",
+        "reviewsAreForVerifiedPurchases": "Reviews are for verified purchases",
+        "youCanReviewThisProduct": "You can review this product once an order containing it has been delivered.",
+        "couldNotStartAReview": "Could not start a review",
+        "thankYouForYourReview": "Thank you for your review",
+        "itWillAppearHereOnce": "It will appear here once our team has approved it.",
+        "reviewNotSubmitted": "Review not submitted",
+        "customerReviews": "Customer reviews",
+        "noReviewsYet": "No reviews yet",
+        "writeAReview": "Write a review",
+        "onlyCustomersWhoHaveReceived": "Only customers who have received this product can review it.",
+        "beTheFirstToShare": "Be the first to share how you enjoyed it.",
+        "verifiedPurchase": "· Verified purchase",
+        "showMoreReviews": "Show more reviews",
+        "reviewThisProduct": "Review this product",
+        "yourReviewHelpsOtherSnack": "Your review helps other snack lovers choose well.",
+        "yourRating": "Your rating",
+        "title": "Title",
+        "yourReview": "Your review",
+        "freshnessTasteCrunchPackaging": "Freshness, taste, crunch, packaging…",
+        "cancel": "Cancel",
+        "submitReview": "Submit review",
+        "linkedToYourDeliveredOrder": "Linked to your delivered order. <link0>View order</link0>"
+      },
+      "skeletons": {
+        "loadingProducts": "Loading products"
+      },
+      "wishlistButton": {
+        "removeFromWishlist": "Remove {label} from wishlist",
+        "saveToWishlist": "Save {label} to wishlist"
+      }
+    },
+    "shop": {
+      "shopCounter": {
+        "freeDeliveryAbove": "Free delivery above {paise}",
+        "freeDelivery": "Free delivery",
+        "payOnDelivery": "Pay on delivery",
+        "friedFreshInSmallBatches": "Fried fresh in small batches",
+        "categories": "Categories",
+        "all": "All",
+        "allSnacks": "All snacks",
+        "everyFamily": "Every family"
+      },
+      "shopExperience": {
+        "products": "Products",
+        "product": "{length}{value} product{value2}",
+        "appliedFilters": "Applied filters",
+        "removeFilter": "Remove filter",
+        "clearAll": "Clear all",
+        "nothingMatchesJustYet": "Nothing matches just yet",
+        "tryADifferentSearchOr": "Try a different search, or clear a filter to see more of the counter.",
+        "clearFilters": "Clear filters",
+        "loadingMoreProducts": "Loading more products",
+        "couldnTLoadMoreRetry": "Couldn’t load more — retry",
+        "thatSEverythingOnThe": "That’s everything on the counter.",
+        "sortAndFilter": "Sort and filter",
+        "showResults": "Show results",
+        "resultsFor": "Results for “{q}”",
+        "allSnacks": "All snacks"
+      },
+      "shopFilters": {
+        "sortBy": "Sort by",
+        "sortProducts": "Sort products",
+        "packSize": "Pack size",
+        "price": "Price",
+        "minimumPrice": "Minimum price",
+        "maximumPrice": "Maximum price",
+        "min": "Min",
+        "apply": "Apply",
+        "customerRating": "Customer rating",
+        "minimumRating": "Minimum rating",
+        "anyRating": "Any rating",
+        "n4Above": "4★ & above",
+        "n3Above": "3★ & above",
+        "availability": "Availability",
+        "inStockOnly": "In stock only"
+      },
+      "shopMasthead": {
+        "breadcrumb": "Breadcrumb",
+        "home": "Home",
+        "shop": "Shop",
+        "theFarsanCounter": "The farsan counter",
+        "wafersSlicedThinBhakharwadiRolled": "Wafers sliced thin, bhakharwadi rolled by hand, namkeen tempered the way it should be — every pack fried in small batches and sealed the same day."
+      },
+      "shopProduct": {
+        "soldOut": "Sold out",
+        "bestSeller": "Best seller",
+        "off": "{saving}% off",
+        "review": "({compactCount} review{value})",
+        "packSizeFor": "Pack size for {name}",
+        "soldOut2": "(sold out)",
+        "onlyLeft": "Only {availableQuantity} left"
+      },
+      "shopSkeleton": {
+        "loadingProducts": "Loading products"
+      },
+      "shopToolbar": {
+        "searchProducts": "Search products",
+        "nameOrIngredient": "Name or ingredient",
+        "clearSearch": "Clear search",
+        "sortAndFilterApplied": "Sort and filter, {filterCount} applied",
+        "sortAndFilter": "Sort and filter",
+        "filters": "Filters",
+        "inStockOnly": "In stock only",
+        "chooseView": "Choose view",
+        "sort": "Sort:",
+        "switchCategory": "Switch category",
+        "allSnacks": "All snacks"
+      }
+    },
+    "support": {
+      "threadComposer": {
+        "messageNotSent": "Message not sent",
+        "uploadFailed": "Upload failed",
+        "writeAMessage": "Write a message",
+        "writeAMessage2": "Write a message…",
+        "attachmentPreview": "Attachment preview",
+        "removeAttachment": "Remove attachment",
+        "photo": "Photo",
+        "send": "Send"
+      },
+      "thread": {
+        "attachment": "Attachment",
+        "seen": " · Seen"
+      }
+    },
+    "ui": {
+      "choice": {
+        "decreaseQuantity": "Decrease quantity",
+        "increaseQuantity": "Increase quantity",
+        "star": "{n} star{value}"
+      },
+      "dialog": {
+        "close": "Close"
+      },
+      "field": {
+        "optional": "Optional"
+      },
+      "misc": {
+        "outOf5Stars": "{value} out of 5 stars",
+        "regularPrice": "Regular price",
+        "off": "{value}% off"
+      },
+      "toast": {
+        "dismiss": "Dismiss"
+      }
+    }
+  },
+  "providers": {
+    "shopProvider": {
+      "shoppingIsForCustomerAccounts": "Shopping is for customer accounts",
+      "youAreSignedInAs": "You are signed in as staff.",
+      "addedToCart": "Added to cart",
+      "couldNotAddToCart": "Could not add to cart",
+      "savedToWishlist": "Saved to wishlist",
+      "removedFromWishlist": "Removed from wishlist",
+      "wishlistNotUpdated": "Wishlist not updated",
+      "cartNotUpdated": "Cart not updated"
+    }
+  },
+  "meta": {
+    "forgotPassword": "Forgot password",
+    "signIn": "Sign in",
+    "createAnAccount": "Create an account",
+    "resetPassword": "Reset password",
+    "verifyEmail": "Verify email",
+    "ourStory": "Our story",
+    "yourAccount": "Your account",
+    "notifications": "Notifications",
+    "yourCart": "Your cart",
+    "allCategories": "All categories",
+    "checkout": "Checkout",
+    "contactUs": "Contact us",
+    "questionsAboutAnOrderBulk": "Questions about an order, bulk orders or our snacks? Reach the Jay Ambe Namkeen team.",
+    "privacyPolicy": "Privacy policy",
+    "shopAllSnacks": "Shop all snacks",
+    "bananaWafersPotatoWafersBhakharwadi": "Banana wafers, potato wafers, bhakharwadi, chaat puri and Gujarati namkeen — fresh, small-batch and delivered.",
+    "returnsReplacements": "Returns & replacements",
+    "shippingPolicy": "Shipping policy",
+    "termsOfService": "Terms of service",
+    "admin": "Admin",
+    "adminSignIn": "Admin sign in",
+    "siteTitle": "Jay Ambe Namkeen — Authentic Gujarati Snacks",
+    "siteName": "Jay Ambe Namkeen",
+    "siteDescription": "Fresh banana wafers, potato wafers, bhakharwadi, chaat puri and Gujarati namkeen, made in small batches and delivered to your door.",
+    "categoryNotFound": "Category not found",
+    "productNotFound": "Product not found"
+  },
+  "labels": {
+    "overview": "Overview",
+    "sales": "Sales",
+    "catalogue": "Catalogue",
+    "storefront": "Storefront",
+    "engagement": "Engagement",
+    "team": "Team",
+    "admin": "Admin",
+    "dashboard": "Dashboard",
+    "orders": "Orders",
+    "returns": "Returns",
+    "customers": "Customers",
+    "coupons": "Coupons",
+    "products": "Products",
+    "categories": "Categories",
+    "banners": "Banners",
+    "homepage": "Homepage",
+    "deliveryAreas": "Delivery areas",
+    "storeSettings": "Store settings",
+    "support": "Support",
+    "reviewsFeedback": "Reviews & feedback",
+    "contactMessages": "Contact messages",
+    "broadcasts": "Broadcasts",
+    "adminsRoles": "Admins & roles",
+    "auditLog": "Audit log",
+    "addresses": "Addresses",
+    "notifications": "Notifications",
+    "wishlist": "Wishlist",
+    "allProducts": "All products",
+    "bestSellers": "Best sellers",
+    "newArrivals": "New arrivals",
+    "topRated": "Top rated",
+    "home": "Home",
+    "shopAll": "Shop all",
+    "placed": "Placed",
+    "payment": "Payment",
+    "total": "Total",
+    "status": "Status",
+    "order": "Order",
+    "overallOrder": "Overall order",
+    "sellerQuality": "Seller & quality",
+    "delivery": "Delivery",
+    "googleSignInIsNotAvailableRightNow": "Google sign-in is not available right now. Please use your email and password.",
+    "thisGoogleAccountCannotBeUsedHere": "This Google account cannot be used here.",
+    "thisAccountHasBeenSuspendedPleaseContactSupport": "This account has been suspended. Please contact support.",
+    "googleSignInCouldNotBeCompletedPlease": "Google sign-in could not be completed. Please try again.",
+    "rateThisOrder": "Rate this order",
+    "howWasYourOverallExperience": "How was your overall experience?",
+    "rateTheSeller": "Rate the seller",
+    "productQualityFreshnessAndPackaging": "Product quality, freshness and packaging.",
+    "rateTheDelivery": "Rate the delivery",
+    "timelinessAndCourtesyOfOurDeliveryTeam": "Timeliness and courtesy of our delivery team.",
+    "noLongerAvailablePleaseRemoveIt": "No longer available — please remove it.",
+    "outOfStockPleaseRemoveIt": "Out of stock — please remove it.",
+    "notEnoughStockForThisQuantity": "Not enough stock for this quantity.",
+    "passwordsDoNotMatch": "Passwords do not match",
+    "enterYourName": "Enter your name",
+    "enterAValid10DigitMobileNumber": "Enter a valid 10-digit mobile number",
+    "chooseARating": "Choose a rating",
+    "pleaseWriteAtLeast10Characters": "Please write at least 10 characters",
+    "thisVerificationLinkIsIncomplete": "This verification link is incomplete.",
+    "featuredProducts": "Featured products",
+    "whyChooseUs": "Why choose us",
+    "howItWorks": "How it works",
+    "customerReviews": "Customer reviews",
+    "closingBanner": "Closing banner",
+    "photos": "Photos",
+    "rateList": "Rate list",
+    "viewAll": "View All",
+    "saveAddress": "Save address",
+    "signInToContinue": "Sign in to continue",
+    "jayAmbeNamkeen": "Jay Ambe Namkeen",
+    "newCustomer": "New customer",
+    "newOrder": "New order",
+    "cancellation": "Cancellation",
+    "orderNote": "Order note",
+    "productReport": "Product report",
+    "review": "Review",
+    "sellerFeedback": "Seller feedback",
+    "deliveryFeedback": "Delivery feedback",
+    "return": "Return",
+    "replacement": "Replacement",
+    "orderUpdate": "Order update",
+    "supportReply": "Support reply",
+    "announcement": "Announcement",
+    "offer": "Offer",
+    "message": "Message",
+    "generalQuestion": "General question",
+    "problemWithAnOrder": "Problem with an order",
+    "reportAProduct": "Report a product",
+    "deliveryComplaint": "Delivery complaint",
+    "accountHelp": "Account help",
+    "paymentQuestion": "Payment question",
+    "newest": "Newest",
+    "priceLowToHigh": "Price: low to high",
+    "priceHighToLow": "Price: high to low",
+    "mostPopular": "Most popular",
+    "new": "New",
+    "confirmed": "Confirmed",
+    "processing": "Processing",
+    "packed": "Packed",
+    "outForDelivery": "Out for delivery",
+    "delivered": "Delivered",
+    "cancelled": "Cancelled",
+    "returnRequested": "Return requested",
+    "replacementRequested": "Replacement requested",
+    "returned": "Returned",
+    "replaced": "Replaced",
+    "qrUpi": "QR / UPI",
+    "cash": "Cash",
+    "pending": "Pending",
+    "paid": "Paid",
+    "refunded": "Refunded",
+    "void": "Void",
+    "packageArrivedDamaged": "Package arrived damaged",
+    "receivedTheWrongItem": "Received the wrong item",
+    "itemMissingFromOrder": "Item missing from order",
+    "qualityOrFreshnessIssue": "Quality or freshness issue",
+    "productPastBestBeforeDate": "Product past best-before date",
+    "somethingElse": "Something else",
+    "viewDashboardAnalytics": "View dashboard analytics",
+    "viewProductsAndCategories": "View products and categories",
+    "createAndEditProductsAndCategories": "Create and edit products and categories",
+    "viewOrders": "View orders",
+    "updateOrderStatus": "Update order status",
+    "confirmPaymentCollection": "Confirm payment collection",
+    "viewCustomerDetails": "View customer details",
+    "suspendOrReactivateCustomers": "Suspend or reactivate customers",
+    "moderateReviewsAndFeedback": "Moderate reviews and feedback",
+    "manageCoupons": "Manage coupons",
+    "manageHomepageContentAndBanners": "Manage homepage content and banners",
+    "manageStoreAndContactSettings": "Manage store and contact settings",
+    "manageDeliverySettingsAndServiceAreas": "Manage delivery settings and service areas",
+    "useTheAdminNotificationCentre": "Use the admin notification centre",
+    "sendBroadcastNotifications": "Send broadcast notifications",
+    "viewSupportTickets": "View support tickets",
+    "replyToSupportTickets": "Reply to support tickets",
+    "assignSupportTickets": "Assign support tickets",
+    "manageAdminUsersAndRoles": "Manage admin users and roles",
+    "viewTheAuditLog": "View the audit log",
+    "useAtLeast10Characters": "Use at least 10 characters",
+    "useAtMost128Characters": "Use at most 128 characters",
+    "includeAtLeastOneLetterAndOneNumber": "Include at least one letter and one number",
+    "enterYourPassword": "Enter your password",
+    "enterThe6DigitCode": "Enter the 6-digit code",
+    "useLowercaseLettersNumbersAndHyphens": "Use lowercase letters, numbers and hyphens",
+    "sku240LettersNumbersOr": "SKU: 2-40 letters, numbers, - or _",
+    "priceMustBeGreaterThanZero": "Price must be greater than zero",
+    "salePriceMustBeLowerThanTheRegular": "Sale price must be lower than the regular price",
+    "addAtLeastOnePackSize": "Add at least one pack size",
+    "eachPackSizeNeedsAUniqueSku": "Each pack size needs a unique SKU",
+    "enterAValidCouponCode": "Enter a valid coupon code",
+    "enterTheCityNameNotThePinCode": "Enter the city name, not the PIN code",
+    "percentageMustBeBetween1And100": "Percentage must be between 1 and 100",
+    "expiryMustBeAfterTheStartDate": "Expiry must be after the start date",
+    "selectAtLeastOneItem": "Select at least one item",
+    "invalidIdentifier": "Invalid identifier",
+    "enterAValid6DigitPinCode": "Enter a valid 6-digit PIN code",
+    "enterAValidEmailAddress": "Enter a valid email address",
+    "amountMustBeAWholeNumberOfPaise": "Amount must be a whole number of paise",
+    "linkMustBeAPathStartingWith": "Link must be a path starting with /",
+    "enterAValidUrlStartingWithHttps": "Enter a valid URL starting with https://",
+    "invalidImageUrl": "Invalid image URL",
+    "shopNow": "Shop now",
+    "deliveredWithin2448Hours": "Delivered within 24–48 hours",
+    "chooseAtLeastOneRecipient": "Choose at least one recipient",
+    "chooseExactlyOneCustomer": "Choose exactly one customer",
+    "helpWithAnOrder": "Help with an order",
+    "bulkGiftingOrders": "Bulk & gifting orders",
+    "feedback": "Feedback",
+    "active": "Active",
+    "inactive": "Inactive",
+    "archived": "Archived",
+    "open": "Open",
+    "resolved": "Resolved",
+    "closed": "Closed",
+    "approved": "Approved",
+    "rejected": "Rejected",
+    "hidden": "Hidden",
+    "published": "Published",
+    "draft": "Draft",
+    "suspended": "Suspended",
+    "low": "Low",
+    "normal": "Normal",
+    "high": "High",
+    "urgent": "Urgent",
+    "unpaid": "Unpaid",
+    "requested": "Requested",
+    "completed": "Completed",
+    "scheduled": "Scheduled",
+    "sent": "Sent",
+    "failed": "Failed",
+    "visible": "Visible",
+    "customer": "Customer",
+    "inProgress": "In progress"
+  },
+  "admin": {
+    "columns": {
+      "category": "Category",
+      "products": "Products",
+      "liveTotal": "{live} live · {total} total",
+      "order": "Order",
+      "status": "Status",
+      "visible": "Visible",
+      "hidden": "Hidden",
+      "edit": "Edit {name}",
+      "delete": "Delete {name}",
+      "code": "Code",
+      "discount": "Discount",
+      "percentOff": "{value}% off",
+      "percentOffMax": "{value}% off (max {max})",
+      "amountOff": "{amount} off",
+      "minOrder": "Min order",
+      "used": "Used",
+      "expires": "Expires",
+      "never": "Never",
+      "active": "Active",
+      "off": "Off",
+      "product": "Product",
+      "packs": "{count, plural, one {# pack} other {# packs}}",
+      "productStatus": {
+        "active": "Active",
+        "inactive": "Inactive",
+        "archived": "Archived"
+      },
+      "tags": "Tags",
+      "featured": "Featured",
+      "bestSeller": "Best seller",
+      "stock": "Stock",
+      "from": "From"
+    }
+  }
+}

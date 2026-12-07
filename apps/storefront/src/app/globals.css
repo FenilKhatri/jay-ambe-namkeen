@@ -1,0 +1,223 @@
+@import 'tailwindcss';
+@import 'leaflet/dist/leaflet.css';
+
+/*
+ * Jay Ambe Namkeen design tokens.
+ * Warm ivory paper, ink typography, deep herb green as the single brand accent,
+ * saffron and terracotta used sparingly for highlights and alerts.
+ */
+@theme {
+  --color-ivory: #fbf4e6;
+  --color-paper: #fffcf6;
+  --color-cream: #f5ead4;
+  --color-sand: #ecdcbc;
+  --color-line: #eadcc1;
+  --color-line-strong: #d6c19b;
+
+  --color-ink: #1d1b18;
+  --color-ink-soft: #45413a;
+  --color-muted: #776f63;
+  --color-faint: #a39a8c;
+
+  --color-herb: #3b4a24;
+  --color-herb-deep: #2a3618;
+  --color-herb-soft: #e8e9cf;
+  --color-gold: #cc9a40;
+  --color-gold-deep: #a8792a;
+  --color-gold-soft: #f4e2b8;
+  --color-sage: #ece6c8;
+  --color-olive: #6b6d3a;
+  --color-saffron: #c98a2b;
+  --color-saffron-soft: #f6e8cf;
+  --color-terracotta: #b0553a;
+  --color-terracotta-soft: #f5e1d8;
+  --color-success: #3f6b4c;
+  --color-danger: #a23b2c;
+
+  --font-serif: var(--font-fraunces), var(--font-noto-serif-gu), var(--font-noto-serif-hi), 'Georgia', serif;
+  --font-sans: var(--font-hanken), var(--font-noto-sans-gu), var(--font-noto-sans-hi), ui-sans-serif, system-ui, sans-serif;
+
+  --radius-xs: 2px;
+  --radius-sm: 4px;
+  --radius-md: 6px;
+  --radius-lg: 10px;
+
+  --shadow-card: 0 1px 0 rgb(29 27 24 / 0.04), 0 8px 24px -16px rgb(29 27 24 / 0.18);
+  --shadow-pop: 0 18px 48px -20px rgb(29 27 24 / 0.35);
+
+  --ease-out-soft: cubic-bezier(0.22, 1, 0.36, 1);
+
+  --animate-fade-up: fade-up 0.6s var(--ease-out-soft) both;
+  --animate-fade-in: fade-in 0.4s ease both;
+  --animate-slide-in: slide-in 0.35s var(--ease-out-soft) both;
+
+  @keyframes fade-up {
+    from {
+      opacity: 0;
+      transform: translateY(12px);
+    }
+    to {
+      opacity: 1;
+      transform: none;
+    }
+  }
+  @keyframes fade-in {
+    from {
+      opacity: 0;
+    }
+    to {
+      opacity: 1;
+    }
+  }
+  @keyframes slide-in {
+    from {
+      transform: translateX(-100%);
+    }
+    to {
+      transform: none;
+    }
+  }
+}
+
+/*
+ * Storefront palette (maroon, gold, warm cream), scoped to the store and sign-in layouts so the
+ * admin panel keeps the tokens above. Token names are shared with admin: "herb" carries the
+ * brand maroon and "gold" the brass accent here.
+ */
+.theme-store {
+  --color-ivory: #fbf1e4;
+  --color-paper: #fffaf2;
+  --color-cream: #f8ead6;
+  --color-sand: #f0dcc0;
+  --color-line: #efdcc2;
+  --color-line-strong: #dcbf95;
+  --color-ink: #2b1416;
+  --color-ink-soft: #4f3235;
+  --color-muted: #7d6264;
+  --color-faint: #ad958e;
+  --color-herb: #6e1224;
+  --color-herb-deep: #5a0e1c;
+  --color-herb-soft: #f6e1dc;
+  --color-gold: #e3ae4a;
+  --color-gold-deep: #a8701c;
+  --color-gold-soft: #f9e5bf;
+  --color-sage: #f3e3d0;
+  --color-olive: #8c5a3c;
+  --color-saffron: #d98c26;
+  --color-terracotta: #b4462e;
+  --font-serif: var(--font-playfair), var(--font-noto-serif-gu), var(--font-noto-serif-hi), 'Georgia', serif;
+  background: var(--color-ivory);
+  color: var(--color-ink);
+}
+
+/* Section headings: the accent phrase is maroon, italic by default, upright when marked. */
+.theme-store .accent {
+  color: var(--color-herb);
+  font-style: italic;
+  font-weight: 600;
+}
+.theme-store .accent-upright {
+  font-style: normal;
+}
+
+@layer base {
+  html {
+    -webkit-text-size-adjust: 100%;
+    scroll-behavior: smooth;
+  }
+  body {
+    background: var(--color-ivory);
+    color: var(--color-ink);
+    font-family: var(--font-sans);
+    font-feature-settings: 'ss01', 'cv11';
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+  }
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: var(--font-serif);
+    font-weight: 400;
+    letter-spacing: -0.015em;
+    text-wrap: balance;
+  }
+  p {
+    text-wrap: pretty;
+  }
+  ::selection {
+    background: var(--color-herb);
+    color: var(--color-paper);
+  }
+  :focus-visible {
+    outline: 2px solid var(--color-herb);
+    outline-offset: 2px;
+    border-radius: 2px;
+  }
+  input,
+  textarea,
+  select {
+    font: inherit;
+  }
+  button:not(:disabled),
+  [role='button']:not(:disabled) {
+    cursor: pointer;
+  }
+}
+
+@layer components {
+  /* Small uppercase label used above section headings. */
+  .eyebrow {
+    font-family: var(--font-sans);
+    font-size: 0.6875rem;
+    font-weight: 600;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: var(--color-muted);
+  }
+  .container-page {
+    width: 100%;
+    max-width: 88rem;
+    margin-inline: auto;
+    padding-inline: 1.25rem;
+  }
+  @media (min-width: 768px) {
+    .container-page {
+      padding-inline: 2rem;
+    }
+  }
+  @media (min-width: 1280px) {
+    .container-page {
+      padding-inline: 3rem;
+    }
+  }
+  .hairline {
+    border-color: var(--color-line);
+  }
+  .no-scrollbar {
+    scrollbar-width: none;
+  }
+  .no-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* Leaflet: keep the map controls in the brand palette. */
+.leaflet-container {
+  font-family: var(--font-sans);
+  background: var(--color-cream);
+}
+.leaflet-bar a {
+  color: var(--color-ink);
+}
