@@ -13,12 +13,19 @@ const YEAR = 60 * 60 * 24 * 365;
 export function proxy(request: NextRequest) {
   const { pathname, search, searchParams } = request.nextUrl;
 
-  if (pathname.startsWith('/admin') && pathname !== '/admin/login' && !request.cookies.has('jan_session')) {
-    return NextResponse.redirect(new URL(`/admin/login?returnTo=${encodeURIComponent(pathname + search)}`, request.url));
+  if (
+    pathname.startsWith('/admin') &&
+    pathname !== '/admin/login' &&
+    !request.cookies.has('jan_session')
+  ) {
+    return NextResponse.redirect(
+      new URL(`/admin/login?returnTo=${encodeURIComponent(pathname + search)}`, request.url),
+    );
   }
 
   const lang = searchParams.get('lang');
-  if (!isLocale(lang) || request.cookies.get(LANG_COOKIE)?.value === lang) return NextResponse.next();
+  if (!isLocale(lang) || request.cookies.get(LANG_COOKIE)?.value === lang)
+    return NextResponse.next();
 
   request.cookies.set(LANG_COOKIE, lang);
   const response = NextResponse.next({ request: { headers: request.headers } });
@@ -28,5 +35,7 @@ export function proxy(request: NextRequest) {
 
 export const config = {
   // Pages only: skip Next internals, the API/upload proxies and static files.
-  matcher: ['/((?!_next/|api/|uploads/|images/|favicon.ico|robots.txt|sitemap.xml|.*\\.[a-z0-9]+$).*)'],
+  matcher: [
+    '/((?!_next/|api/|uploads/|images/|favicon.ico|robots.txt|sitemap.xml|.*\\.[a-z0-9]+$).*)',
+  ],
 };

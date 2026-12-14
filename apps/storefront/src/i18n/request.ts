@@ -18,6 +18,9 @@ export default getRequestConfig(async () => {
   const value = (await cookies()).get(LANG_COOKIE)?.value;
   const locale = isLocale(value) ? value : DEFAULT_LOCALE;
   const en = (await import('../../messages/en.json')).default as Messages;
-  const messages = locale === 'en' ? en : withFallback(en, (await import(`../../messages/${locale}.json`)).default as Messages);
+  const messages =
+    locale === 'en'
+      ? en
+      : withFallback(en, (await import(`../../messages/${locale}.json`)).default as Messages);
   return { locale, messages, timeZone: 'Asia/Kolkata' };
 });
