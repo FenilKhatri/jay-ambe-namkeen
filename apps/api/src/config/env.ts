@@ -83,6 +83,18 @@ const schema = z
     }
   });
 
+/**
+ * Express treats a string as an IP/subnet list, so "2" from the environment would trust nothing.
+ * Hop counts become numbers; true/false become booleans; anything else is passed through.
+ */
+export function parseTrustProxy(value: string): boolean | number | string {
+  const v = value.trim();
+  if (v === 'true') return true;
+  if (v === 'false') return false;
+  if (/^\d+$/.test(v)) return Number(v);
+  return value;
+}
+
 function load() {
   // Empty values are treated as unset (lets tests and deploys blank out optional keys).
   const raw = Object.fromEntries(Object.entries(process.env).filter(([, v]) => v !== ''));
