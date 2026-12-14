@@ -1,0 +1,99 @@
+# Render Blueprint for the Jay Ambe Namkeen API (apps/api).
+# The storefront (apps/storefront) is deployed separately on Vercel.
+#
+# Render → New → Blueprint → pick this repo. Values marked `sync: false` are asked for
+# once in the dashboard and never stored in git.
+services:
+  - type: web
+    name: jay-ambe-namkeen-api
+    runtime: node
+    # Singapore is the closest Render region to India.
+    region: singapore
+    # 'free' sleeps after 15 min idle: the first visitor then waits ~1 min and storefront pages
+    # can time out. Use 'starter' (paid, always on) for the live shop.
+    plan: free
+    # The repo is an npm workspace: install from the root so @jan/shared resolves.
+    # --include=dev: the build (tsup) needs dev dependencies even though NODE_ENV=production.
+    buildCommand: npm ci --include=dev --workspace=@jan/api --workspace=@jan/shared --include-workspace-root && npm run build -w @jan/api
+    startCommand: npm run start -w @jan/api
+    healthCheckPath: /api/health
+    autoDeploy: true
+    # Redeploy only when the API or shared code changes, not on storefront-only commits.
+    buildFilter:
+      paths:
+        - apps/api/**
+        - packages/shared/**
+        - package.json
+        - package-lock.json
+        - render.yaml
+    envVars:
+      - key: NODE_VERSION
+        value: 22.12.0
+      - key: NODE_ENV
+        value: production
+      - key: LOG_LEVEL
+        value: info
+      # Browser → Vercel → Render load balancer → app: trust 2 hops so rate limits see the real visitor IP.
+      - key: TRUST_PROXY
+        value: '2'
+      # Skip mongodb-memory-server's test-only MongoDB download during npm ci.
+      - key: MONGOMS_DISABLE_POSTINSTALL
+        value: '1'
+
+      # --- Database (MongoDB Atlas, must include the database name) ---
+      - key: MONGODB_URI
+        sync: false
+      - key: DNS_RESULT_ORDER
+        value: ipv4first
+
+      # --- Storefront URLs ---
+      - key: APP_URL
+        value: https://jay-ambe-namkeen.vercel.app
+      - key: APP_ORIGINS
+        value: https://jay-ambe-namkeen.vercel.app
+      - key: REVALIDATE_URL
+        value: https://jay-ambe-namkeen.vercel.app/next-api/revalidate
+      - key: REVALIDATE_SECRET
+        sync: false
+
+      # --- Secrets: copy from apps/api/.env (keep the same values so existing logins/MFA keep working) ---
+      - key: JWT_ACCESS_SECRET
+        sync: false
+      - key: CSRF_SECRET
+        sync: false
+      - key: OAUTH_STATE_SECRET
+        sync: false
+      - key: DATA_ENCRYPTION_KEY
+        sync: false
+
+      # --- Images ---
+      - key: STORAGE_DRIVER
+        value: cloudinary
+      - key: CLOUDINARY_CLOUD_NAME
+        sync: false
+      - key: CLOUDINARY_API_KEY
+        sync: false
+      - key: CLOUDINARY_API_SECRET
+        sync: false
+      - key: CLOUDINARY_FOLDER
+        value: jay-ambe-namkeen
+
+      # --- Email (Gmail needs an App Password, and MAIL_FROM must use the same Gmail address) ---
+      - key: SMTP_HOST
+        value: smtp.gmail.com
+      - key: SMTP_PORT
+        value: '587'
+      - key: SMTP_USER
+        sync: false
+      - key: SMTP_PASS
+        sync: false
+      - key: MAIL_FROM
+        sync: false
+
+      # --- Maps ---
+      - key: MAPS_PROVIDER
+        value: osm
+      - key: MAP_DEFAULT_LAT
+        value: '23.5986'
+      - key: MAP_DEFAULT_LNG
+        value: '72.9661'

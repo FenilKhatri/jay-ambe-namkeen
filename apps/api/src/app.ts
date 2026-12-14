@@ -4,7 +4,7 @@ import cors from 'cors';
 import express, { type Express } from 'express';
 import helmet from 'helmet';
 import { pinoHttp } from 'pino-http';
-import { env } from './config/env';
+import { env, parseTrustProxy } from './config/env';
 import { logger } from './lib/logger';
 import { authenticate } from './middleware/auth';
 import { errorHandler, notFoundHandler } from './middleware/error';
@@ -26,7 +26,7 @@ import { LOCAL_UPLOAD_DIR } from './modules/uploads/upload.service';
 export function createApp(): Express {
   const app = express();
   app.disable('x-powered-by');
-  app.set('trust proxy', env.TRUST_PROXY === 'true' ? true : env.TRUST_PROXY === 'false' ? false : env.TRUST_PROXY);
+  app.set('trust proxy', parseTrustProxy(env.TRUST_PROXY));
   app.set('query parser', 'simple');
 
   app.use(

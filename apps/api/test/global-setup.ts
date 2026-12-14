@@ -11,7 +11,7 @@ declare module 'vitest' {
 
 function localMongod(): string | undefined {
   if (process.env.MONGOMS_SYSTEM_BINARY) return process.env.MONGOMS_SYSTEM_BINARY;
-  const base = 'C:\Program Files\MongoDB\Server';
+  const base = 'C:\\Program Files\\MongoDB\\Server';
   if (process.platform !== 'win32' || !existsSync(base)) return undefined;
   const v = readdirSync(base).sort((a, b) => b.localeCompare(a, undefined, { numeric: true }))[0];
   const bin = v ? path.join(base, v, 'bin', 'mongod.exe') : undefined;
