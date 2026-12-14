@@ -1,1 +1,2104 @@
-{}
+{
+  "common": {
+    "skipToContent": "सामग्री पर जाएँ",
+    "language": "भाषा"
+  },
+  "app": {
+    "auth": {
+      "forgotPassword": {
+        "page": {
+          "resetYourPassword": "अपना <em0>पासवर्ड</em0> रीसेट करें",
+          "enterTheEmailYouSigned": "जिस ईमेल से आपने साइन अप किया था वह दर्ज करें, हम आपको एक सुरक्षित लिंक भेजेंगे।"
+        }
+      },
+      "layout": {
+        "brassBowlsOfFreshlyMade": "ताज़ा बने गुजराती नमकीन के पीतल के कटोरे",
+        "sinceTheFirstBatch": "पहली खेप से ही",
+        "everyPackIsFriedFresh": "हर पैक ताज़ा तला जाता है, उसी दिन सील होता है और <em0>प्यार</em0> से पहुँचाया जाता है।"
+      },
+      "login": {
+        "page": {
+          "welcomeBack": "फिर से स्वागत है",
+          "signInToYourPantry": "<em0>अपनी पैंट्री</em0> में साइन इन करें",
+          "trackOrdersSaveFavouritesAnd": "ऑर्डर ट्रैक करें, पसंदीदा सहेजें और तेज़ी से चेकआउट करें।",
+          "newHereCreateAnAccount": "नए हैं? <link0>खाता बनाएँ</link0>"
+        }
+      },
+      "register": {
+        "page": {
+          "joinUs": "हमसे जुड़ें",
+          "createYourAccount": "अपना <em0>खाता</em0> बनाएँ",
+          "saveAddressesReorderFavouritesAnd": "पते सहेजें, पसंदीदा दोबारा मँगाएँ और हर डिलीवरी पर नज़र रखें।",
+          "alreadyHaveAnAccountSign": "पहले से खाता है? <link0>साइन इन करें</link0>"
+        }
+      },
+      "resetPassword": {
+        "page": {
+          "chooseANewPassword": "नया <em0>पासवर्ड</em0> चुनें",
+          "pickSomethingYouHavenT": "ऐसा पासवर्ड चुनें जो आपने यहाँ पहले इस्तेमाल न किया हो।"
+        }
+      },
+      "verifyEmail": {
+        "page": {
+          "confirmingYourEmail": "आपके <em0>ईमेल</em0> की पुष्टि हो रही है",
+          "oneMomentWhileWeConfirm": "एक पल, हम आपके पते की पुष्टि कर रहे हैं।"
+        }
+      }
+    },
+    "store": {
+      "account": {
+        "addresses": {
+          "page": {
+            "addressRemoved": "पता हटाया गया",
+            "couldNotRemove": "हटाया नहीं जा सका",
+            "addressesJayAmbeNamkeen": "पते · जय अंबे नमकीन",
+            "savedAddresses": "सहेजे गए <em0>पते</em0>",
+            "addAddress": "पता जोड़ें",
+            "noSavedAddresses": "कोई सहेजा पता नहीं",
+            "saveYourHomeOrOffice": "तेज़ चेकआउट के लिए अपना घर या ऑफ़िस सहेजें।",
+            "addAnAddress": "एक पता जोड़ें",
+            "editAddress": "पता बदलें",
+            "addressSaved": "पता सहेजा गया",
+            "removeThisAddress": "यह पता हटाएँ?",
+            "keep": "रखें",
+            "remove": "हटाएँ"
+          },
+          "components": {
+            "addressCard": {
+              "default": "डिफ़ॉल्ट",
+              "outsideDeliveryArea": "डिलीवरी क्षेत्र से बाहर",
+              "near": "{landmark} के पास",
+              "mapPinSaved": "मैप पिन सहेजा गया",
+              "edit": "बदलें",
+              "remove": "हटाएँ"
+            }
+          }
+        },
+        "notifications": {
+          "page": {
+            "notifications": "सूचनाएँ"
+          }
+        },
+        "orders": {
+          "page": {
+            "ordersJayAmbeNamkeen": "ऑर्डर · जय अंबे नमकीन",
+            "yourOrders": "आपके <em0>ऑर्डर</em0>",
+            "noOrdersYet": "अभी कोई ऑर्डर नहीं",
+            "whenYouPlaceAnOrder": "ऑर्डर देने पर वह लाइव डिलीवरी अपडेट के साथ यहाँ दिखेगा।",
+            "pack": "{orderNumber} · {date} · {itemCount} पैक",
+            "loadOlderOrders": "पुराने ऑर्डर लोड करें",
+            "startShopping": "खरीदारी शुरू करें"
+          },
+          "orderId": {
+            "page": {
+              "orderNotFound": "ऑर्डर नहीं मिला",
+              "thisOrderDoesnTExist": "यह ऑर्डर मौजूद नहीं है या किसी दूसरे खाते का है।",
+              "jayAmbeNamkeen": "{orderNumber} · जय अंबे नमकीन",
+              "thankYouYourOrderIs": "धन्यवाद — आपका ऑर्डर मिल गया!",
+              "weLlConfirmItShortly": "हम जल्द ही इसकी पुष्टि करेंगे। आपको यहाँ और सूचनाओं में लाइव अपडेट मिलेंगे। डिलीवरी पर UPI/QR या नकद से भुगतान करें।",
+              "allOrders": "← सभी ऑर्डर",
+              "placed": "{dateTime} को दिया गया",
+              "progress": "प्रगति",
+              "cancellationReason": "रद्द करने का कारण: {cancelReason}",
+              "summary": "सारांश",
+              "instructions": "निर्देश",
+              "edit": "बदलें",
+              "noSpecialInstructions": "कोई विशेष निर्देश नहीं।",
+              "getHelpWithThisOrder": "इस ऑर्डर के लिए मदद लें",
+              "replacement": "बदलाव",
+              "return": "वापसी",
+              "returnWindowOpenUntil": "वापसी की अवधि {dateTime} तक खुली है",
+              "cancelOrder": "ऑर्डर रद्द करें"
+            },
+            "components": {
+              "orderAddress": {
+                "deliveryAddress": "डिलीवरी पता",
+                "near": "<br0></br0>{landmark} के पास",
+                "viewPinOnGoogleMaps": "Google Maps पर पिन देखें"
+              },
+              "orderFeedback": {
+                "howDidWeDo": "हमारा काम कैसा रहा?",
+                "rate": "रेटिंग दें"
+              },
+              "orderItems": {
+                "items": "आइटम",
+                "buyAgain": "फिर से खरीदें",
+                "reviewProduct": "प्रोडक्ट की समीक्षा करें",
+                "reviewed": "समीक्षा की गई",
+                "reorderAll": "सब दोबारा ऑर्डर करें"
+              },
+              "orderPayment": {
+                "payment": "भुगतान",
+                "status": "स्थिति",
+                "preferred": "पसंदीदा",
+                "decideAtDelivery": "डिलीवरी पर तय करेंगे",
+                "paidVia": "इससे भुगतान किया",
+                "received": "प्राप्त हुआ"
+              },
+              "orderReturns": {
+                "returnsReplacements": "वापसी और बदलाव",
+                "ourResponse": "हमारा जवाब: {resolutionNote}"
+              }
+            }
+          }
+        },
+        "page": {
+          "yourAccountJayAmbeNamkeen": "आपका खाता · जय अंबे नमकीन",
+          "yourAccount": "आपका खाता",
+          "namaste": "नमस्ते,",
+          "pleaseConfirmYourEmailAddress": "कृपया अपने ईमेल पते की पुष्टि करें (",
+          "verificationEmailSent": "सत्यापन ईमेल भेजा गया",
+          "couldNotSend": "भेजा नहीं जा सका",
+          "resendLink": "लिंक फिर से भेजें",
+          "recentOrders": "हाल के ऑर्डर",
+          "allOrders": "सभी ऑर्डर",
+          "noOrdersYetStartWith": "अभी कोई ऑर्डर नहीं। <link0>हमारे बेस्ट सेलर्स से शुरू करें</link0>।"
+        },
+        "support": {
+          "page": {
+            "supportJayAmbeNamkeen": "सहायता · जय अंबे नमकीन",
+            "helpSupport": "मदद और <em0>सहायता</em0>",
+            "newRequest": "नया अनुरोध",
+            "noConversationsYet": "अभी कोई बातचीत नहीं",
+            "questionsAboutAnOrderA": "किसी ऑर्डर, डिलीवरी या प्रोडक्ट के बारे में सवाल? हम मदद के लिए यहाँ हैं।",
+            "conversation": "बातचीत",
+            "order": " · ऑर्डर {orderNumber}",
+            "selectAConversationToRead": "पढ़ने और जवाब देने के लिए एक बातचीत चुनें।",
+            "startAConversation": "बातचीत शुरू करें"
+          },
+          "components": {
+            "newTicketDialog": {
+              "requestSent": "अनुरोध भेजा गया",
+              "ourTeamWillReplyHere": "हमारी टीम जल्द ही यहाँ जवाब देगी।",
+              "notSent": "नहीं भेजा गया",
+              "contactSupport": "सहायता से संपर्क करें",
+              "weUsuallyReplyWithinA": "कामकाजी समय में हम आमतौर पर कुछ घंटों में जवाब देते हैं।",
+              "topic": "विषय",
+              "relatedOrder": "संबंधित ऑर्डर",
+              "notAboutASpecificOrder": "किसी खास ऑर्डर के बारे में नहीं",
+              "subject": "विषय",
+              "message": "संदेश",
+              "cancel": "रद्द करें",
+              "send": "भेजें"
+            }
+          }
+        },
+        "components": {
+          "passwordCard": {
+            "passwordUpdated": "पासवर्ड अपडेट हुआ",
+            "otherDevicesHaveBeenSigned": "दूसरे डिवाइस से साइन आउट कर दिया गया है।",
+            "passwordNotChanged": "पासवर्ड नहीं बदला",
+            "changePassword": "पासवर्ड बदलें",
+            "setAPassword": "पासवर्ड सेट करें",
+            "youSignInWithGoogle": "आप Google से साइन इन करते हैं। ईमेल से भी साइन इन करने के लिए पासवर्ड जोड़ें।",
+            "currentPassword": "मौजूदा पासवर्ड",
+            "newPassword": "नया पासवर्ड",
+            "confirmNewPassword": "नए पासवर्ड की पुष्टि करें",
+            "updatePassword": "पासवर्ड अपडेट करें"
+          },
+          "profileCard": {
+            "profileUpdated": "प्रोफ़ाइल अपडेट हुई",
+            "profileNotUpdated": "प्रोफ़ाइल अपडेट नहीं हुई",
+            "profile": "प्रोफ़ाइल",
+            "fullName": "पूरा नाम",
+            "mobile": "मोबाइल",
+            "whatsapp": "WhatsApp",
+            "email": "ईमेल",
+            "contactSupportToChangeYour": "ईमेल बदलने के लिए सहायता से संपर्क करें।",
+            "saveChanges": "बदलाव सहेजें"
+          }
+        }
+      },
+      "cart": {
+        "page": {
+          "breadcrumb": "ब्रेडक्रंब",
+          "home": "होम",
+          "cart": "कार्ट",
+          "yourCart": "आपका <em0>कार्ट</em0>"
+        }
+      },
+      "categories": {
+        "page": {
+          "noCategoriesYet": "अभी कोई श्रेणी नहीं",
+          "ourPantryIsBeingStocked": "हमारी पैंट्री भरी जा रही है — कृपया जल्द फिर देखें।",
+          "shopByCategory": "श्रेणी के अनुसार खरीदें",
+          "explore": "देखें"
+        },
+        "slug": {
+          "page": {
+            "home": "होम",
+            "shop": "दुकान",
+            "inThisCollection": "इस संग्रह में {productCount} {value}"
+          }
+        }
+      },
+      "checkout": {
+        "page": {
+          "secureCheckout": "सुरक्षित चेकआउट",
+          "almostThere": "बस <em0>पहुँच गए</em0>",
+          "signInToCheckOut": "चेकआउट के लिए साइन इन करें"
+        }
+      },
+      "contact": {
+        "page": {
+          "callUs": "हमें कॉल करें",
+          "wePickUpDuringShop": "दुकान के समय में हम फ़ोन उठाते हैं",
+          "whatsapp": "WhatsApp",
+          "quickestForOrderQuestions": "ऑर्डर संबंधी सवालों के लिए सबसे तेज़",
+          "email": "ईमेल",
+          "weReplyWithinADay": "हम एक दिन में जवाब देते हैं",
+          "talkToARealPerson": "किसी <em0>असली व्यक्ति</em0> से बात करें",
+          "weReASmallFamily": "हम एक छोटी पारिवारिक टीम हैं। कॉल करें, WhatsApp करें या संदेश भेजें — जो भी आपके लिए आसान हो।",
+          "alreadyOrdered": "पहले ही ऑर्डर कर चुके हैं?",
+          "messageUsFromYourAccount": "अपने खाते से हमें संदेश भेजें ताकि हम आपके ऑर्डर की जानकारी देख सकें।",
+          "sendUsAMessage": "हमें संदेश भेजें",
+          "questionsBulkAndGiftingOrders": "सवाल, थोक और उपहार ऑर्डर, या किसी खेप पर प्रतिक्रिया।",
+          "home": "होम",
+          "contact": "संपर्क",
+          "hearFromYou": "आपसे सुनना",
+          "ordersBulkAndFestiveGifting": "ऑर्डर, थोक और त्योहारी उपहार, या किसी खेप पर प्रतिक्रिया — हमारी टीम हर संदेश पढ़ती है।",
+          "weDLoveToHear": "हमें <em>आपसे सुनना</em> अच्छा लगेगा",
+          "heroAlt": "मसालों के साथ भाखरवड़ी की पीतल की थाली"
+        },
+        "components": {
+          "contactFaqs": {
+            "goodToKnow": "<em0>जानने</em0> योग्य बातें",
+            "deliveryCostQ": "डिलीवरी कितने की है?",
+            "deliveryCostThreshold": "{threshold} या उससे अधिक के ऑर्डर पर डिलीवरी मुफ़्त है। छोटे ऑर्डर पर {charge} डिलीवरी शुल्क लगता है।",
+            "deliveryCostFree": "हर ऑर्डर पर डिलीवरी मुफ़्त है।",
+            "whereQ": "आप कहाँ डिलीवरी करते हैं?",
+            "whereDefault": "हम चुनिंदा PIN कोड पर डिलीवरी करते हैं।",
+            "whereConfirm": "पुष्टि के लिए चेकआउट पर अपना PIN कोड दर्ज करें।",
+            "payQ": "मैं भुगतान कैसे करूँ?",
+            "payA": "ऑर्डर पहुँचने पर भुगतान करें — हमारा UPI QR कोड स्कैन करें या नकद दें। ऑनलाइन कुछ भी भुगतान नहीं करना है।",
+            "wrongQ": "अगर मेरे ऑर्डर में कुछ गड़बड़ हो तो?",
+            "wrongA": "डिलीवरी के {hours} घंटे के भीतर अपने खाते में ऑर्डर खोलें और {kind, select, replacement {बदलाव} other {वापसी}} का अनुरोध करें। हम उसका ध्यान रखेंगे।",
+            "wrongContact": "अपने ऑर्डर पेज से हमसे संपर्क करें, हमारी टीम मदद करेगी।"
+          }
+        }
+      },
+      "loading": {
+        "loading": "लोड हो रहा है"
+      },
+      "privacyPolicy": {
+        "page": {
+          "policies": "नीतियाँ",
+          "privacy": "गोपनीयता",
+          "whatWeCollect": "हम क्या एकत्र करते हैं",
+          "accountDetailsNameEmailMobile": "खाते की जानकारी: नाम, ईमेल, मोबाइल और WhatsApp नंबर।",
+          "deliveryDetailsSavedAddressesAnd": "डिलीवरी की जानकारी: सहेजे गए पते और, केवल अगर आप पिन लगाएँ या अपना स्थान साझा करें, तो मैप निर्देशांक।",
+          "orderHistoryReviewsFeedbackAnd": "ऑर्डर इतिहास, समीक्षाएँ, प्रतिक्रिया और सहायता बातचीत।",
+          "howWeUseIt": "हम इसका उपयोग कैसे करते हैं",
+          "toDeliverYourOrdersContact": "आपके ऑर्डर पहुँचाने, उनके बारे में आपसे संपर्क करने, सहायता देने और अपने प्रोडक्ट बेहतर बनाने के लिए। डिलीवरी निर्देशांक केवल आपका ऑर्डर संभालने वाले अधिकृत स्टाफ़ को दिखते हैं।",
+          "location": "स्थान",
+          "weNeverTrackYourLocation": "हम कभी आपका स्थान ट्रैक नहीं करते। ब्राउज़र का स्थान केवल तब उपयोग होता है जब आप चेकआउट पर “मेरा स्थान उपयोग करें” दबाते हैं, और ब्राउज़र अनुमति माँगता है।",
+          "security": "सुरक्षा",
+          "passwordsAreStoredAsStrong": "पासवर्ड मज़बूत वन-वे हैश के रूप में सहेजे जाते हैं। सेशन सुरक्षित, HttpOnly कुकीज़ का उपयोग करते हैं। हमारे स्टाफ़ की ग्राहक डेटा तक पहुँच अनुमति-नियंत्रित और लॉग की जाती है।",
+          "yourChoices": "आपके विकल्प",
+          "youCanUpdateYourProfile": "आप अपने खाते से कभी भी अपनी प्रोफ़ाइल और पते बदल सकते हैं, या अपने डेटा की प्रति या उसे हटाने के लिए हमसे संपर्क कर सकते हैं।"
+        }
+      },
+      "products": {
+        "slug": {
+          "page": {
+            "breadcrumb": "ब्रेडक्रंब",
+            "home": "होम",
+            "shop": "दुकान",
+            "bestSeller": "बेस्ट सेलर",
+            "featured": "खास",
+            "review": "समीक्षा",
+            "friedFreshInSmallBatches": "छोटी खेप में ताज़ा तला हुआ",
+            "sealedTheSameDay": "उसी दिन सील किया गया",
+            "payOnDelivery": "डिलीवरी पर भुगतान",
+            "fromTheSameShelf": "इसी शेल्फ़ से",
+            "youMayAlso": "आपको यह भी"
+          },
+          "productDetails": {
+            "readTheFullPolicy": "पूरी नीति पढ़ें"
+          }
+        }
+      },
+      "returnPolicy": {
+        "page": {
+          "whenYouCanAsk": "आप कब अनुरोध कर सकते हैं",
+          "requestsMustBeRaisedWithin": "अनुरोध डिलीवरी के {returnWindowHours} घंटे के भीतर, अपने खाते के ऑर्डर पेज से करना होगा।",
+          "replacementsAreAvailable": "बदलाव उपलब्ध है",
+          "replacementsAreCurrentlyNotOffered": "फ़िलहाल बदलाव उपलब्ध नहीं है",
+          "returnsAreAvailable": "वापसी उपलब्ध है",
+          "returnsAreCurrentlyNotOffered": "फ़िलहाल वापसी उपलब्ध नहीं है",
+          "forDamagedItemsPleaseAttach": "खराब आइटम के लिए, कृपया पैक की साफ़ फ़ोटो लगाएँ।",
+          "eligibleReasons": "मान्य कारण",
+          "asFoodProductsOpenedPacks": "खाद्य उत्पाद होने के कारण, खुले पैक मन बदलने पर वापस नहीं किए जा सकते।",
+          "howItWorks": "यह कैसे काम करता है",
+          "openTheOrderInYour": "<link0>अपने खाते</link0> में ऑर्डर खोलें, “वापसी” या “बदलाव” चुनें, आइटम चुनें और बताएँ कि क्या गड़बड़ हुई। {storeName} अनुरोध की समीक्षा करेगा और सूचनाओं से आपको अपडेट करता रहेगा। वापसी पूरी होने पर डिलीवरी पर लिया गया भुगतान उसी तरीके से लौटाया जाता है।",
+          "policies": "नीतियाँ",
+          "returns": "वापसी और"
+        }
+      },
+      "shippingPolicy": {
+        "page": {
+          "deliveryCharges": "डिलीवरी शुल्क",
+          "freeDeliveryOnOrdersOf": "{paise} या उससे अधिक के ऑर्डर पर मुफ़्त डिलीवरी।",
+          "ordersBelowHaveADelivery": "{paise} से कम के ऑर्डर पर {paise2} डिलीवरी शुल्क लगता है।",
+          "deliveryIsFreeOnEvery": "हर ऑर्डर पर डिलीवरी मुफ़्त है।",
+          "theMinimumOrderValueIs": "न्यूनतम ऑर्डर राशि {paise} है।",
+          "deliveryEligibilityIsCalculatedOn": "डिलीवरी पात्रता प्रोडक्ट छूट के बाद आपके आइटम उप-योग पर तय होती है।",
+          "deliveryTime": "डिलीवरी समय",
+          "youLlReceiveLiveUpdates": "{estimatedDeliveryText}। ऑर्डर की पुष्टि, पैकिंग और रवाना होने पर आपको खाते में लाइव अपडेट मिलेंगे।",
+          "whereWeDeliver": "हम कहाँ डिलीवरी करते हैं",
+          "ourDeliveryAreasAreBeing": "हमारे डिलीवरी क्षेत्र तैयार किए जा रहे हैं। उपलब्धता जाँचने के लिए चेकआउट पर अपना PIN कोड दर्ज करें।",
+          "paymentOnDelivery": "डिलीवरी पर भुगतान",
+          "payOurDeliveryTeamBy": "ऑर्डर पहुँचने पर हमारी डिलीवरी टीम को UPI / QR या नकद से भुगतान करें। कुछ ठीक न हो तो हमारी <link0>वापसी नीति</link0> देखें।",
+          "policies": "नीतियाँ",
+          "shipping": "शिपिंग"
+        }
+      },
+      "terms": {
+        "page": {
+          "policies": "नीतियाँ",
+          "termsOf": "की शर्तें",
+          "orders": "ऑर्डर",
+          "placingAnOrderIsAn": "ऑर्डर देना खरीदने का प्रस्ताव है। हमारे पुष्टि करने पर ऑर्डर स्वीकार होता है। कीमतें, डिलीवरी शुल्क और उपलब्धता ऑर्डर देते समय हमारे सिस्टम द्वारा तय होती हैं।",
+          "deliveryArea": "डिलीवरी क्षेत्र",
+          "weDeliverOnlyToPin": "हम केवल उन्हीं PIN कोड पर डिलीवरी करते हैं जो चेकआउट पर सेवा योग्य दिखते हैं। डिलीवरी समय अनुमानित हैं।",
+          "payment": "भुगतान",
+          "paymentIsCollectedOnDelivery": "भुगतान डिलीवरी पर UPI/QR या नकद से लिया जाता है। हमारी टीम द्वारा प्राप्ति की पुष्टि के बाद ही ऑर्डर भुगतान किया हुआ माना जाता है।",
+          "cancellations": "रद्दीकरण",
+          "youCanCancelOnlineUntil": "ऑर्डर तैयार होने तक आप ऑनलाइन रद्द कर सकते हैं। उसके बाद कृपया सहायता से संपर्क करें।",
+          "reviews": "समीक्षाएँ",
+          "productReviewsAreLimitedTo": "प्रोडक्ट समीक्षाएँ केवल सत्यापित खरीद तक सीमित हैं और उन्हें उपयोगी व सम्मानजनक रखने के लिए जाँचा जा सकता है।"
+        }
+      },
+      "wishlist": {
+        "page": {
+          "nothingSavedYet": "अभी कुछ सहेजा नहीं गया",
+          "tapTheHeartOnAny": "किसी भी प्रोडक्ट पर दिल दबाएँ ताकि वह बाद के लिए यहाँ रहे।",
+          "wishlistJayAmbeNamkeen": "विशलिस्ट · जय अंबे नमकीन",
+          "yourWishlist": "आपकी <em0>विशलिस्ट</em0>",
+          "signInToSeeYour": "अपनी विशलिस्ट देखने के लिए साइन इन करें",
+          "browseProducts": "प्रोडक्ट देखें"
+        }
+      }
+    },
+    "admin": {
+      "panel": {
+        "audit": {
+          "page": {
+            "when": "कब",
+            "who": "किसने",
+            "action": "कार्रवाई",
+            "whatHappened": "क्या हुआ",
+            "audit": "ऑडिट",
+            "aPermanentRecordOfSensitive": "संवेदनशील बदलावों का स्थायी रिकॉर्ड — किसने क्या किया और कब। प्रविष्टियाँ बदली या हटाई नहीं जा सकतीं।",
+            "searchSummaryNameOrEmail": "सारांश, नाम या ईमेल खोजें"
+          }
+        },
+        "banners": {
+          "page": {
+            "uploadTheBannerImage": "बैनर की छवि अपलोड करें।",
+            "bannerSaved": "बैनर सहेजा गया",
+            "bannerDeleted": "बैनर हटाया गया",
+            "couldNotDelete": "हटाया नहीं जा सका",
+            "hero": "हीरो",
+            "theSlidesAtTheTop": "होम पेज के ऊपर की स्लाइड। चौड़ी फ़ोटो इस्तेमाल करें जिसमें मुख्य चीज़ दाईं ओर हो।",
+            "newBanner": "नया बैनर",
+            "loading": "लोड हो रहा है…",
+            "noBannersYet": "अभी कोई बैनर नहीं",
+            "addABannerToFill": "होम पेज हीरो भरने के लिए बैनर जोड़ें।",
+            "deleteThisBanner": "यह बैनर हटाएँ?"
+          },
+          "components": {
+            "bannerCard": {
+              "order": "क्रम {sortOrder} → {ctaHref}",
+              "live": "लाइव",
+              "hidden": "छिपा हुआ",
+              "edit": "बदलें",
+              "delete": "हटाएँ"
+            },
+            "bannerDialog": {
+              "newBanner": "नया बैनर",
+              "editBanner": "बैनर बदलें",
+              "smallHeading": "छोटा शीर्षक",
+              "headline": "मुख्य शीर्षक",
+              "highlightedWords": "हाइलाइट किए गए शब्द",
+              "shownInGoldItalics": "सुनहरे तिरछे अक्षरों में दिखते हैं",
+              "sortOrder": "क्रम",
+              "description": "विवरण",
+              "bannerImageWide": "बैनर छवि (चौड़ी)",
+              "mobileImageOptional": "मोबाइल छवि (वैकल्पिक)",
+              "buttonText": "बटन का टेक्स्ट",
+              "buttonLink": "बटन का लिंक",
+              "eGProducts": "जैसे /products",
+              "secondButtonText": "दूसरे बटन का टेक्स्ट",
+              "secondButtonLink": "दूसरे बटन का लिंक",
+              "showOnTheHomePage": "होम पेज पर दिखाएँ",
+              "cancel": "रद्द करें",
+              "saveBanner": "बैनर सहेजें"
+            }
+          }
+        },
+        "campaigns": {
+          "page": {
+            "broadcastIsBeingSentTo": "प्रसारण हर ग्राहक को भेजा जा रहा है",
+            "broadcast": "प्रसारण",
+            "type": "प्रकार",
+            "delivered": "पहुँचाया गया",
+            "read": "पढ़ा गया",
+            "status": "स्थिति",
+            "sent": "भेजा गया",
+            "customer": "ग्राहक",
+            "sendAnAnnouncementOrOffer": "हर ग्राहक के सूचना केंद्र में घोषणा या ऑफ़र भेजें।",
+            "newBroadcast": "नया प्रसारण",
+            "announcement": "घोषणा",
+            "offer": "ऑफ़र",
+            "title": "शीर्षक",
+            "message": "संदेश",
+            "link": "लिंक",
+            "whereTheNotificationOpensE": "सूचना कहाँ खुलेगी, जैसे /products",
+            "sendToAllCustomers": "सभी ग्राहकों को भेजें",
+            "thisReachesEveryActiveCustomer": "यह हर सक्रिय ग्राहक तक पहुँचता है और वापस नहीं लिया जा सकता।",
+            "sentBroadcasts": "भेजे गए प्रसारण"
+          }
+        },
+        "categories": {
+          "page": {
+            "product": "प्रोडक्ट",
+            "groupSnacksIntoShelvesCustomers": "नमकीन को ऐसी शेल्फ़ में बाँटें जिन्हें ग्राहक देख सकें।",
+            "newCategory": "नई श्रेणी"
+          },
+          "components": {
+            "categoryDialogs": {
+              "newCategory": "नई श्रेणी",
+              "editCategory": "श्रेणी बदलें",
+              "name": "नाम",
+              "description": "विवरण",
+              "image": "छवि",
+              "sortOrder": "क्रम",
+              "visibleInTheShop": "दुकान में दिखती है",
+              "cancel": "रद्द करें",
+              "save": "सहेजें",
+              "delete": "“{value}” हटाएँ?",
+              "thisCategoryHasProductS": "इस श्रेणी में {productCount} प्रोडक्ट हैं। पहले चुनें कि उन्हें कहाँ ले जाना है।",
+              "moveProductsTo": "प्रोडक्ट यहाँ ले जाएँ",
+              "chooseACategory": "श्रेणी चुनें",
+              "thisCannotBeUndone": "इसे वापस नहीं किया जा सकता।",
+              "delete2": "हटाएँ"
+            }
+          }
+        },
+        "coupons": {
+          "page": {
+            "couponSaved": "कूपन सहेजा गया",
+            "couponDeleted": "कूपन हटाया गया",
+            "couldNotDelete": "हटाया नहीं जा सका",
+            "deleteCoupon": "कूपन {code} हटाएँ?",
+            "discount": "छूट",
+            "codesCustomersEnterInThe": "कार्ट में ग्राहक जो कोड डालते हैं। इस्तेमाल हो चुका कूपन बंद किया जा सकता है पर हटाया नहीं जा सकता।",
+            "newCoupon": "नया कूपन"
+          },
+          "components": {
+            "couponDialog": {
+              "newCoupon": "नया कूपन",
+              "editCoupon": "कूपन बदलें",
+              "code": "कोड",
+              "description": "विवरण",
+              "discountType": "छूट का प्रकार",
+              "percentage": "प्रतिशत",
+              "fixedAmount": "निश्चित राशि",
+              "percentOff": "प्रतिशत छूट",
+              "amountOff": "छूट राशि (₹)",
+              "maxDiscount": "अधिकतम छूट (₹)",
+              "minimumOrder": "न्यूनतम ऑर्डर (₹)",
+              "expiresOn": "समाप्ति तिथि",
+              "totalUses": "कुल उपयोग",
+              "blankUnlimited": "खाली = असीमित",
+              "usesPerCustomer": "प्रति ग्राहक उपयोग",
+              "active": "सक्रिय",
+              "cancel": "रद्द करें",
+              "saveCoupon": "कूपन सहेजें"
+            }
+          }
+        },
+        "customers": {
+          "page": {
+            "customer": "ग्राहक",
+            "phone": "फ़ोन",
+            "orders": "ऑर्डर",
+            "paidSoFar": "अब तक भुगतान",
+            "joined": "जुड़े",
+            "lastSeen": "आख़िरी बार देखे गए",
+            "never": "कभी नहीं",
+            "status": "स्थिति",
+            "your": "आपके",
+            "everyoneWhoHasCreatedAn": "हर व्यक्ति जिसने खाता बनाया है।",
+            "nameEmailOrPhone": "नाम, ईमेल या फ़ोन",
+            "everyone": "सभी"
+          },
+          "id": {
+            "page": {
+              "customerNotFound": "ग्राहक नहीं मिला",
+              "accountReactivated": "खाता फिर से सक्रिय हुआ",
+              "accountSuspended": "खाता निलंबित हुआ",
+              "allCustomers": "सभी ग्राहक",
+              "customer": "ग्राहक",
+              "reactivate": "फिर से सक्रिय करें",
+              "suspend": "निलंबित करें",
+              "orders": "ऑर्डर",
+              "paidSoFar": "अब तक भुगतान",
+              "awaitingPayment": "भुगतान बाकी",
+              "reactivateThisAccount": "यह खाता फिर से सक्रिय करें?",
+              "suspendThisAccount": "यह खाता निलंबित करें?",
+              "theyWillBeAbleTo": "वे फिर से साइन इन और ऑर्डर कर सकेंगे।",
+              "theyAreSignedOutImmediately": "उन्हें तुरंत साइन आउट कर दिया जाएगा और फिर से सक्रिय होने तक वे साइन इन या ऑर्डर नहीं कर सकेंगे।",
+              "reasonKeptInTheAudit": "कारण (ऑडिट लॉग में रखा जाएगा)",
+              "cancel": "रद्द करें"
+            },
+            "components": {
+              "customerPanels": {
+                "details": "विवरण",
+                "suspended": "निलंबित: {suspendedReason}",
+                "supportConversations": "सहायता बातचीत",
+                "noConversations": "कोई बातचीत नहीं।",
+                "phone": "फ़ोन",
+                "whatsapp": "WhatsApp",
+                "emailVerified": "ईमेल सत्यापित",
+                "yes": "हाँ",
+                "no": "नहीं",
+                "googleSignIn": "Google साइन-इन",
+                "linked": "जुड़ा हुआ",
+                "joined": "जुड़े",
+                "lastSeen": "आख़िरी बार देखे गए",
+                "never": "कभी नहीं",
+                "notifications": "सूचनाएँ",
+                "notificationsCount": "{total} ({unread} अपठित)"
+              }
+            }
+          }
+        },
+        "delivery": {
+          "page": {
+            "areaSaved": "क्षेत्र सहेजा गया",
+            "areaRemoved": "क्षेत्र हटाया गया",
+            "couldNotRemove": "हटाया नहीं जा सका",
+            "pinCode": "PIN कोड",
+            "locality": "इलाका",
+            "city": "शहर",
+            "charge": "शुल्क",
+            "default": "डिफ़ॉल्ट",
+            "status": "स्थिति",
+            "delivering": "डिलीवरी चालू",
+            "paused": "रुका हुआ",
+            "edit": "{locality} बदलें",
+            "remove": "{locality} हटाएँ",
+            "remove2": "{locality} ({pincode}) हटाएँ?",
+            "delivery": "डिलीवरी",
+            "customersCanOnlyCheckOut": "ग्राहक केवल यहाँ दिए गए PIN कोड वाले पते के साथ ही चेकआउट कर सकते हैं।",
+            "addArea": "क्षेत्र जोड़ें",
+            "serviceAreas": "सेवा क्षेत्र",
+            "addDeliveryArea": "डिलीवरी क्षेत्र जोड़ें",
+            "editDeliveryArea": "डिलीवरी क्षेत्र बदलें",
+            "chargeOverride": "विशेष शुल्क (₹)",
+            "blankUsesTheDefaultDelivery": "खाली छोड़ें तो डिफ़ॉल्ट डिलीवरी शुल्क लगेगा",
+            "notes": "नोट",
+            "deliveringHere": "यहाँ डिलीवरी चालू",
+            "cancel": "रद्द करें",
+            "saveArea": "क्षेत्र सहेजें"
+          },
+          "components": {
+            "deliverySettings": {
+              "deliverySettingsSaved": "डिलीवरी सेटिंग्स सहेजी गईं",
+              "deliveryCharge": "डिलीवरी शुल्क",
+              "acceptDeliveryOrders": "डिलीवरी ऑर्डर स्वीकार करें",
+              "freeDeliveryFrom": "इतने से मुफ़्त डिलीवरी (₹)",
+              "n0AlwaysFree": "0 = हमेशा मुफ़्त",
+              "deliveryCharge2": "डिलीवरी शुल्क (₹)",
+              "minimumOrder": "न्यूनतम ऑर्डर (₹)",
+              "deliveryTimeText": "डिलीवरी समय का टेक्स्ट",
+              "coverageNote": "क्षेत्र के बारे में नोट",
+              "saveDeliverySettings": "डिलीवरी सेटिंग्स सहेजें"
+            }
+          }
+        },
+        "homepage": {
+          "page": {
+            "homePage": "होम पेज",
+            "chooseWhatAppearsOnThe": "होम पेज पर क्या, किस क्रम में और किन शब्दों के साथ दिखे, यह चुनें। हीरो बैनर ‘बैनर’ में है।",
+            "loading": "लोड हो रहा है…"
+          },
+          "components": {
+            "sectionEditor": {
+              "saved": "{value} सहेजा गया",
+              "visible": "दिख रहा है",
+              "hidden": "छिपा हुआ",
+              "showOnTheHomePage": "होम पेज पर दिखाएँ",
+              "position": "स्थान",
+              "lowerNumbersAppearHigher": "छोटे अंक ऊपर दिखते हैं",
+              "smallHeading": "छोटा शीर्षक",
+              "title": "शीर्षक",
+              "highlightedWords": "हाइलाइट किए गए शब्द",
+              "howManyToShow": "कितने दिखाएँ",
+              "subtitle": "उपशीर्षक",
+              "buttonText": "बटन का टेक्स्ट",
+              "buttonLink": "बटन का लिंक",
+              "cards": "कार्ड",
+              "cardTitle": "कार्ड का शीर्षक",
+              "cardText": "कार्ड का टेक्स्ट",
+              "saveSection": "सेक्शन सहेजें"
+            }
+          }
+        },
+        "messages": {
+          "page": {
+            "contact": "संपर्क",
+            "enquiriesSentFromTheContact": "संपर्क पेज से आई पूछताछ, बिना खाते वाले लोगों की भी।",
+            "all": "सभी",
+            "loading": "लोड हो रहा है…",
+            "noMessages": "कोई संदेश नहीं",
+            "newEnquiriesFromTheContact": "संपर्क पेज से आने वाली नई पूछताछ यहाँ दिखेगी।"
+          }
+        },
+        "orders": {
+          "page": {
+            "order": "ऑर्डर",
+            "placed": "दिया गया",
+            "customer": "ग्राहक",
+            "items": "आइटम",
+            "status": "स्थिति",
+            "payment": "भुगतान",
+            "total": "कुल",
+            "confirmPackAndDeliverThen": "पुष्टि करें, पैक करें और पहुँचाएँ — फिर लिया गया भुगतान दर्ज करें।",
+            "orderNoNameOrPhone": "ऑर्डर नं., नाम या फ़ोन",
+            "allStatuses": "सभी स्थितियाँ",
+            "anyPayment": "कोई भी भुगतान",
+            "unpaid": "भुगतान नहीं हुआ",
+            "paid": "भुगतान हुआ"
+          },
+          "id": {
+            "page": {
+              "orderNotFound": "ऑर्डर नहीं मिला",
+              "allOrders": "सभी ऑर्डर",
+              "order": "ऑर्डर",
+              "placed": "{dateTime} को दिया गया",
+              "progress": "प्रगति",
+              "moveThisOrder": "इस ऑर्डर को आगे बढ़ाएँ",
+              "noteShownInHistory": "नोट (इतिहास में दिखेगा)",
+              "cancelOrder": "ऑर्डर रद्द करें",
+              "mark": "{value} के रूप में चिह्नित करें"
+            },
+            "components": {
+              "orderPanels": {
+                "items": "आइटम",
+                "customerDelivery": "ग्राहक और डिलीवरी",
+                "openMapPin": "मैप पिन खोलें"
+              },
+              "paymentPanel": {
+                "payment": "भुगतान",
+                "method": "तरीका",
+                "received": "प्राप्त",
+                "reference": "संदर्भ",
+                "confirmed": "पुष्टि की गई",
+                "customerPrefersRecordWhatYou": "ग्राहक की पसंद: {value}. असल में जो लिया वह दर्ज करें।",
+                "collectedBy": "इस तरह लिया",
+                "amountReceived": "प्राप्त राशि (₹)",
+                "referenceUpiId": "संदर्भ / UPI ID",
+                "enterTheAmountYouReceived": "आपको मिली राशि दर्ज करें।",
+                "confirmPaymentReceived": "भुगतान प्राप्ति की पुष्टि करें",
+                "paymentRecorded": "भुगतान दर्ज हुआ",
+                "decidingAtDelivery": "डिलीवरी पर तय करेंगे"
+              }
+            }
+          }
+        },
+        "page": {
+          "order": "ऑर्डर",
+          "customer": "ग्राहक",
+          "status": "स्थिति",
+          "payment": "भुगतान",
+          "total": "कुल",
+          "storeAtAGlance": "दुकान एक नज़र में",
+          "salesCollected": "प्राप्त बिक्री",
+          "bookedInTotal": "कुल {money} बुक हुआ",
+          "orders": "ऑर्डर",
+          "activeDelivered": "{pendingOrders} चालू, {deliveredOrders} पहुँचाए",
+          "awaitingPayment": "भुगतान बाकी",
+          "toCollect": "{money} लेना बाकी",
+          "customers": "ग्राहक",
+          "signedUpSoFar": "अब तक पंजीकृत",
+          "last14Days": "पिछले 14 दिन",
+          "recentOrders": "हाल के ऑर्डर",
+          "noOrdersYet": "अभी कोई ऑर्डर नहीं",
+          "goodMorning": "सुप्रभात",
+          "goodAfternoon": "नमस्कार",
+          "goodEvening": "शुभ संध्या",
+          "viewAll": "सब देखें"
+        },
+        "products": {
+          "new": {
+            "page": {
+              "new": "नया",
+              "fillInTheBasicsAdd": "मूल जानकारी भरें, कम से कम एक पैक साइज़ जोड़ें, फिर प्रकाशित करें।"
+            }
+          },
+          "page": {
+            "your": "आपके",
+            "addSnacksSetPackSizes": "नमकीन जोड़ें, पैक साइज़ और कीमत तय करें, और स्टॉक सही रखें।",
+            "newProduct": "नया प्रोडक्ट",
+            "searchProducts": "प्रोडक्ट खोजें",
+            "allCategories": "सभी श्रेणियाँ",
+            "anyStatus": "कोई भी स्थिति",
+            "lowStock": "कम स्टॉक",
+            "outOfStock": "स्टॉक में नहीं",
+            "productsAreArchivedRatherThan": "पुराने ऑर्डर और समीक्षाएँ सुरक्षित रखने के लिए प्रोडक्ट हटाने के बजाय संग्रहित होते हैं। <link0>श्रेणियाँ संभालें</link0>"
+          },
+          "id": {
+            "page": {
+              "productNotFound": "प्रोडक्ट नहीं मिला",
+              "productRestoredHiddenUntilYou": "प्रोडक्ट वापस लाया गया (आपके सक्रिय करने तक छिपा रहेगा)",
+              "productArchived": "प्रोडक्ट संग्रहित किया गया",
+              "allProducts": "सभी प्रोडक्ट",
+              "edit": "बदलें",
+              "products": "/products/{slug}",
+              "restore": "वापस लाएँ",
+              "archive": "संग्रहित करें"
+            }
+          }
+        },
+        "returns": {
+          "page": {
+            "request": "अनुरोध {status}",
+            "returns": "वापसी और",
+            "reviewCustomerRequestsApproveOr": "ग्राहकों के अनुरोध देखें, स्वीकार या अस्वीकार करें, और दोबारा बिकने लायक आइटम स्टॉक में वापस रखें।",
+            "all": "सभी",
+            "loading": "लोड हो रहा है…",
+            "noRequestsHere": "यहाँ कोई अनुरोध नहीं",
+            "returnAndReplacementRequestsAppear": "ग्राहक वापसी या बदलाव का अनुरोध करेंगे तो वह यहाँ दिखेगा।",
+            "noteToTheCustomer": "ग्राहक के लिए नोट",
+            "putTheItemsBackInto": "आइटम दोबारा स्टॉक में रखें",
+            "onlyWhenThePacksAre": "केवल तभी जब पैक सील हो और दोबारा बेचा जा सके।",
+            "decline": "अस्वीकार करें",
+            "approve": "स्वीकार करें",
+            "markCompleted": "पूरा हुआ चिह्नित करें"
+          },
+          "components": {
+            "returnRow": {
+              "customerPhoto": "ग्राहक की फ़ोटो",
+              "resolution": "समाधान: {resolutionNote}",
+              "decide": "निर्णय लें",
+              "markComplete": "पूरा करें"
+            }
+          }
+        },
+        "reviews": {
+          "page": {
+            "reviews": "समीक्षाएँ और",
+            "approveProductReviewsBeforeThey": "प्रोडक्ट समीक्षाएँ लाइव होने से पहले स्वीकृत करें, और ऑर्डर, विक्रेता व डिलीवरी पर प्रतिक्रिया पढ़ें।",
+            "productReviews": "प्रोडक्ट समीक्षाएँ",
+            "orderFeedback": "ऑर्डर प्रतिक्रिया"
+          },
+          "components": {
+            "feedback": {
+              "feedback": "{kind} प्रतिक्रिया",
+              "all": "सभी",
+              "loading": "लोड हो रहा है…",
+              "noFeedbackYet": "अभी कोई प्रतिक्रिया नहीं"
+            },
+            "reviews": {
+              "review": "समीक्षा {status}",
+              "couldNotUpdate": "अपडेट नहीं हो सका",
+              "searchReviews": "समीक्षाएँ खोजें",
+              "all": "सभी",
+              "loading": "लोड हो रहा है…",
+              "noReviewsHere": "यहाँ कोई समीक्षा नहीं",
+              "newReviewsWaitHereFor": "नई समीक्षाएँ दुकान में दिखने से पहले आपकी स्वीकृति के लिए यहाँ रुकती हैं।",
+              "verifiedBuyer": "सत्यापित खरीदार",
+              "approve": "स्वीकार करें",
+              "reject": "अस्वीकार करें",
+              "showOnHomePage": "होम पेज पर दिखाएँ"
+            }
+          }
+        },
+        "settings": {
+          "page": {
+            "store": "दुकान",
+            "yourNameContactDetailsAnd": "आपका नाम, संपर्क जानकारी और वापसी नीति — पूरी वेबसाइट पर दिखती है।"
+          },
+          "components": {
+            "sections": {
+              "storeDetails": "दुकान की जानकारी",
+              "storeName": "दुकान का नाम",
+              "tagline": "टैगलाइन",
+              "aboutTheStore": "दुकान के बारे में",
+              "announcementBar": "घोषणा पट्टी",
+              "shownAtTheTopOf": "हर पेज के ऊपर दिखती है। छिपाने के लिए खाली छोड़ें।",
+              "logo": "लोगो",
+              "favicon": "फ़ेविकॉन",
+              "searchTitle": "सर्च शीर्षक",
+              "searchDescription": "सर्च विवरण",
+              "saveStoreDetails": "दुकान की जानकारी सहेजें",
+              "contactSocial": "संपर्क और सोशल",
+              "phone": "फ़ोन",
+              "n10DigitMobileNumber": "10 अंकों का मोबाइल नंबर",
+              "whatsapp": "WhatsApp",
+              "email": "ईमेल",
+              "supportHours": "सहायता का समय",
+              "instagramLink": "Instagram लिंक",
+              "facebookLink": "Facebook लिंक",
+              "youtubeLink": "YouTube लिंक",
+              "xLink": "X लिंक",
+              "saveContactDetails": "संपर्क जानकारी सहेजें",
+              "returnsReplacements": "वापसी और बदलाव",
+              "allowReturns": "वापसी की अनुमति दें",
+              "allowReplacements": "बदलाव की अनुमति दें",
+              "requireAPhotoForDamage": "नुकसान के दावों के लिए फ़ोटो ज़रूरी",
+              "requestWindowHoursAfterDelivery": "अनुरोध की अवधि (डिलीवरी के बाद घंटे)",
+              "policyNoteShownToCustomers": "ग्राहकों को दिखने वाला नीति नोट",
+              "savePolicy": "नीति सहेजें",
+              "storeDetailsSaved": "दुकान की जानकारी सहेजी गई",
+              "contactDetailsSaved": "संपर्क जानकारी सहेजी गई",
+              "returnsPolicySaved": "वापसी नीति सहेजी गई"
+            }
+          }
+        },
+        "support": {
+          "page": {
+            "conversation": "बातचीत",
+            "customer": "ग्राहक",
+            "topic": "विषय",
+            "priority": "प्राथमिकता",
+            "status": "स्थिति",
+            "assigned": "सौंपा गया",
+            "unassigned": "किसी को नहीं सौंपा",
+            "updated": "अपडेट",
+            "conversationsStartedFromCustomerAccounts": "ग्राहक खातों से शुरू हुई बातचीत। जवाब उनके सूचना केंद्र में पहुँचते हैं।",
+            "subjectTicketNoOrCustomer": "विषय, टिकट नं. या ग्राहक",
+            "all": "सभी",
+            "mine": "मेरे"
+          },
+          "id": {
+            "page": {
+              "conversationNotFound": "बातचीत नहीं मिली",
+              "allConversations": "सभी बातचीत"
+            },
+            "components": {
+              "conversation": {
+                "conversation": "बातचीत",
+                "attachment": "अटैचमेंट",
+                "replyToTheCustomer": "ग्राहक को जवाब दें",
+                "sendReply": "जवाब भेजें",
+                "replySent": "जवाब भेजा गया"
+              },
+              "ticketSidebar": {
+                "handle": "संभालें",
+                "status": "स्थिति",
+                "priority": "प्राथमिकता",
+                "assignedTo": "किसे सौंपा",
+                "unassigned": "किसी को नहीं सौंपा",
+                "context": "संदर्भ",
+                "customer": "ग्राहक",
+                "order": "ऑर्डर",
+                "product": "प्रोडक्ट",
+                "opened": "खोला गया",
+                "internalNotes": "आंतरिक नोट",
+                "onlyYourTeamSeesThese": "केवल आपकी टीम इसे देख सकती है।",
+                "addANote": "नोट जोड़ें",
+                "saveNote": "नोट सहेजें",
+                "statusUpdated": "स्थिति अपडेट हुई",
+                "supportStatus": {
+                  "open": "खुला",
+                  "pending": "लंबित",
+                  "resolved": "हल हुआ",
+                  "closed": "बंद"
+                },
+                "priorityUpdated": "प्राथमिकता अपडेट हुई",
+                "supportPriority": {
+                  "low": "कम",
+                  "normal": "सामान्य",
+                  "high": "ज़्यादा",
+                  "urgent": "तत्काल"
+                },
+                "assignmentUpdated": "सौंपना अपडेट हुआ",
+                "noteAdded": "नोट जोड़ा गया"
+              }
+            }
+          }
+        },
+        "team": {
+          "page": {
+            "admins": "एडमिन और",
+            "decideWhoCanSignIn": "तय करें कि इस डैशबोर्ड में कौन साइन इन कर सकता है और हर व्यक्ति क्या कर सकता है।",
+            "admins2": "एडमिन",
+            "roles": "भूमिकाएँ"
+          },
+          "components": {
+            "admins": {
+              "adminCreatedTheySetUp": "एडमिन बनाया गया — पहली बार लॉगिन पर वे दो-चरणीय साइन-इन सेट करेंगे",
+              "adminUpdated": "एडमिन अपडेट हुआ",
+              "couldNotUpdate": "अपडेट नहीं हो सका",
+              "admin": "एडमिन",
+              "role": "भूमिका",
+              "on": "चालू",
+              "notYet": "अभी नहीं",
+              "lastSignIn": "आख़िरी साइन-इन",
+              "never": "कभी नहीं",
+              "status": "स्थिति",
+              "suspend": "निलंबित करें",
+              "reactivate": "फिर से सक्रिय करें",
+              "addAdmin": "एडमिन जोड़ें",
+              "addAnAdmin": "एडमिन जोड़ें",
+              "name": "नाम",
+              "email": "ईमेल",
+              "temporaryPassword": "अस्थायी पासवर्ड",
+              "atLeast10CharactersWith": "अक्षरों और अंकों के साथ कम से कम 10 वर्ण। सुरक्षित तरीके से साझा करें।",
+              "chooseARole": "भूमिका चुनें",
+              "cancel": "रद्द करें",
+              "createAdmin": "एडमिन बनाएँ"
+            },
+            "roles": {
+              "roleSaved": "भूमिका सहेजी गई",
+              "roleDeleted": "भूमिका हटाई गई",
+              "couldNotDelete": "हटाया नहीं जा सका",
+              "newRole": "नई भूमिका",
+              "builtInRole": "पहले से बनी भूमिका",
+              "customRole": "कस्टम भूमिका",
+              "system": "सिस्टम",
+              "permissionAdmin": "{length} अनुमतियाँ · {memberCount} एडमिन",
+              "view": "देखें",
+              "edit": "बदलें",
+              "deleteRole": "भूमिका {name} हटाएँ?",
+              "delete": "हटाएँ",
+              "role": "भूमिका · {name}",
+              "roleName": "भूमिका का नाम",
+              "description": "विवरण",
+              "whatThisRoleCanDo": "यह भूमिका क्या कर सकती है",
+              "close": "बंद करें",
+              "cancel": "रद्द करें",
+              "saveRole": "भूमिका सहेजें"
+            }
+          }
+        },
+        "components": {
+          "dashboardPanels": {
+            "bestSellers": "बेस्ट सेलर्स",
+            "noSalesYet": "अभी कोई बिक्री नहीं",
+            "bestSellersAppearAfterThe": "पहले ऑर्डर के बाद बेस्ट सेलर्स दिखेंगे।",
+            "sold": "{unitsSold} बिके",
+            "lowStock": "कम स्टॉक",
+            "everyPackIsAboveIts": "हर पैक अपने चेतावनी स्तर से ऊपर है।",
+            "left": "{stock} बाकी",
+            "newCustomers": "नए ग्राहक",
+            "noCustomersYet": "अभी कोई ग्राहक नहीं।",
+            "allProducts": "सभी प्रोडक्ट"
+          },
+          "revenueChart": {
+            "ordersBookedPerDayFor": "पिछले 14 दिनों में रोज़ बुक हुए ऑर्डर",
+            "bookedCollectedOrders": "{date}: {money} बुक, {money2} प्राप्त, {orders} ऑर्डर",
+            "booked": "बुक हुआ",
+            "collected": "प्राप्त"
+          }
+        }
+      },
+      "login": {
+        "page": {
+          "staffPortal": "स्टाफ़ पोर्टल",
+          "runTheKitchenTheOrders": "रसोई, ऑर्डर और <em0>दुकान</em0> एक ही जगह से चलाएँ।",
+          "admin": "एडमिन",
+          "signInToTheDashboard": "<em0>डैशबोर्ड</em0> में साइन इन करें",
+          "twoStepVerificationIsRequired": "एडमिन खातों के लिए दो-चरणीय सत्यापन ज़रूरी है।"
+        }
+      }
+    },
+    "error": {
+      "somethingWentWrong": "कुछ गड़बड़ हो गई",
+      "aLittleHiccup": "एक छोटी सी <em0>रुकावट</em0>",
+      "weCouldnTLoadThis": "हम यह पेज लोड नहीं कर सके। कृपया फिर से कोशिश करें — बार-बार ऐसा हो तो हमारी टीम को बताएँ।",
+      "tryAgain": "फिर से कोशिश करें",
+      "goHome": "होम पर जाएँ"
+    },
+    "notFound": {
+      "thisPageHasBeenSnacked": "यह पेज कोई <em0>नाश्ते में खा गया</em0>",
+      "thePageYouReLooking": "आप जो पेज ढूँढ रहे हैं वह मौजूद नहीं है या हटा दिया गया है।",
+      "shopTheCollection": "संग्रह देखें",
+      "home": "होम",
+      "needHelpContactUs": "मदद चाहिए? हमसे संपर्क करें"
+    }
+  },
+  "components": {
+    "about": {
+      "aboutCta": {
+        "tasteTheTradition": "परंपरा का स्वाद लें",
+        "bringingTraditionToYourHome": "परंपरा को आपके घर तक ला रहे हैं",
+        "exploreOurDeliciousRangeOf": "हमारे स्वादिष्ट फरसाण की रेंज देखें और आज ही असली स्वाद का आनंद लें!",
+        "shopNow": "अभी खरीदें"
+      },
+      "aboutHero": {
+        "brassBowlsOfSevBhakharwadi": "सेव, भाखरवड़ी और वेफ़र्स के पीतल के कटोरे",
+        "aboutUs": "हमारे बारे में",
+        "bringingTheTasteOfTradition": "<em0>परंपरा</em0> के स्वाद को <em1>जीवंत</em1> बना रहे हैं",
+        "weArePassionateAboutCreating": "हम घर जैसा असली, स्वादिष्ट और बेहतरीन गुणवत्ता वाला फरसाण बनाने के लिए समर्पित हैं।",
+        "ourStory": "हमारी कहानी"
+      },
+      "aboutStory": {
+        "brassBowlOfGujaratiMixture": "मूँगफली और काजू के साथ गुजराती मिक्सचर का पीतल का कटोरा",
+        "ourStory": "हमारी कहानी",
+        "aLegacyOfTasteA": "स्वाद की विरासत,<br0></br0><em1>गुणवत्ता का वादा</em1>",
+        "knowMore": "और जानें"
+      },
+      "aboutValues": {
+        "ourValues": "हमारे मूल्य",
+        "traditionQualityHappiness": "परंपरा,<br0></br0>गुणवत्ता और खुशी",
+        "weBelieveInKeepingOur": "हम अपनी परंपराओं को जीवित रखने, गुणवत्ता से कोई समझौता न करने और अपने फरसाण के हर कौर से खुशी फैलाने में विश्वास करते हैं।"
+      },
+      "aboutWhy": {
+        "whyChooseUs": "हमें ही क्यों चुनें",
+        "theTasteYouTrust": "आपका भरोसेमंद स्वाद"
+      }
+    },
+    "account": {
+      "accountNav": {
+        "account": "खाता",
+        "signedInAs": "इस रूप में साइन इन",
+        "signOut": "साइन आउट"
+      },
+      "googleButton": {
+        "continueWithGoogle": "Google के साथ जारी रखें",
+        "or": "या"
+      },
+      "loginForm": {
+        "setUpTwoStepVerification": "दो-चरणीय सत्यापन सेट करें",
+        "addThisKeyToAn": "यह कुंजी ऑथेंटिकेटर ऐप (Google Authenticator, 1Password, Authy) में जोड़ें, फिर 6 अंकों का कोड दर्ज करें।",
+        "openInAuthenticatorApp": "ऑथेंटिकेटर ऐप में खोलें",
+        "enterThe6DigitCode": "अपने ऑथेंटिकेटर ऐप से 6 अंकों का कोड दर्ज करें।",
+        "verificationCode": "सत्यापन कोड",
+        "verifyAndSignIn": "सत्यापित करें और साइन इन करें",
+        "email": "ईमेल",
+        "password": "पासवर्ड",
+        "forgotYourPassword": "पासवर्ड भूल गए?",
+        "signIn": "साइन इन करें"
+      },
+      "orderActions": {
+        "orderCancelled": "ऑर्डर रद्द हुआ",
+        "couldNotCancel": "रद्द नहीं हो सका",
+        "cancel": "{orderNumber} रद्द करें?",
+        "cancelledOrdersCanTBe": "रद्द किए गए ऑर्डर वापस नहीं लाए जा सकते, पर आप फिर से ऑर्डर कर सकते हैं।",
+        "reason": "कारण",
+        "orderedByMistakeNeedTo": "गलती से ऑर्डर हुआ, आइटम बदलने हैं…",
+        "keepOrder": "ऑर्डर रखें",
+        "cancelOrder": "ऑर्डर रद्द करें",
+        "instructionsUpdated": "निर्देश अपडेट हुए",
+        "ourTeamHasBeenNotified": "हमारी टीम को सूचित कर दिया गया है।",
+        "notUpdated": "अपडेट नहीं हुआ",
+        "deliveryInstructions": "डिलीवरी निर्देश",
+        "notesForOurTeam": "हमारी टीम के लिए नोट",
+        "close": "बंद करें",
+        "save": "सहेजें",
+        "thankYouForTheFeedback": "प्रतिक्रिया के लिए धन्यवाद",
+        "notSubmitted": "सबमिट नहीं हुआ",
+        "yourRating": "आपकी रेटिंग",
+        "comments": "टिप्पणियाँ",
+        "cancel2": "रद्द करें",
+        "submit": "सबमिट करें"
+      },
+      "orderTimeline": {
+        "orderProgress": "ऑर्डर की प्रगति"
+      },
+      "passwordForms": {
+        "theLinkExpiresIn30": "लिंक 30 मिनट में समाप्त होता है। न मिले तो अपना स्पैम फ़ोल्डर देखें।",
+        "email": "ईमेल",
+        "sendResetLink": "रीसेट लिंक भेजें",
+        "thisResetLinkIsIncomplete": "यह रीसेट लिंक अधूरा है। <link0>नया लिंक माँगें</link0>।",
+        "yourPasswordHasBeenChanged": "आपका पासवर्ड बदल गया है और सभी डिवाइस से साइन आउट कर दिया गया है।",
+        "signIn": "साइन इन करें",
+        "newPassword": "नया पासवर्ड",
+        "atLeast10CharactersWith": "अक्षरों और अंकों के साथ कम से कम 10 वर्ण।",
+        "confirmNewPassword": "नए पासवर्ड की पुष्टि करें",
+        "setNewPassword": "नया पासवर्ड सेट करें",
+        "verifying": "सत्यापन हो रहा है",
+        "thankYouYourEmailAddress": "धन्यवाद — आपके ईमेल पते की पुष्टि हो गई है।",
+        "goToYourAccount": "अपने खाते में जाएँ"
+      },
+      "registerForm": {
+        "fullName": "पूरा नाम",
+        "email": "ईमेल",
+        "mobileNumber": "मोबाइल नंबर",
+        "usedOnlyForDeliveryUpdates": "केवल डिलीवरी अपडेट के लिए उपयोग होता है।",
+        "password": "पासवर्ड",
+        "atLeast10CharactersWith": "अक्षरों और अंकों के साथ कम से कम 10 वर्ण।",
+        "confirmPassword": "पासवर्ड की पुष्टि करें",
+        "createAccount": "खाता बनाएँ",
+        "byCreatingAnAccountYou": "खाता बनाकर आप हमारी <a0>शर्तों</a0> और <a1>गोपनीयता नीति</a1> से सहमत होते हैं।"
+      },
+      "returnDialog": {
+        "uploadFailed": "अपलोड विफल",
+        "requestSubmitted": "अनुरोध सबमिट हुआ",
+        "weLlReviewItAnd": "हम इसकी समीक्षा करके जल्द ही आपको बताएँगे।",
+        "requestNotSubmitted": "अनुरोध सबमिट नहीं हुआ",
+        "requestAReturn": "वापसी का अनुरोध करें",
+        "requestAReplacement": "बदलाव का अनुरोध करें",
+        "selectTheAffectedItemsAnd": "प्रभावित आइटम चुनें और बताएँ कि क्या गड़बड़ हुई।",
+        "items": "आइटम",
+        "quantityOf": "{name} की मात्रा",
+        "reason": "कारण",
+        "details": "विवरण",
+        "tellUsWhatHappenedAt": "बताएँ क्या हुआ (कम से कम 10 वर्ण)।",
+        "photosUpTo4": "फ़ोटो (4 तक)",
+        "attachedPhoto": "लगाई गई फ़ोटो",
+        "removePhoto": "फ़ोटो हटाएँ",
+        "uploading": "अपलोड हो रहा है…",
+        "add": "जोड़ें",
+        "cancel": "रद्द करें",
+        "submitRequest": "अनुरोध सबमिट करें"
+      },
+      "status": {
+        "payment": "भुगतान {value}"
+      }
+    },
+    "admin": {
+      "adminNav": {
+        "admin": "एडमिन",
+        "viewStorefront": "दुकान देखें"
+      },
+      "adminShell": {
+        "staffOnly": "केवल स्टाफ़ के लिए",
+        "thisAreaIsForThe": "यह हिस्सा जय अंबे नमकीन टीम के लिए है। एडमिन खाते से साइन इन करें।",
+        "goToAdminSignIn": "एडमिन साइन इन पर जाएँ",
+        "closeMenu": "मेनू बंद करें",
+        "openMenu": "मेनू खोलें",
+        "signOut": "साइन आउट"
+      },
+      "imageField": {
+        "removeImage": "छवि हटाएँ",
+        "cover": "कवर",
+        "uploading": "अपलोड हो रहा है",
+        "addImage": "छवि जोड़ें"
+      },
+      "kit": {
+        "confirm": {
+          "thisCannotBeUndone": "इसे वापस नहीं किया जा सकता।",
+          "cancel": "रद्द करें",
+          "delete": "हटाएँ"
+        },
+        "list": {
+          "nothingHereYet": "अभी यहाँ कुछ नहीं",
+          "pageOfTotal": "पेज {page} / {totalPages} · कुल {total}",
+          "prev": "पिछला",
+          "next": "अगला",
+          "total": "कुल {total}"
+        }
+      },
+      "productForm": {
+        "productUpdated": "प्रोडक्ट अपडेट हुआ",
+        "productCreated": "प्रोडक्ट बनाया गया",
+        "basics": "मूल जानकारी",
+        "productName": "प्रोडक्ट का नाम",
+        "shortDescription": "छोटा विवरण",
+        "fullDescription": "पूरा विवरण",
+        "category": "श्रेणी",
+        "chooseACategory": "श्रेणी चुनें",
+        "details": "विवरण",
+        "ingredients": "सामग्री",
+        "separateWithCommas": "अल्पविराम से अलग करें",
+        "highlights": "मुख्य बातें",
+        "onePerLine": "हर पंक्ति में एक",
+        "storage": "भंडारण",
+        "shelfLife": "शेल्फ़ लाइफ़",
+        "tags": "टैग",
+        "separateWithCommasUsedBy": "अल्पविराम से अलग करें — खोज में उपयोग होता है",
+        "searchAppearance": "खोज में दिखावट",
+        "seoTitle": "SEO शीर्षक",
+        "seoDescription": "SEO विवरण",
+        "photos": "फ़ोटो",
+        "firstPhotoIsTheCover": "पहली फ़ोटो कवर है",
+        "visibility": "दृश्यता",
+        "visibleInTheShop": "दुकान में दिखता है",
+        "featured": "खास",
+        "bestSeller": "बेस्ट सेलर",
+        "showOnHomepage": "होम पेज पर दिखाएँ",
+        "sortOrder": "क्रम",
+        "lowerNumbersAppearFirst": "छोटे अंक पहले दिखते हैं",
+        "saveChanges": "बदलाव सहेजें",
+        "createProduct": "प्रोडक्ट बनाएँ",
+        "cancel": "रद्द करें"
+      },
+      "productVariantsPanel": {
+        "packSizesStock": "पैक साइज़ और स्टॉक",
+        "packSize": "पैक साइज़",
+        "unit": "इकाई",
+        "price": "कीमत (₹)",
+        "salePrice": "सेल कीमत (₹)",
+        "stock": "स्टॉक",
+        "lowStockAlert": "कम स्टॉक चेतावनी",
+        "active": "सक्रिय",
+        "removePack": "पैक हटाएँ",
+        "addPack": "पैक जोड़ें",
+        "sku": "SKU"
+      }
+    },
+    "checkout": {
+      "addressFields": {
+        "fullName": "पूरा नाम",
+        "mobileNumber": "मोबाइल नंबर",
+        "whatsappNumber": "WhatsApp नंबर",
+        "houseFlatBuildingStreet": "मकान / फ़्लैट, बिल्डिंग, गली",
+        "apartmentSocietyOptional": "अपार्टमेंट, सोसाइटी (वैकल्पिक)",
+        "pinCode": "PIN कोड",
+        "checkingDelivery": "डिलीवरी जाँची जा रही है…",
+        "weDeliverHere": "हम यहाँ डिलीवरी करते हैं",
+        "sorryWeDonTDeliver": "क्षमा करें, हम अभी इस PIN कोड पर डिलीवरी नहीं करते।",
+        "areaLocality": "इलाका / मोहल्ला",
+        "city": "शहर",
+        "state": "राज्य",
+        "landmark": "लैंडमार्क"
+      },
+      "addressForm": {
+        "pleaseCheckTheHighlightedFields": "कृपया ऊपर हाइलाइट किए गए फ़ील्ड जाँचें।",
+        "saveAs": "इस रूप में सहेजें",
+        "deliveryPin": "डिलीवरी पिन",
+        "makeThisMyDefaultAddress": "इसे मेरा डिफ़ॉल्ट पता बनाएँ",
+        "cancel": "रद्द करें"
+      },
+      "cartView": {
+        "packEach": "{packLabel} पैक · हर एक {money}",
+        "onlyAvailable": " केवल {availableQuantity} उपलब्ध।",
+        "changeTo": "{availableQuantity} करें",
+        "remove": "हटाएँ",
+        "couponApplied": "कूपन लागू हुआ",
+        "appliedYouSave": "लागू · आपकी बचत",
+        "couponCode": "कूपन कोड",
+        "enterCode": "कोड दर्ज करें",
+        "apply": "लागू करें",
+        "yourCartIsEmpty": "आपका कार्ट खाली है",
+        "freshWafersAndNamkeenAre": "ताज़ा वेफ़र्स और नमकीन बस कुछ टैप दूर हैं।",
+        "itemsInYourCart": "आपके कार्ट के आइटम",
+        "continueShopping": "← खरीदारी जारी रखें",
+        "orderSummary": "ऑर्डर सारांश",
+        "proceedToCheckout": "चेकआउट करें",
+        "pleaseResolveTheHighlightedItems": "चेकआउट से पहले कृपया हाइलाइट किए गए आइटम ठीक करें।",
+        "payOnDeliveryUpiQr": "डिलीवरी पर भुगतान · UPI / QR या नकद",
+        "startShopping": "खरीदारी शुरू करें"
+      },
+      "checkoutSummary": {
+        "yourOrder": "आपका ऑर्डर",
+        "needsAttentionInCart": "कार्ट में ध्यान देने की ज़रूरत",
+        "placeOrder": "ऑर्डर दें · {money}",
+        "someItemsNeedAttentionReview": "कुछ आइटम पर ध्यान देना ज़रूरी है। <link0>अपना कार्ट देखें</link0>।",
+        "finalPricesDeliveryChargeAnd": "अंतिम कीमतें, डिलीवरी शुल्क और उपलब्धता ऑर्डर देते समय हमारे सिस्टम द्वारा तय होती हैं।"
+      },
+      "checkoutView": {
+        "yourCartIsEmpty": "आपका कार्ट खाली है",
+        "addAFewFavouritesBefore": "चेकआउट से पहले कुछ पसंदीदा चीज़ें जोड़ें।",
+        "chooseADeliveryAddress": "डिलीवरी पता चुनें।",
+        "orderNotPlaced": "ऑर्डर नहीं दिया जा सका",
+        "deliveryAddress": "डिलीवरी पता",
+        "saveAndDeliverHere": "सहेजें और यहाँ पहुँचाएँ",
+        "addressSaved": "पता सहेजा गया",
+        "thisPinCodeIsOutside": "यह PIN कोड हमारे डिलीवरी क्षेत्र से बाहर है, इसलिए इस ऑर्डर के लिए इस्तेमाल नहीं हो सकता।",
+        "paymentOnDelivery": "डिलीवरी पर भुगतान",
+        "thereSNothingToPay": "अभी कुछ भुगतान नहीं करना है। ऑर्डर पहुँचने पर हमारे डिलीवरी पार्टनर को भुगतान करें — अपनी पसंद बताएँ।",
+        "preferredPaymentMethod": "पसंदीदा भुगतान तरीका",
+        "decideAtDelivery": "डिलीवरी पर तय करूँगा",
+        "chooseWhenYourOrderArrives": "ऑर्डर पहुँचने पर चुनें",
+        "scanOurQrWithAny": "किसी भी UPI ऐप से हमारा QR स्कैन करें",
+        "payOurDeliveryTeamIn": "हमारी डिलीवरी टीम को नकद दें",
+        "deliveryInstructions": "डिलीवरी निर्देश",
+        "notesForOurTeam": "हमारी टीम के लिए नोट",
+        "eGPleaseCallBefore": "जैसे डिलीवरी से पहले कॉल करें। 5 पैक न हों तो 3 भेज दें।",
+        "shopNow": "अभी खरीदें"
+      },
+      "locationPicker": {
+        "deliveryLocation": "डिलीवरी स्थान",
+        "pinSetAt": "पिन {value}, {value2} पर लगाया गया",
+        "tapTheMapToDrop": "अपने दरवाज़े पर पिन लगाने के लिए मैप पर टैप करें",
+        "useMyLocation": "मेरा स्थान उपयोग करें",
+        "clear": "साफ़ करें",
+        "mapToChooseYourDelivery": "डिलीवरी स्थान चुनने का मैप",
+        "thePinIsOptionalBut": "पिन वैकल्पिक है पर हमारी डिलीवरी टीम को आप तक पहुँचने में मदद करता है। यह केवल इस डिलीवरी के लिए हमारे स्टाफ़ के साथ साझा होता है।",
+        "geoUnavailable": "इस ब्राउज़र में स्थान उपलब्ध नहीं है।",
+        "geoDenied": "स्थान की अनुमति नहीं दी गई। इसके बजाय आप मैप पर पिन लगा सकते हैं।",
+        "geoFailed": "हमें आपका स्थान नहीं मिल सका। कृपया मैप पर पिन लगाएँ।"
+      },
+      "orderSummary": {
+        "itemsMrp": "आइटम (MRP)",
+        "productDiscounts": "प्रोडक्ट छूट",
+        "subtotal": "उप-योग",
+        "coupon": "कूपन{value}",
+        "delivery": "डिलीवरी",
+        "total": "कुल",
+        "youVeUnlockedFreeDelivery": "आपको मुफ़्त डिलीवरी मिल गई है।",
+        "add": "जोड़ें",
+        "moreForFreeDelivery": "और, मुफ़्त डिलीवरी के लिए",
+        "otherwise": "(वरना {money})",
+        "progressToFreeDelivery": "मुफ़्त डिलीवरी की ओर प्रगति"
+      },
+      "savedAddresses": {
+        "savedAddresses": "सहेजे गए पते",
+        "mapPinSaved": "मैप पिन सहेजा गया",
+        "outsideOurDeliveryArea": "हमारे डिलीवरी क्षेत्र से बाहर",
+        "addANewAddress": "नया पता जोड़ें"
+      },
+      "signInPrompt": {
+        "yourCartOrdersAndWishlist": "आपका कार्ट, ऑर्डर और विशलिस्ट आपके खाते में सहेजे जाते हैं, ताकि हर डिवाइस पर मिलें।",
+        "signIn": "साइन इन करें",
+        "createAccount": "खाता बनाएँ",
+        "staffAccount": "स्टाफ़ खाता",
+        "youReSignedInWith": "आप स्टाफ़ खाते से साइन इन हैं। खरीदारी और ग्राहक पेज केवल ग्राहक खातों के लिए हैं।",
+        "goToDashboard": "डैशबोर्ड पर जाएँ"
+      }
+    },
+    "contact": {
+      "contactForm": {
+        "messageSent": "संदेश भेजा गया",
+        "thankYouForWritingTo": "हमें लिखने के लिए धन्यवाद। हमारी टीम हर संदेश पढ़ती है और आमतौर पर एक दिन में ईमेल या फ़ोन से जवाब देती है।",
+        "sendAnotherMessage": "एक और संदेश भेजें",
+        "yourName": "आपका नाम",
+        "email": "ईमेल",
+        "mobileNumber": "मोबाइल नंबर",
+        "topic": "विषय",
+        "message": "संदेश",
+        "tellUsHowWeCan": "बताएँ हम कैसे मदद कर सकते हैं — ऑर्डर नंबर, थोक ऑर्डर की मात्रा, कुछ भी उपयोगी।",
+        "weOnlyUseYourDetails": "आपकी जानकारी केवल इस संदेश का जवाब देने के लिए उपयोग होती है।",
+        "sendMessage": "संदेश भेजें"
+      }
+    },
+    "home": {
+      "categoryArches": {
+        "shopByCategory": "श्रेणी के अनुसार खरीदें"
+      },
+      "heroBanners": {
+        "featured": "खास",
+        "carousel": "कैरोसेल"
+      },
+      "heroCarousel": {
+        "featured": "खास"
+      },
+      "heroControls": {
+        "showSlideOf": "स्लाइड {value} / {count} दिखाएँ",
+        "previousSlide": "पिछली स्लाइड",
+        "nextSlide": "अगली स्लाइड"
+      },
+      "heroSlide": {
+        "of": "{value} / {count}"
+      },
+      "sections": {
+        "categories": {
+          "categories": "श्रेणियाँ",
+          "carousel": "कैरोसेल"
+        },
+        "categoryArch": {
+          "explore": "देखें"
+        },
+        "categoryControls": {
+          "previousCategory": "पिछली श्रेणी",
+          "show": "{name} दिखाएँ",
+          "nextCategory": "अगली श्रेणी"
+        },
+        "cta": {
+          "aLittleSomethingSpecial": "कुछ खास"
+        },
+        "howItWorks": {
+          "theProcess": "प्रक्रिया",
+          "fromBrowsingToYourDoorstep": "देखने से लेकर आपके दरवाज़े तक, ऑर्डर करने में बस कुछ कदम।",
+          "browseProducts": "प्रोडक्ट देखें"
+        },
+        "products": {
+          "viewAllProducts": "सभी प्रोडक्ट देखें"
+        },
+        "reviewLetter": {
+          "outOf5Stars": "5 में से {rating} स्टार",
+          "verifiedPurchase": "सत्यापित खरीद",
+          "customer": "ग्राहक"
+        },
+        "reviews": {
+          "previousReview": "पिछली समीक्षा",
+          "nextReview": "अगली समीक्षा",
+          "of": "{value} / {total}"
+        },
+        "story": {
+          "brassBowlOfNamkeenBefore": "बलुआ पत्थर के मंदिर के सामने नमकीन का पीतल का कटोरा",
+          "ourStory": "हमारी कहानी",
+          "aLegacyOfTasteA": "स्वाद की विरासत,<br0></br0><em1>गुणवत्ता</em1> का वादा",
+          "knowMore": "और जानें"
+        },
+        "whyChooseUs": {
+          "whyChooseUs": "हमें ही क्यों चुनें"
+        }
+      }
+    },
+    "layout": {
+      "announcementBar": {
+        "freeDeliveryOnOrdersAbove": "{paise} से ज़्यादा के ऑर्डर पर मुफ़्त डिलीवरी",
+        "freeDeliveryOnEveryOrder": "हर ऑर्डर पर मुफ़्त डिलीवरी",
+        "authenticGujaratiTaste": "असली गुजराती स्वाद",
+        "callWhatsapp91": "कॉल / WhatsApp: +91"
+      },
+      "footerBrand": {
+        "facebook": "Facebook",
+        "instagram": "Instagram",
+        "youtube": "YouTube",
+        "followOurJourney": "हमारे सफ़र से जुड़ें",
+        "socialMedia": "सोशल मीडिया"
+      },
+      "footerContact": {
+        "letSConnect": "आइए जुड़ें",
+        "haveAQuestionWeD": "कोई सवाल है? हमें आपसे सुनना अच्छा लगेगा।",
+        "callUs": "हमें कॉल करें",
+        "whatsapp": "WhatsApp",
+        "email": "ईमेल",
+        "location": "स्थान"
+      },
+      "headerActions": {
+        "searchProducts": "प्रोडक्ट खोजें",
+        "wishlist": "विशलिस्ट",
+        "savedItems": "सहेजे गए आइटम",
+        "notifications": "सूचनाएँ{value}",
+        "yourAccount": "आपका खाता",
+        "signIn": "साइन इन करें",
+        "cart": "कार्ट{value}",
+        "itemsInCart": "कार्ट में आइटम"
+      },
+      "headerNav": {
+        "primary": "मुख्य",
+        "shop": "दुकान",
+        "categories": "श्रेणियाँ"
+      },
+      "header": {
+        "openMenu": "मेनू खोलें"
+      },
+      "legalPage": {
+        "lastUpdated": "आख़िरी अपडेट {updated}"
+      },
+      "logo": {
+        "home": "{name} — होम"
+      },
+      "mobileMenu": {
+        "mobile": "मोबाइल",
+        "categories": "श्रेणियाँ",
+        "account": "खाता",
+        "signIn": "साइन इन करें",
+        "wishlist": "विशलिस्ट {value}",
+        "orders": "ऑर्डर",
+        "notifications": "सूचनाएँ {value}",
+        "about": "हमारे बारे में",
+        "contact": "संपर्क"
+      },
+      "newsletterForm": {
+        "youReSubscribedWatchYour": "आपने सब्सक्राइब कर लिया है। हमारी अगली ताज़ा खेप के लिए इनबॉक्स देखते रहें।",
+        "emailAddress": "ईमेल पता",
+        "enterYourEmailAddress": "अपना ईमेल पता दर्ज करें",
+        "subscribe": "सब्सक्राइब करें"
+      },
+      "newsletterSection": {
+        "stayConnected": "जुड़े रहें",
+        "aLittleInspirationDelivered": "थोड़ी प्रेरणा, आप तक।",
+        "aNoteFromUs": "हमारी ओर से एक नोट",
+        "beautifulThingsDeserveToBe": "सुंदर चीज़ें बाँटी जानी चाहिए।",
+        "theArtOfEverydayLiving": "रोज़मर्रा जीवन की कला",
+        "aLittleMoreInspiration": "थोड़ी और<br0></br0><em1>प्रेरणा।</em1>",
+        "getTheLatestCollectionsThoughtful": "नए संग्रह, उपयोगी अपडेट और खास ऑफ़र सीधे अपने इनबॉक्स में पाएँ।",
+        "somethingLovelyIsOnIts": "कुछ प्यारा आ रहा है",
+        "theNewsletter": "न्यूज़लेटर",
+        "stayInTheKnow": "जानकारी में रहें।",
+        "freshUpdatesExclusiveOffersAnd": "ताज़ा अपडेट, खास ऑफ़र और कुछ विशेष।",
+        "thoughtfulUpdatesOnlyNoUnnecessary": "केवल उपयोगी अपडेट। आपके इनबॉक्स में बेकार भीड़ नहीं।"
+      },
+      "pageHero": {
+        "breadcrumb": "ब्रेडक्रंब",
+        "freeDeliveryAbove": "{paise} से ऊपर मुफ़्त डिलीवरी",
+        "freeDelivery": "मुफ़्त डिलीवरी",
+        "payOnDelivery": "डिलीवरी पर भुगतान",
+        "friedFreshInSmallBatches": "छोटी खेप में ताज़ा तला हुआ"
+      },
+      "searchBrowse": {
+        "recentSearches": "हाल की खोजें",
+        "browseCategories": "श्रेणियाँ देखें"
+      },
+      "searchDialog": {
+        "searchProducts": "प्रोडक्ट खोजें",
+        "searchBananaWafersBhakharwadiNamkeen": "केले के वेफ़र्स, भाखरवड़ी, नमकीन खोजें…",
+        "searching": "खोज रहे हैं",
+        "closeSearch": "खोज बंद करें",
+        "in": "{name} में",
+        "matchingProducts": "मिलते प्रोडक्ट",
+        "noMatchesFor": "“{term}” के लिए कुछ नहीं मिला",
+        "tryAShorterWordOr": "छोटा शब्द आज़माएँ, या ऊपर कोई श्रेणी देखें।",
+        "toMove": "हिलाने के लिए",
+        "toOpen": "खोलने के लिए",
+        "viewAllResultsFor": "“{term}” के सभी परिणाम देखें",
+        "browseAllProducts": "सभी प्रोडक्ट देखें"
+      },
+      "searchResultItem": {
+        "packSizes": " · {length} पैक साइज़",
+        "from": "शुरुआत ",
+        "soldOut": "बिक गया"
+      },
+      "siteChrome": {
+        "chatWithUsOnWhatsapp": "WhatsApp पर हमसे बात करें"
+      },
+      "siteFooter": {
+        "moreThanJustAStore": "सिर्फ़ एक दुकान से ज़्यादा",
+        "rootedInTraditionMadeFor": "परंपरा में जड़ें,<br0></br0><em1>आज के लिए बना।</em1>",
+        "discoverThoughtfulCreationsTimelessTraditions": "सोच-समझकर बनी रचनाएँ, सदाबहार परंपराएँ और सुंदर बारीकियाँ खोजें जो रोज़ के पलों को और खास बनाती हैं।",
+        "explore": "देखें",
+        "home": "होम",
+        "shopAll": "सब खरीदें",
+        "categories": "श्रेणियाँ",
+        "ourStory": "हमारी कहानी",
+        "contact": "संपर्क",
+        "information": "जानकारी",
+        "privacyPolicy": "गोपनीयता नीति",
+        "termsConditions": "नियम और शर्तें",
+        "returnPolicy": "वापसी नीति",
+        "shippingPolicy": "शिपिंग नीति",
+        "trackAnOrder": "ऑर्डर ट्रैक करें",
+        "allRightsReserved": "© {value} {storeName}. सर्वाधिकार सुरक्षित।",
+        "madeWith": "बनाया",
+        "inGujarat": "गुजरात में",
+        "backToTop": "ऊपर जाएँ",
+        "love": "प्यार से"
+      }
+    },
+    "notifications": {
+      "notificationCenter": {
+        "filterNotifications": "सूचनाएँ फ़िल्टर करें",
+        "searchNotifications": "सूचनाएँ खोजें",
+        "allTypes": "सभी प्रकार",
+        "selected": "{size} चुने गए",
+        "selectAll": "सब चुनें",
+        "markRead": "पढ़ा हुआ चिह्नित करें",
+        "markUnread": "अपठित चिह्नित करें",
+        "star": "स्टार करें",
+        "unstar": "स्टार हटाएँ",
+        "delete": "हटाएँ",
+        "markAllAsRead": "सब पढ़ा हुआ चिह्नित करें",
+        "youReAllCaughtUp": "आपने सब देख लिया है",
+        "noMatchingNotifications": "कोई मिलती सूचना नहीं",
+        "orderUpdatesRepliesAndAnnouncements": "ऑर्डर अपडेट, जवाब और घोषणाएँ यहाँ दिखेंगी।",
+        "select": "{title} चुनें",
+        "unread": "(अपठित)",
+        "markAsUnread": "अपठित चिह्नित करें",
+        "markAsRead": "पढ़ा हुआ चिह्नित करें",
+        "deleteNotification": "सूचना हटाएँ",
+        "loadMore": "और लोड करें"
+      }
+    },
+    "product": {
+      "cartControl": {
+        "currentlySoldOut": "फ़िलहाल बिक गया",
+        "addToCart": "कार्ट में जोड़ें",
+        "quantityOf": "{label} {packLabel} की मात्रा"
+      },
+      "categoryRail": {
+        "categories": "श्रेणियाँ",
+        "allProducts": "सभी प्रोडक्ट"
+      },
+      "filterPanel": {
+        "search": "खोजें",
+        "searchProducts": "प्रोडक्ट खोजें",
+        "nameOrIngredient": "नाम या सामग्री",
+        "price": "कीमत",
+        "minimumPrice": "न्यूनतम कीमत",
+        "maximumPrice": "अधिकतम कीमत",
+        "min": "न्यूनतम",
+        "apply": "लागू करें",
+        "packSize": "पैक साइज़",
+        "customerRating": "ग्राहक रेटिंग",
+        "minimumRating": "न्यूनतम रेटिंग",
+        "anyRating": "कोई भी रेटिंग",
+        "n4Above": "4★ और ऊपर",
+        "n3Above": "3★ और ऊपर",
+        "availability": "उपलब्धता",
+        "inStockOnly": "केवल स्टॉक में"
+      },
+      "gallery": {
+        "productImages": "प्रोडक्ट की छवियाँ",
+        "showImage": "छवि {value} दिखाएँ",
+        "openFullScreenImage": "पूरी स्क्रीन पर छवि खोलें",
+        "previousImage": "पिछली छवि",
+        "nextImage": "अगली छवि",
+        "images": "{name} की छवियाँ",
+        "close": "बंद करें"
+      },
+      "productBrowser": {
+        "filters": "फ़िल्टर",
+        "refine": "सीमित करें",
+        "clearAll": "सब साफ़ करें",
+        "filters2": "फ़िल्टर{value}",
+        "product": "प्रोडक्ट",
+        "removeFilter": "फ़िल्टर हटाएँ",
+        "sort": "क्रम:",
+        "nothingMatchesJustYet": "अभी कुछ नहीं मिला",
+        "tryADifferentSearchOr": "कोई दूसरी खोज आज़माएँ, या और देखने के लिए फ़िल्टर हटाएँ।",
+        "clearFilters": "फ़िल्टर हटाएँ",
+        "loadingMoreProducts": "और प्रोडक्ट लोड हो रहे हैं",
+        "couldnTLoadMoreRetry": "और लोड नहीं हुआ — फिर कोशिश करें",
+        "thatSTheWholePantry": "बस, इतना ही है।",
+        "refineProducts": "प्रोडक्ट सीमित करें",
+        "showResults": "परिणाम दिखाएँ"
+      },
+      "productCardBuy": {
+        "regularPrice": "मूल कीमत",
+        "currentlySoldOut": "फ़िलहाल बिक गया",
+        "inCart": "{label} कार्ट में",
+        "addToCart": "कार्ट में जोड़ें"
+      },
+      "productCardMedia": {
+        "soldOut": "बिक गया",
+        "bestSeller": "बेस्ट सेलर",
+        "off": "{saving}% छूट"
+      },
+      "productCard": {
+        "review": "({compactCount} समीक्षा)",
+        "packSizeFor": "{name} के लिए पैक साइज़",
+        "onlyLeft": "केवल {availableQuantity} बाकी"
+      },
+      "purchasePanel": {
+        "thisProductIsCurrentlyUnavailable": "यह प्रोडक्ट फ़िलहाल उपलब्ध नहीं है।",
+        "linkCopied": "लिंक कॉपी हुआ",
+        "inclusiveOfAllTaxesPer": "सभी करों सहित · प्रति {packLabel} पैक",
+        "chooseAPackSize": "पैक साइज़ चुनें",
+        "soldOut": "बिक गया",
+        "outOfStockCheckBack": "स्टॉक में नहीं — जल्द फिर देखें।",
+        "onlyPacksLeft": "केवल {availableQuantity} पैक बाकी",
+        "inStockPackedFresh": "स्टॉक में, ताज़ा पैक किया हुआ",
+        "inYourCart": "आपके कार्ट में",
+        "buyNow": "अभी खरीदें",
+        "quantity": "मात्रा",
+        "addToCart": "कार्ट में जोड़ें{value}",
+        "freeDeliveryOnOrdersOf": "{paise} या उससे ज़्यादा के ऑर्डर पर <strong0>मुफ़्त डिलीवरी</strong0>। उससे कम पर {paise2} डिलीवरी शुल्क लगता है।",
+        "freeDeliveryOnEveryOrder": "हर ऑर्डर पर मुफ़्त डिलीवरी।",
+        "payByUpiQrOr": "{estimatedDeliveryText}। डिलीवरी पर UPI/QR या नकद से भुगतान करें।",
+        "shareThisProduct": "यह प्रोडक्ट साझा करें"
+      },
+      "reportProduct": {
+        "thanksForLettingUsKnow": "बताने के लिए धन्यवाद",
+        "ourTeamWillLookInto": "हमारी टीम इसकी जाँच करेगी। आप खाता → सहायता में आगे की जानकारी देख सकते हैं।",
+        "reportNotSent": "रिपोर्ट नहीं भेजी गई",
+        "reportAProblemWithThis": "इस प्रोडक्ट की समस्या बताएँ",
+        "reportAProduct": "प्रोडक्ट की शिकायत करें",
+        "subject": "विषय",
+        "eGWrongLabelQuality": "जैसे गलत लेबल, गुणवत्ता की चिंता",
+        "whatSWrong": "क्या गड़बड़ है?",
+        "cancel": "रद्द करें",
+        "sendReport": "रिपोर्ट भेजें"
+      },
+      "reviews": {
+        "youHaveAlreadyReviewedThis": "आप इस प्रोडक्ट की समीक्षा पहले ही कर चुके हैं",
+        "reviewsAreForVerifiedPurchases": "समीक्षाएँ केवल सत्यापित खरीद के लिए हैं",
+        "youCanReviewThisProduct": "इस प्रोडक्ट वाला ऑर्डर पहुँचने के बाद आप समीक्षा कर सकते हैं।",
+        "couldNotStartAReview": "समीक्षा शुरू नहीं हो सकी",
+        "thankYouForYourReview": "आपकी समीक्षा के लिए धन्यवाद",
+        "itWillAppearHereOnce": "हमारी टीम की स्वीकृति के बाद यह यहाँ दिखेगी।",
+        "reviewNotSubmitted": "समीक्षा सबमिट नहीं हुई",
+        "customerReviews": "ग्राहक समीक्षाएँ",
+        "noReviewsYet": "अभी कोई समीक्षा नहीं",
+        "writeAReview": "समीक्षा लिखें",
+        "onlyCustomersWhoHaveReceived": "केवल वे ग्राहक समीक्षा कर सकते हैं जिन्हें यह प्रोडक्ट मिला है।",
+        "beTheFirstToShare": "बताने वाले पहले व्यक्ति बनें कि आपको कैसा लगा।",
+        "verifiedPurchase": "· सत्यापित खरीद",
+        "showMoreReviews": "और समीक्षाएँ दिखाएँ",
+        "reviewThisProduct": "इस प्रोडक्ट की समीक्षा करें",
+        "yourReviewHelpsOtherSnack": "आपकी समीक्षा दूसरे नमकीन प्रेमियों को सही चुनाव में मदद करती है।",
+        "yourRating": "आपकी रेटिंग",
+        "title": "शीर्षक",
+        "yourReview": "आपकी समीक्षा",
+        "freshnessTasteCrunchPackaging": "ताज़गी, स्वाद, कुरकुरापन, पैकिंग…",
+        "cancel": "रद्द करें",
+        "submitReview": "समीक्षा सबमिट करें",
+        "linkedToYourDeliveredOrder": "आपके पहुँचे हुए ऑर्डर से जुड़ा। <link0>ऑर्डर देखें</link0>"
+      },
+      "skeletons": {
+        "loadingProducts": "प्रोडक्ट लोड हो रहे हैं"
+      },
+      "wishlistButton": {
+        "removeFromWishlist": "{label} को विशलिस्ट से हटाएँ",
+        "saveToWishlist": "{label} को विशलिस्ट में सहेजें"
+      }
+    },
+    "shop": {
+      "shopCounter": {
+        "freeDeliveryAbove": "{paise} से ऊपर मुफ़्त डिलीवरी",
+        "freeDelivery": "मुफ़्त डिलीवरी",
+        "payOnDelivery": "डिलीवरी पर भुगतान",
+        "friedFreshInSmallBatches": "छोटी खेप में ताज़ा तला हुआ",
+        "categories": "श्रेणियाँ",
+        "all": "सभी",
+        "allSnacks": "सभी नमकीन",
+        "everyFamily": "हर प्रकार"
+      },
+      "shopExperience": {
+        "products": "प्रोडक्ट",
+        "product": "{length}{value} प्रोडक्ट",
+        "appliedFilters": "लागू फ़िल्टर",
+        "removeFilter": "फ़िल्टर हटाएँ",
+        "clearAll": "सब साफ़ करें",
+        "nothingMatchesJustYet": "अभी कुछ नहीं मिला",
+        "tryADifferentSearchOr": "कोई दूसरी खोज आज़माएँ, या और देखने के लिए फ़िल्टर हटाएँ।",
+        "clearFilters": "फ़िल्टर हटाएँ",
+        "loadingMoreProducts": "और प्रोडक्ट लोड हो रहे हैं",
+        "couldnTLoadMoreRetry": "और लोड नहीं हुआ — फिर कोशिश करें",
+        "thatSEverythingOnThe": "बस, इतना ही है।",
+        "sortAndFilter": "क्रम और फ़िल्टर",
+        "showResults": "परिणाम दिखाएँ",
+        "resultsFor": "“{q}” के परिणाम",
+        "allSnacks": "सभी नमकीन"
+      },
+      "shopFilters": {
+        "sortBy": "क्रम",
+        "sortProducts": "प्रोडक्ट का क्रम",
+        "packSize": "पैक साइज़",
+        "price": "कीमत",
+        "minimumPrice": "न्यूनतम कीमत",
+        "maximumPrice": "अधिकतम कीमत",
+        "min": "न्यूनतम",
+        "apply": "लागू करें",
+        "customerRating": "ग्राहक रेटिंग",
+        "minimumRating": "न्यूनतम रेटिंग",
+        "anyRating": "कोई भी रेटिंग",
+        "n4Above": "4★ और ऊपर",
+        "n3Above": "3★ और ऊपर",
+        "availability": "उपलब्धता",
+        "inStockOnly": "केवल स्टॉक में"
+      },
+      "shopMasthead": {
+        "breadcrumb": "ब्रेडक्रंब",
+        "home": "होम",
+        "shop": "दुकान",
+        "theFarsanCounter": "फरसाण काउंटर",
+        "wafersSlicedThinBhakharwadiRolled": "पतले कटे वेफ़र्स, हाथ से लपेटी भाखरवड़ी, सही तरह से छौंका नमकीन — हर पैक छोटी खेप में तला और उसी दिन सील किया गया।"
+      },
+      "shopProduct": {
+        "soldOut": "बिक गया",
+        "bestSeller": "बेस्ट सेलर",
+        "off": "{saving}% छूट",
+        "review": "({compactCount} समीक्षा)",
+        "packSizeFor": "{name} के लिए पैक साइज़",
+        "soldOut2": "(बिक गया)",
+        "onlyLeft": "केवल {availableQuantity} बाकी"
+      },
+      "shopSkeleton": {
+        "loadingProducts": "प्रोडक्ट लोड हो रहे हैं"
+      },
+      "shopToolbar": {
+        "searchProducts": "प्रोडक्ट खोजें",
+        "nameOrIngredient": "नाम या सामग्री",
+        "clearSearch": "खोज साफ़ करें",
+        "sortAndFilterApplied": "क्रम और फ़िल्टर, {filterCount} लागू",
+        "sortAndFilter": "क्रम और फ़िल्टर",
+        "filters": "फ़िल्टर",
+        "inStockOnly": "केवल स्टॉक में",
+        "chooseView": "व्यू चुनें",
+        "sort": "क्रम:",
+        "switchCategory": "श्रेणी बदलें",
+        "allSnacks": "सभी नमकीन"
+      }
+    },
+    "support": {
+      "threadComposer": {
+        "messageNotSent": "संदेश नहीं भेजा गया",
+        "uploadFailed": "अपलोड विफल",
+        "writeAMessage": "संदेश लिखें",
+        "writeAMessage2": "संदेश लिखें…",
+        "attachmentPreview": "अटैचमेंट पूर्वावलोकन",
+        "removeAttachment": "अटैचमेंट हटाएँ",
+        "photo": "फ़ोटो",
+        "send": "भेजें"
+      },
+      "thread": {
+        "attachment": "अटैचमेंट",
+        "seen": " · देखा गया"
+      }
+    },
+    "ui": {
+      "choice": {
+        "decreaseQuantity": "मात्रा घटाएँ",
+        "increaseQuantity": "मात्रा बढ़ाएँ",
+        "star": "{n} स्टार"
+      },
+      "dialog": {
+        "close": "बंद करें"
+      },
+      "field": {
+        "optional": "वैकल्पिक"
+      },
+      "misc": {
+        "outOf5Stars": "5 में से {value} स्टार",
+        "regularPrice": "मूल कीमत",
+        "off": "{value}% छूट"
+      },
+      "toast": {
+        "dismiss": "बंद करें"
+      }
+    }
+  },
+  "providers": {
+    "shopProvider": {
+      "shoppingIsForCustomerAccounts": "खरीदारी ग्राहक खातों के लिए है",
+      "youAreSignedInAs": "आप स्टाफ़ के रूप में साइन इन हैं।",
+      "addedToCart": "कार्ट में जोड़ा गया",
+      "couldNotAddToCart": "कार्ट में नहीं जोड़ा जा सका",
+      "savedToWishlist": "विशलिस्ट में सहेजा गया",
+      "removedFromWishlist": "विशलिस्ट से हटाया गया",
+      "wishlistNotUpdated": "विशलिस्ट अपडेट नहीं हुई",
+      "cartNotUpdated": "कार्ट अपडेट नहीं हुआ"
+    }
+  },
+  "meta": {
+    "forgotPassword": "पासवर्ड भूल गए",
+    "signIn": "साइन इन करें",
+    "createAnAccount": "खाता बनाएँ",
+    "resetPassword": "पासवर्ड रीसेट करें",
+    "verifyEmail": "ईमेल सत्यापित करें",
+    "ourStory": "हमारी कहानी",
+    "yourAccount": "आपका खाता",
+    "notifications": "सूचनाएँ",
+    "yourCart": "आपका कार्ट",
+    "allCategories": "सभी श्रेणियाँ",
+    "checkout": "चेकआउट",
+    "contactUs": "हमसे संपर्क करें",
+    "questionsAboutAnOrderBulk": "ऑर्डर, थोक ऑर्डर या हमारे नमकीन के बारे में सवाल? जय अंबे नमकीन टीम से संपर्क करें।",
+    "privacyPolicy": "गोपनीयता नीति",
+    "shopAllSnacks": "सभी नमकीन खरीदें",
+    "bananaWafersPotatoWafersBhakharwadi": "केले के वेफ़र्स, आलू के वेफ़र्स, भाखरवड़ी, चाट पूरी और गुजराती नमकीन — ताज़ा, छोटी खेप में बना और घर तक पहुँचाया।",
+    "returnsReplacements": "वापसी और बदलाव",
+    "shippingPolicy": "शिपिंग नीति",
+    "termsOfService": "सेवा की शर्तें",
+    "admin": "एडमिन",
+    "adminSignIn": "एडमिन साइन इन",
+    "siteTitle": "जय अंबे नमकीन — असली गुजराती नमकीन",
+    "siteName": "जय अंबे नमकीन",
+    "siteDescription": "ताज़ा केले के वेफ़र्स, आलू के वेफ़र्स, भाखरवड़ी, चाट पूरी और गुजराती नमकीन, छोटी खेप में बनाकर आपके दरवाज़े तक पहुँचाए जाते हैं।",
+    "categoryNotFound": "श्रेणी नहीं मिली",
+    "productNotFound": "प्रोडक्ट नहीं मिला"
+  },
+  "labels": {
+    "overview": "अवलोकन",
+    "sales": "बिक्री",
+    "catalogue": "कैटलॉग",
+    "storefront": "दुकान",
+    "engagement": "जुड़ाव",
+    "team": "टीम",
+    "admin": "एडमिन",
+    "dashboard": "डैशबोर्ड",
+    "orders": "ऑर्डर",
+    "returns": "वापसी",
+    "customers": "ग्राहक",
+    "coupons": "कूपन",
+    "products": "प्रोडक्ट",
+    "categories": "श्रेणियाँ",
+    "banners": "बैनर",
+    "homepage": "होम पेज",
+    "deliveryAreas": "डिलीवरी क्षेत्र",
+    "storeSettings": "दुकान सेटिंग्स",
+    "support": "सहायता",
+    "reviewsFeedback": "समीक्षाएँ और प्रतिक्रिया",
+    "contactMessages": "संपर्क संदेश",
+    "broadcasts": "प्रसारण",
+    "adminsRoles": "एडमिन और भूमिकाएँ",
+    "auditLog": "ऑडिट लॉग",
+    "addresses": "पते",
+    "notifications": "सूचनाएँ",
+    "wishlist": "विशलिस्ट",
+    "allProducts": "सभी प्रोडक्ट",
+    "bestSellers": "बेस्ट सेलर्स",
+    "newArrivals": "नए आगमन",
+    "topRated": "सबसे ज़्यादा रेटिंग",
+    "home": "होम",
+    "shopAll": "सब खरीदें",
+    "placed": "दिया गया",
+    "payment": "भुगतान",
+    "total": "कुल",
+    "status": "स्थिति",
+    "order": "ऑर्डर",
+    "overallOrder": "पूरा ऑर्डर",
+    "sellerQuality": "विक्रेता और गुणवत्ता",
+    "delivery": "डिलीवरी",
+    "googleSignInIsNotAvailableRightNow": "Google साइन-इन अभी उपलब्ध नहीं है। कृपया अपना ईमेल और पासवर्ड उपयोग करें।",
+    "thisGoogleAccountCannotBeUsedHere": "यह Google खाता यहाँ उपयोग नहीं किया जा सकता।",
+    "thisAccountHasBeenSuspendedPleaseContactSupport": "यह खाता निलंबित कर दिया गया है। कृपया सहायता से संपर्क करें।",
+    "googleSignInCouldNotBeCompletedPlease": "Google साइन-इन पूरा नहीं हो सका। कृपया फिर से कोशिश करें।",
+    "rateThisOrder": "इस ऑर्डर को रेटिंग दें",
+    "howWasYourOverallExperience": "आपका कुल अनुभव कैसा रहा?",
+    "rateTheSeller": "विक्रेता को रेटिंग दें",
+    "productQualityFreshnessAndPackaging": "प्रोडक्ट की गुणवत्ता, ताज़गी और पैकिंग।",
+    "rateTheDelivery": "डिलीवरी को रेटिंग दें",
+    "timelinessAndCourtesyOfOurDeliveryTeam": "हमारी डिलीवरी टीम की समय की पाबंदी और शिष्टता।",
+    "noLongerAvailablePleaseRemoveIt": "अब उपलब्ध नहीं — कृपया इसे हटाएँ।",
+    "outOfStockPleaseRemoveIt": "स्टॉक में नहीं — कृपया इसे हटाएँ।",
+    "notEnoughStockForThisQuantity": "इस मात्रा के लिए पर्याप्त स्टॉक नहीं है।",
+    "passwordsDoNotMatch": "पासवर्ड मेल नहीं खाते",
+    "enterYourName": "अपना नाम दर्ज करें",
+    "enterAValid10DigitMobileNumber": "मान्य 10 अंकों का मोबाइल नंबर दर्ज करें",
+    "chooseARating": "रेटिंग चुनें",
+    "pleaseWriteAtLeast10Characters": "कृपया कम से कम 10 वर्ण लिखें",
+    "thisVerificationLinkIsIncomplete": "यह सत्यापन लिंक अधूरा है।",
+    "featuredProducts": "खास प्रोडक्ट",
+    "whyChooseUs": "हमें ही क्यों चुनें",
+    "howItWorks": "यह कैसे काम करता है",
+    "customerReviews": "ग्राहक समीक्षाएँ",
+    "closingBanner": "अंतिम बैनर",
+    "photos": "फ़ोटो",
+    "rateList": "रेट लिस्ट",
+    "viewAll": "सब देखें",
+    "saveAddress": "पता सहेजें",
+    "signInToContinue": "जारी रखने के लिए साइन इन करें",
+    "jayAmbeNamkeen": "जय अंबे नमकीन",
+    "newCustomer": "नया ग्राहक",
+    "newOrder": "नया ऑर्डर",
+    "cancellation": "रद्दीकरण",
+    "orderNote": "ऑर्डर नोट",
+    "productReport": "प्रोडक्ट शिकायत",
+    "review": "समीक्षा",
+    "sellerFeedback": "विक्रेता प्रतिक्रिया",
+    "deliveryFeedback": "डिलीवरी प्रतिक्रिया",
+    "return": "वापसी",
+    "replacement": "बदलाव",
+    "orderUpdate": "ऑर्डर अपडेट",
+    "supportReply": "सहायता का जवाब",
+    "announcement": "घोषणा",
+    "offer": "ऑफ़र",
+    "message": "संदेश",
+    "generalQuestion": "सामान्य सवाल",
+    "problemWithAnOrder": "ऑर्डर में समस्या",
+    "reportAProduct": "प्रोडक्ट की शिकायत करें",
+    "deliveryComplaint": "डिलीवरी की शिकायत",
+    "accountHelp": "खाते में मदद",
+    "paymentQuestion": "भुगतान संबंधी सवाल",
+    "newest": "सबसे नया",
+    "priceLowToHigh": "कीमत: कम से ज़्यादा",
+    "priceHighToLow": "कीमत: ज़्यादा से कम",
+    "mostPopular": "सबसे लोकप्रिय",
+    "new": "नया",
+    "confirmed": "पुष्टि हुई",
+    "processing": "प्रक्रिया में",
+    "packed": "पैक हुआ",
+    "outForDelivery": "डिलीवरी के लिए निकला",
+    "delivered": "पहुँचाया गया",
+    "cancelled": "रद्द हुआ",
+    "returnRequested": "वापसी का अनुरोध",
+    "replacementRequested": "बदलाव का अनुरोध",
+    "returned": "वापस हुआ",
+    "replaced": "बदला गया",
+    "qrUpi": "QR / UPI",
+    "cash": "नकद",
+    "pending": "लंबित",
+    "paid": "भुगतान हुआ",
+    "refunded": "रिफ़ंड हुआ",
+    "void": "रद्द",
+    "packageArrivedDamaged": "पैकेज खराब हालत में आया",
+    "receivedTheWrongItem": "गलत आइटम मिला",
+    "itemMissingFromOrder": "ऑर्डर से आइटम गायब है",
+    "qualityOrFreshnessIssue": "गुणवत्ता या ताज़गी की समस्या",
+    "productPastBestBeforeDate": "प्रोडक्ट की अवधि समाप्त हो गई है",
+    "somethingElse": "कुछ और",
+    "viewDashboardAnalytics": "डैशबोर्ड एनालिटिक्स देखें",
+    "viewProductsAndCategories": "प्रोडक्ट और श्रेणियाँ देखें",
+    "createAndEditProductsAndCategories": "प्रोडक्ट और श्रेणियाँ बनाएँ और बदलें",
+    "viewOrders": "ऑर्डर देखें",
+    "updateOrderStatus": "ऑर्डर की स्थिति अपडेट करें",
+    "confirmPaymentCollection": "भुगतान प्राप्ति की पुष्टि करें",
+    "viewCustomerDetails": "ग्राहक की जानकारी देखें",
+    "suspendOrReactivateCustomers": "ग्राहकों को निलंबित या फिर से सक्रिय करें",
+    "moderateReviewsAndFeedback": "समीक्षाएँ और प्रतिक्रिया संभालें",
+    "manageCoupons": "कूपन संभालें",
+    "manageHomepageContentAndBanners": "होम पेज सामग्री और बैनर संभालें",
+    "manageStoreAndContactSettings": "दुकान और संपर्क सेटिंग्स संभालें",
+    "manageDeliverySettingsAndServiceAreas": "डिलीवरी सेटिंग्स और सेवा क्षेत्र संभालें",
+    "useTheAdminNotificationCentre": "एडमिन सूचना केंद्र उपयोग करें",
+    "sendBroadcastNotifications": "प्रसारण सूचनाएँ भेजें",
+    "viewSupportTickets": "सहायता टिकट देखें",
+    "replyToSupportTickets": "सहायता टिकट का जवाब दें",
+    "assignSupportTickets": "सहायता टिकट सौंपें",
+    "manageAdminUsersAndRoles": "एडमिन उपयोगकर्ता और भूमिकाएँ संभालें",
+    "viewTheAuditLog": "ऑडिट लॉग देखें",
+    "useAtLeast10Characters": "कम से कम 10 वर्ण उपयोग करें",
+    "useAtMost128Characters": "अधिकतम 128 वर्ण उपयोग करें",
+    "includeAtLeastOneLetterAndOneNumber": "कम से कम एक अक्षर और एक अंक शामिल करें",
+    "enterYourPassword": "अपना पासवर्ड दर्ज करें",
+    "enterThe6DigitCode": "6 अंकों का कोड दर्ज करें",
+    "useLowercaseLettersNumbersAndHyphens": "छोटे अंग्रेज़ी अक्षर, अंक और हाइफ़न उपयोग करें",
+    "sku240LettersNumbersOr": "SKU: 2-40 अक्षर, अंक, - या _",
+    "priceMustBeGreaterThanZero": "कीमत शून्य से ज़्यादा होनी चाहिए",
+    "salePriceMustBeLowerThanTheRegular": "सेल कीमत मूल कीमत से कम होनी चाहिए",
+    "addAtLeastOnePackSize": "कम से कम एक पैक साइज़ जोड़ें",
+    "eachPackSizeNeedsAUniqueSku": "हर पैक साइज़ का SKU अलग होना चाहिए",
+    "enterAValidCouponCode": "मान्य कूपन कोड दर्ज करें",
+    "enterTheCityNameNotThePinCode": "PIN कोड नहीं, शहर का नाम दर्ज करें",
+    "percentageMustBeBetween1And100": "प्रतिशत 1 से 100 के बीच होना चाहिए",
+    "expiryMustBeAfterTheStartDate": "समाप्ति तिथि शुरुआत की तिथि के बाद होनी चाहिए",
+    "selectAtLeastOneItem": "कम से कम एक आइटम चुनें",
+    "invalidIdentifier": "अमान्य पहचानकर्ता",
+    "enterAValid6DigitPinCode": "मान्य 6 अंकों का PIN कोड दर्ज करें",
+    "enterAValidEmailAddress": "मान्य ईमेल पता दर्ज करें",
+    "amountMustBeAWholeNumberOfPaise": "राशि पैसे की पूर्ण संख्या होनी चाहिए",
+    "linkMustBeAPathStartingWith": "लिंक / से शुरू होने वाला पाथ होना चाहिए",
+    "enterAValidUrlStartingWithHttps": "https:// से शुरू होने वाला मान्य URL दर्ज करें",
+    "invalidImageUrl": "अमान्य छवि URL",
+    "shopNow": "अभी खरीदें",
+    "deliveredWithin2448Hours": "24–48 घंटों में डिलीवरी",
+    "chooseAtLeastOneRecipient": "कम से कम एक प्राप्तकर्ता चुनें",
+    "chooseExactlyOneCustomer": "ठीक एक ग्राहक चुनें",
+    "helpWithAnOrder": "ऑर्डर में मदद",
+    "bulkGiftingOrders": "थोक और उपहार ऑर्डर",
+    "feedback": "प्रतिक्रिया",
+    "active": "सक्रिय",
+    "inactive": "निष्क्रिय",
+    "archived": "संग्रहित",
+    "open": "खुला",
+    "resolved": "हल हुआ",
+    "closed": "बंद",
+    "approved": "स्वीकृत",
+    "rejected": "अस्वीकृत",
+    "hidden": "छिपा हुआ",
+    "published": "प्रकाशित",
+    "draft": "ड्राफ़्ट",
+    "suspended": "निलंबित",
+    "low": "कम",
+    "normal": "सामान्य",
+    "high": "ज़्यादा",
+    "urgent": "तत्काल",
+    "unpaid": "भुगतान नहीं हुआ",
+    "requested": "अनुरोध किया",
+    "completed": "पूरा हुआ",
+    "scheduled": "निर्धारित",
+    "sent": "भेजा गया",
+    "failed": "विफल",
+    "visible": "दिख रहा है",
+    "customer": "ग्राहक",
+    "inProgress": "प्रगति में"
+  },
+  "admin": {
+    "columns": {
+      "category": "श्रेणी",
+      "products": "प्रोडक्ट",
+      "liveTotal": "{live} लाइव · कुल {total}",
+      "order": "ऑर्डर",
+      "status": "स्थिति",
+      "visible": "दिख रहा है",
+      "hidden": "छिपा हुआ",
+      "edit": "{name} बदलें",
+      "delete": "{name} हटाएँ",
+      "code": "कोड",
+      "discount": "छूट",
+      "percentOff": "{value}% छूट",
+      "percentOffMax": "{value}% छूट (अधिकतम {max})",
+      "amountOff": "{amount} छूट",
+      "minOrder": "न्यूनतम ऑर्डर",
+      "used": "उपयोग हुआ",
+      "expires": "समाप्ति",
+      "never": "कभी नहीं",
+      "active": "सक्रिय",
+      "off": "बंद",
+      "product": "प्रोडक्ट",
+      "packs": "{count, plural, one {# पैक} other {# पैक}}",
+      "productStatus": {
+        "active": "सक्रिय",
+        "inactive": "निष्क्रिय",
+        "archived": "संग्रहित"
+      },
+      "tags": "टैग",
+      "featured": "खास",
+      "bestSeller": "बेस्ट सेलर",
+      "stock": "स्टॉक",
+      "from": "शुरुआत"
+    }
+  }
+}
