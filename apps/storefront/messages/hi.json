@@ -1376,7 +1376,8 @@
         "seeBestSellers": "बेस्ट सेलर देखें",
         "previous": "पिछला बैनर",
         "next": "अगला बैनर",
-        "slideOf": "{total} में से {current}"
+        "slideOf": "{total} में से {current}",
+        "madeInHimmatnagar": "हिम्मतनगर में ताज़ा तला हुआ"
       },
       "categoryStrip": {
         "shopByCategory": "श्रेणी के अनुसार खरीदें",

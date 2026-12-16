@@ -20,7 +20,7 @@ export function DeliveryBand({ delivery }: { delivery: PublicSettingsDTO['delive
       <div className="container-page">
         <div className="bg-herb text-paper grid gap-10 rounded-[28px] px-6 py-10 sm:px-10 md:py-14 lg:grid-cols-2 lg:gap-16 lg:px-14">
           <div>
-            <h2 id="home-delivery" className="text-[clamp(2rem,3.6vw,3rem)]">
+            <h2 id="home-delivery" className="text-[clamp(2.5rem,4.4vw,3.8rem)]">
               {t('title')}
             </h2>
             {delivery.coverageNote && (

@@ -1,6 +1,7 @@
 import { useTranslations } from 'next-intl';
 import { MapPin, Phone } from 'lucide-react';
 import { formatPaise } from '@jan/shared';
+import { cn } from '@/lib/cn';
 
 interface AnnouncementBarProps {
   announcement: string | null;
@@ -8,6 +9,8 @@ interface AnnouncementBarProps {
   coverageNote: string | null;
   freeDeliveryThreshold: number;
   phone: string | null;
+  /** Home page: sits over the hero photograph instead of on its own green strip. */
+  overlay?: boolean;
 }
 
 /**
@@ -19,6 +22,7 @@ export function AnnouncementBar({
   coverageNote,
   freeDeliveryThreshold,
   phone,
+  overlay = false,
 }: AnnouncementBarProps) {
   const t = useTranslations('components.layout.announcementBar');
   const lead = announcement ?? coverageNote;
@@ -27,11 +31,16 @@ export function AnnouncementBar({
       ? t('freeDeliveryOver', { paise: formatPaise(freeDeliveryThreshold) })
       : t('freeDeliveryOnEveryOrder');
   return (
-    <div className="bg-herb-deep text-paper text-[13px] leading-tight">
-      <div className="container-page flex min-h-9 items-center justify-center gap-6 py-2 md:justify-between">
-        <p className="flex items-center gap-2 text-center md:text-left">
+    <div
+      className={cn(
+        'text-paper relative z-50 text-[13px] leading-tight',
+        overlay ? 'border-paper/10 border-b bg-transparent' : 'bg-herb-deep',
+      )}
+    >
+      <div className="container-page flex h-9 items-center justify-center gap-6 md:justify-between">
+        <p className="flex min-w-0 items-center gap-2">
           <MapPin className="text-gold hidden size-3.5 shrink-0 sm:block" aria-hidden />
-          <span>{lead ?? free}</span>
+          <span className="truncate">{lead ?? free}</span>
         </p>
         <div className="text-paper/80 hidden items-center gap-6 md:flex">
           {lead && <p>{free}</p>}

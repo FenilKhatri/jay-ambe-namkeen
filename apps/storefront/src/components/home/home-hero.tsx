@@ -1,12 +1,12 @@
 'use client';
 
 import { useTranslations } from 'next-intl';
-import { ChevronLeft, ChevronRight, Clock, Flame, Wallet } from 'lucide-react';
+import { ArrowRight, ChevronLeft, ChevronRight, Clock, Flame, Wallet } from 'lucide-react';
 import Image from 'next/image';
 import Link from 'next/link';
 import { useState } from 'react';
 import type { BannerDTO } from '@jan/shared';
-import { joinTitle } from './section-heading';
+import { cn } from '@/lib/cn';
 
 type HeroBanner = Pick<
   BannerDTO,
@@ -25,9 +25,9 @@ type HeroBanner = Pick<
 /** Shown only when admin has no active banners. */
 const FALLBACK: HeroBanner = {
   id: 'fallback',
-  headline: 'Gujarati snacks,',
-  accent: 'fried fresh',
-  description: 'Small-batch wafers, bhakharwadi and namkeen from Himmatnagar.',
+  headline: 'Tradition in',
+  accent: 'every bite',
+  description: 'Small-batch wafers, bhakharwadi and namkeen, fried fresh in Himmatnagar.',
   image: { url: '/images/hero/hero-2.jpg', alt: 'Brass bowl heaped with Gujarati mixture' },
   mobileImage: null,
   ctaLabel: 'Shop all snacks',
@@ -36,10 +36,13 @@ const FALLBACK: HeroBanner = {
   secondaryCtaHref: null,
 };
 
+const pad = (n: number) => String(n).padStart(2, '0');
+
 /**
- * Methi-green hero. The brand name in Gujarati, set huge in haldi yellow, runs along the
- * bottom edge behind the photograph: the one loud moment on the page. Banners come from
- * admin; with more than one, shoppers page through them by hand (no autoplay).
+ * Full-bleed, full-height photograph with the header laid over it. The words sit on a dark
+ * wash on the left (at the bottom on phones) so any banner photo from admin stays readable.
+ * One orchestrated moment on load: the photo settles from a slow zoom while the words rise.
+ * With several banners, shoppers page through them by hand; nothing moves on its own.
  */
 export function HomeHero({
   banners,
@@ -63,79 +66,128 @@ export function HomeHero({
     <section
       aria-roledescription={slides.length > 1 ? 'carousel' : undefined}
       aria-label={t('featured')}
-      className="bg-herb-deep text-paper relative isolate overflow-hidden"
+      className="bg-herb-deep text-paper relative isolate -mt-[100px] flex h-[100svh] max-h-[1000px] min-h-[620px] flex-col overflow-hidden md:-mt-[108px]"
     >
-      {/* "Jay Ambe" in Gujarati: a supergraphic, cropped by the section's bottom edge. */}
-      <p
+      {slides.map((slide, i) => (
+        <div
+          key={slide.id}
+          aria-hidden={i !== index}
+          className={cn(
+            'absolute inset-0 -z-20 transition-opacity duration-1000 ease-out',
+            i === index ? 'opacity-100' : 'opacity-0',
+          )}
+        >
+          <Image
+            src={slide.image.url}
+            alt={i === index ? slide.image.alt : ''}
+            fill
+            priority={i === 0}
+            quality={85}
+            sizes="100vw"
+            className={cn(
+              'object-cover object-[72%_center]',
+              slide.mobileImage && 'hidden md:block',
+              i === index && 'animate-hero-settle',
+            )}
+          />
+          {slide.mobileImage && (
+            <Image
+              src={slide.mobileImage.url}
+              alt=""
+              fill
+              priority={i === 0}
+              quality={85}
+              sizes="100vw"
+              className={cn('object-cover md:hidden', i === index && 'animate-hero-settle')}
+            />
+          )}
+        </div>
+      ))}
+      {/* Washes in the brand's darkest green: left for the words, top for the header, bottom for the facts. */}
+      <div
         aria-hidden
-        lang="gu"
-        className="text-gold pointer-events-none absolute -bottom-[0.14em] left-1/2 -z-10 -translate-x-1/2 text-[clamp(6.5rem,22vw,20rem)] leading-[0.8] font-bold tracking-[-0.02em] whitespace-nowrap [font-stretch:78%] select-none"
-      >
-        જય અંબે
-      </p>
+        className="absolute inset-0 -z-10 bg-[linear-gradient(0deg,rgb(10_26_18/0.92)_0%,rgb(10_26_18/0.55)_42%,rgb(10_26_18/0.15)_70%)] md:bg-[linear-gradient(90deg,rgb(10_26_18/0.9)_0%,rgb(10_26_18/0.62)_36%,rgb(10_26_18/0.08)_68%)]"
+      />
+      <div
+        aria-hidden
+        className="absolute inset-x-0 top-0 -z-10 h-56 bg-[linear-gradient(180deg,rgb(10_26_18/0.7),transparent)]"
+      />
+      <div
+        aria-hidden
+        className="absolute inset-x-0 bottom-0 -z-10 hidden h-48 bg-[linear-gradient(0deg,rgb(10_26_18/0.7),transparent)] md:block"
+      />
 
-      <div className="container-page grid items-center gap-10 pt-10 pb-[clamp(6.5rem,19vw,16rem)] md:pt-14 lg:grid-cols-[minmax(0,1.05fr)_minmax(0,1fr)] lg:gap-16 lg:pt-14 lg:pb-[clamp(8rem,14vw,13rem)]">
-        <div key={banner.id} className="animate-fade-in">
-          <h1 className="max-w-[12ch] text-[clamp(3rem,7vw,6rem)] leading-[0.92] font-[680] tracking-[-0.035em] [font-stretch:78%]">
-            {joinTitle(banner.headline, banner.accent)}
+      <div className="container-page flex flex-1 flex-col justify-end pt-[100px] pb-10 md:justify-center md:pt-[108px] md:pb-0">
+        <div key={banner.id} className="max-w-[40rem]">
+          <p className="animate-fade-up text-gold flex items-center gap-3 text-[12px] font-semibold tracking-[0.28em] uppercase">
+            <span aria-hidden className="bg-gold h-px w-8" />
+            {t('madeInHimmatnagar')}
+          </p>
+          <h1 className="animate-fade-up mt-5 text-[clamp(3.3rem,8.2vw,7.8rem)] leading-[0.9] tracking-[-0.025em] [animation-delay:120ms] md:mt-7">
+            <span className="block">{banner.headline}</span>
+            {banner.accent && <em className="block text-[#F4CC6C]">{banner.accent}</em>}
           </h1>
-          <p className="text-paper/80 mt-6 max-w-md text-[17px] leading-relaxed md:text-[18px]">
+          <p className="animate-fade-up text-paper/80 mt-6 max-w-md text-[17px] leading-relaxed [animation-delay:240ms] md:mt-8 md:text-[18px]">
             {banner.description}
           </p>
-          <div className="mt-8 flex flex-wrap gap-3">
+          <div className="animate-fade-up mt-8 flex flex-wrap items-center gap-x-8 gap-y-4 [animation-delay:360ms] md:mt-10">
             <Link
               href={banner.ctaHref || '/products'}
-              className="bg-gold text-ink inline-flex h-13 items-center rounded-[12px] px-7 text-[16px] font-semibold transition-[filter] hover:brightness-95"
+              className="group bg-gold text-ink inline-flex h-14 items-center gap-4 rounded-full pr-2 pl-7 text-[16px] font-semibold transition-[filter] hover:brightness-105"
             >
               {banner.ctaLabel || t('shopAllSnacks')}
+              <span className="bg-ink text-paper inline-flex size-10 items-center justify-center rounded-full transition-transform duration-300 group-hover:translate-x-0.5">
+                <ArrowRight className="size-[18px]" aria-hidden />
+              </span>
             </Link>
             <Link
               href={banner.secondaryCtaHref || '/products?sort=popular'}
-              className="border-paper/35 hover:border-paper inline-flex h-13 items-center rounded-[12px] border px-6 text-[16px] font-semibold transition-colors"
+              className="decoration-paper/40 hover:decoration-gold text-[16px] font-medium underline decoration-1 underline-offset-[10px] transition-colors"
             >
               {banner.secondaryCtaLabel || t('seeBestSellers')}
             </Link>
           </div>
-          <ul className="text-paper/75 mt-10 flex flex-col gap-2.5 text-[15px] sm:flex-row sm:flex-wrap sm:gap-x-6">
-            {facts.map(({ Icon, text }) => (
-              <li key={text} className="flex items-center gap-2">
+        </div>
+      </div>
+
+      <div className="border-paper/15 relative border-t">
+        <div className="container-page flex min-h-[72px] items-center justify-between gap-6 py-4 pr-20 md:py-5 md:pr-24">
+          <ul className="text-paper/75 hidden flex-wrap gap-x-7 gap-y-2 text-[14px] sm:flex">
+            {facts.map(({ Icon, text }, i) => (
+              <li key={text} className={cn('flex items-center gap-2', i > 1 && 'max-lg:hidden')}>
                 <Icon className="text-gold size-4" aria-hidden />
                 {text}
               </li>
             ))}
           </ul>
-        </div>
-
-        <div className="relative lg:-mb-[clamp(3rem,7vw,7rem)]">
-          <div className="bg-herb relative aspect-[4/3] overflow-hidden rounded-[24px] sm:aspect-[16/11] lg:aspect-[1/1]">
-            <Image
-              key={banner.id}
-              src={banner.mobileImage?.url ?? banner.image.url}
-              alt={banner.image.alt}
-              fill
-              priority={index === 0}
-              sizes="(min-width: 1024px) 45vw, 100vw"
-              className="animate-fade-in object-cover object-[78%_center]"
-            />
-          </div>
           {slides.length > 1 && (
-            <div className="bg-paper text-ink absolute right-4 bottom-4 flex items-center gap-1 rounded-full p-1 text-[14px] font-medium">
+            <div className="flex shrink-0 items-center gap-4 text-[14px] tabular-nums">
+              <span aria-live="polite" className="text-paper/70 hidden items-center gap-3 sm:flex">
+                <span className="text-paper">{pad(index + 1)}</span>
+                <span aria-hidden className="bg-paper/25 relative h-px w-16">
+                  <span
+                    className="bg-gold absolute inset-y-0 left-0 transition-[width] duration-500"
+                    style={{ width: `${((index + 1) / slides.length) * 100}%` }}
+                  />
+                </span>
+                <span>{pad(slides.length)}</span>
+                <span className="sr-only">
+                  {t('slideOf', { current: index + 1, total: slides.length })}
+                </span>
+              </span>
               <button
                 type="button"
                 onClick={() => go(-1)}
                 aria-label={t('previous')}
-                className="hover:bg-cream inline-flex size-9 items-center justify-center rounded-full"
+                className="border-paper/30 hover:border-paper hover:bg-paper hover:text-ink inline-flex size-10 items-center justify-center rounded-full border transition-colors"
               >
                 <ChevronLeft className="size-4" />
               </button>
-              <span className="min-w-12 text-center tabular-nums" aria-live="polite">
-                {t('slideOf', { current: index + 1, total: slides.length })}
-              </span>
               <button
                 type="button"
                 onClick={() => go(1)}
                 aria-label={t('next')}
-                className="hover:bg-cream inline-flex size-9 items-center justify-center rounded-full"
+                className="border-paper/30 hover:border-paper hover:bg-paper hover:text-ink inline-flex size-10 items-center justify-center rounded-full border transition-colors"
               >
                 <ChevronRight className="size-4" />
               </button>

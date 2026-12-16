@@ -11,9 +11,7 @@ import { NewsletterForm } from './newsletter-form';
 function Column({ title, children }: { title: string; children: ReactNode }) {
   return (
     <div>
-      <h2 className="text-paper text-[1.05rem] font-semibold tracking-normal [font-stretch:100%]">
-        {title}
-      </h2>
+      <h2 className="text-paper font-sans text-[1.05rem] font-semibold tracking-normal">{title}</h2>
       <ul className="mt-4 flex flex-col gap-2.5">{children}</ul>
     </div>
   );
@@ -59,7 +57,7 @@ export async function SiteFooter() {
           </p>
 
           <div className="mt-10 max-w-md">
-            <h2 className="text-[1.05rem] font-semibold tracking-normal [font-stretch:100%]">
+            <h2 className="font-sans text-[1.05rem] font-semibold tracking-normal">
               {t('newsletterTitle')}
             </h2>
             <p className="text-paper/60 mt-1.5 mb-4 text-[14px]">{t('newsletterNote')}</p>

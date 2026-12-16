@@ -9,7 +9,13 @@ import type { NavCategory } from './header';
 import { dropLink, NavDropdown } from './nav-dropdown';
 
 /** Shop and the categories it holds, then the two pages people look for before buying. */
-export function HeaderNav({ categories }: { categories: NavCategory[] }) {
+export function HeaderNav({
+  categories,
+  overlay = false,
+}: {
+  categories: NavCategory[];
+  overlay?: boolean;
+}) {
   const t = useTranslations('components.layout.headerNav');
   const L = useLabel();
   const pathname = usePathname();
@@ -20,9 +26,11 @@ export function HeaderNav({ categories }: { categories: NavCategory[] }) {
         href={href}
         aria-current={active ? 'page' : undefined}
         className={cn(
-          'hover:text-herb-deep relative py-2 transition-colors',
+          'relative py-2 transition-colors',
+          overlay ? 'hover:text-paper' : 'hover:text-herb-deep',
+          active && (overlay ? 'text-paper' : 'text-herb-deep'),
           active &&
-            'text-herb-deep after:bg-gold after:absolute after:inset-x-0 after:-bottom-[3px] after:h-[3px] after:rounded-full',
+            'after:bg-gold after:absolute after:inset-x-0 after:-bottom-[3px] after:h-[3px] after:rounded-full',
         )}
       >
         {L(label)}
@@ -33,10 +41,17 @@ export function HeaderNav({ categories }: { categories: NavCategory[] }) {
   return (
     <nav
       aria-label={t('primary')}
-      className="text-ink-soft ml-6 hidden items-center gap-8 text-[15.5px] font-medium lg:flex xl:ml-10"
+      className={cn(
+        'ml-6 hidden items-center gap-8 text-[15.5px] font-medium lg:flex xl:ml-10',
+        overlay ? 'text-paper/85' : 'text-ink-soft',
+      )}
     >
       {navLink('/products', 'Shop all')}
-      <NavDropdown label={t('categories')} active={pathname.startsWith('/categories')}>
+      <NavDropdown
+        label={t('categories')}
+        active={pathname.startsWith('/categories')}
+        overlay={overlay}
+      >
         {categories.map((c) => (
           <Link key={c.slug} href={`/categories/${c.slug}`} className={dropLink}>
             {c.name}

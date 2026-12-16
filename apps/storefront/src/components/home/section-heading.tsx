@@ -37,7 +37,7 @@ export function SectionHeading({
         <h2
           id={id}
           className={cn(
-            'text-[clamp(2rem,3.8vw,3.1rem)]',
+            'text-[clamp(2.5rem,4.6vw,4rem)]',
             tone === 'paper' ? 'text-paper' : 'text-ink',
           )}
         >

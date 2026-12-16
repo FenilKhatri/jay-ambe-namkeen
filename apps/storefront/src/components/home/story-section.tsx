@@ -10,7 +10,7 @@ export function StorySection({ description }: { description: string }) {
       <div className="container-page">
         <div className="bg-cream grid overflow-hidden rounded-[28px] lg:grid-cols-2">
           <div className="flex flex-col justify-center px-6 py-12 sm:px-10 md:py-16 lg:px-14">
-            <h2 id="home-story" className="text-ink max-w-[16ch] text-[clamp(2rem,3.6vw,3rem)]">
+            <h2 id="home-story" className="text-ink max-w-[16ch] text-[clamp(2.5rem,4.4vw,3.8rem)]">
               {t('title')}
             </h2>
             <p className="text-ink-soft mt-5 max-w-md text-[17px] leading-relaxed">{description}</p>

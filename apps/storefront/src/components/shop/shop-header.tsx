@@ -81,7 +81,7 @@ export function ShopHeader({
           </li>
         </ol>
       </nav>
-      <h1 className="text-ink mt-4 text-[clamp(2.4rem,5.4vw,4.4rem)] leading-[0.95]">{heading}</h1>
+      <h1 className="text-ink mt-4 text-[clamp(2.8rem,6vw,5.2rem)] leading-[0.95]">{heading}</h1>
       {description && (
         <p className="text-muted mt-3 max-w-xl text-[17px] leading-relaxed">{description}</p>
       )}

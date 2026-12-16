@@ -13,10 +13,7 @@ export function CtaSection({ section }: { section: Section }) {
       <div className="container-page">
         <div className="bg-gold text-ink flex flex-col items-start gap-6 rounded-[28px] px-6 py-12 sm:px-10 md:flex-row md:items-end md:justify-between md:px-14 md:py-16">
           <div className="max-w-2xl">
-            <h2
-              id="home-cta"
-              className="text-[clamp(2.2rem,4.6vw,3.8rem)] leading-[0.95] font-[680] [font-stretch:78%]"
-            >
+            <h2 id="home-cta" className="text-[clamp(2.6rem,5.4vw,4.8rem)] leading-[0.95]">
               {title}
             </h2>
             {section.subtitle && (

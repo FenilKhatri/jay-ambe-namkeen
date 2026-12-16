@@ -9,7 +9,13 @@ import { cn } from '@/lib/cn';
 const SHORT: Record<Locale, string> = { en: 'EN', gu: 'ગુ', hi: 'हि' };
 
 /** Translate button: puts ?lang= on the current URL; the proxy stores it in a cookie for later pages. */
-export function LanguageSwitcher({ className }: { className?: string }) {
+export function LanguageSwitcher({
+  className,
+  overlay = false,
+}: {
+  className?: string;
+  overlay?: boolean;
+}) {
   const t = useTranslations('common');
   const locale = useLocale() as Locale;
   const [open, setOpen] = useState(false);
@@ -44,7 +50,10 @@ export function LanguageSwitcher({ className }: { className?: string }) {
         aria-haspopup="menu"
         aria-expanded={open}
         aria-label={t('language')}
-        className="hover:bg-cream inline-flex h-10 items-center gap-1 rounded-full px-2.5 text-[13px] font-semibold"
+        className={cn(
+          'inline-flex h-10 items-center gap-1 rounded-full px-2.5 text-[13px] font-semibold',
+          overlay ? 'hover:bg-paper/10' : 'hover:bg-cream',
+        )}
       >
         <Languages className="size-[19px]" strokeWidth={1.7} />
         <span aria-hidden>{SHORT[locale]}</span>

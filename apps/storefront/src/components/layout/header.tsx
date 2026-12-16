@@ -2,6 +2,7 @@
 
 import { useTranslations } from 'next-intl';
 import { Menu } from 'lucide-react';
+import { usePathname } from 'next/navigation';
 import { useEffect, useState } from 'react';
 import { cn } from '@/lib/cn';
 import { useSession } from '@/providers/session-provider';
@@ -45,6 +46,11 @@ export function Header({
   const [menuOpen, setMenuOpen] = useState(false);
   const [searchOpen, setSearchOpen] = useState(false);
   const [scrolled, setScrolled] = useState(false);
+  const pathname = usePathname();
+  // On the home page the bar and header sit transparently over the full-bleed hero
+  // (which is pulled up beneath them) until the shopper scrolls.
+  const overHero = pathname === '/';
+  const overlay = overHero && !scrolled;
 
   useEffect(() => {
     const onScroll = () => setScrolled(window.scrollY > 8);
@@ -81,12 +87,16 @@ export function Header({
         coverageNote={coverageNote}
         freeDeliveryThreshold={freeDeliveryThreshold}
         phone={phone}
+        overlay={overHero}
       />
 
       <header
         className={cn(
-          'bg-paper/95 sticky top-0 z-40 border-b backdrop-blur-md transition-colors duration-200',
-          scrolled ? 'border-line' : 'border-transparent',
+          'sticky top-0 z-40 border-b transition-[background-color,border-color,color] duration-300',
+          overlay
+            ? 'text-paper border-transparent bg-transparent'
+            : 'bg-paper/95 text-ink backdrop-blur-md',
+          !overlay && (scrolled ? 'border-line' : 'border-transparent'),
         )}
       >
         <div className={cn('container-page flex items-center gap-4', HEADER_HEIGHT)}>
@@ -94,13 +104,25 @@ export function Header({
             type="button"
             onClick={() => setMenuOpen(true)}
             aria-label={t('openMenu')}
-            className="hover:bg-cream -ml-2 inline-flex size-10 items-center justify-center rounded-full lg:hidden"
+            className={cn(
+              '-ml-2 inline-flex size-10 items-center justify-center rounded-full lg:hidden',
+              overlay ? 'hover:bg-paper/10' : 'hover:bg-cream',
+            )}
           >
             <Menu className="size-[22px]" strokeWidth={1.7} />
           </button>
-          <Logo name={storeName} logoUrl={logoUrl} tone="brand" size="header" />
-          <HeaderNav categories={categories} />
-          <HeaderActions accountHref={accountHref} onSearch={() => setSearchOpen(true)} />
+          <Logo
+            name={storeName}
+            logoUrl={logoUrl}
+            tone={overlay ? 'paper-gold' : 'brand'}
+            size="header"
+          />
+          <HeaderNav categories={categories} overlay={overlay} />
+          <HeaderActions
+            accountHref={accountHref}
+            onSearch={() => setSearchOpen(true)}
+            overlay={overlay}
+          />
         </div>
       </header>
 

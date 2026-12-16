@@ -93,7 +93,7 @@ async function HomeContent() {
 function HomeFallback() {
   return (
     <div aria-busy>
-      <Skeleton className="bg-herb-deep h-[min(80svh,720px)] min-h-[520px] w-full rounded-none" />
+      <Skeleton className="bg-herb-deep -mt-[100px] h-[100svh] max-h-[1000px] min-h-[620px] w-full rounded-none md:-mt-[108px]" />
       <div className="container-page grid grid-cols-2 gap-5 py-20 md:grid-cols-4">
         {Array.from({ length: 4 }, (_, i) => (
           <Skeleton key={i} className="aspect-square rounded-[18px]" />

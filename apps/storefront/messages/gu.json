@@ -1376,7 +1376,8 @@
         "seeBestSellers": "સૌથી વધુ વેચાતા જુઓ",
         "previous": "પાછલું બેનર",
         "next": "આગલું બેનર",
-        "slideOf": "{total}માંથી {current}"
+        "slideOf": "{total}માંથી {current}",
+        "madeInHimmatnagar": "હિંમતનગરમાં તાજું તળેલું"
       },
       "categoryStrip": {
         "shopByCategory": "શ્રેણી પ્રમાણે ખરીદો",

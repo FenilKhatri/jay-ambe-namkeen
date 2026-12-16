@@ -25,7 +25,7 @@ async function CategoryGrid() {
           <div className="bg-cream relative aspect-square overflow-hidden rounded-[18px]">
             {c.image && <Image src={c.image.url} alt={c.image.alt} fill sizes="(min-width: 1024px) 25vw, 50vw" className="object-cover transition-transform duration-500 group-hover:scale-[1.04] motion-reduce:transition-none" />}
           </div>
-          <h2 className="text-ink group-hover:text-herb mt-3.5 text-[19px] tracking-[-0.01em] [font-stretch:100%]">{c.name}</h2>
+          <h2 className="text-ink group-hover:text-herb mt-3.5 font-sans text-[19px] font-semibold tracking-[-0.01em]">{c.name}</h2>
           {c.description && <p className="text-muted mt-1 line-clamp-2 text-[14.5px]">{c.description}</p>}
         </Link>
       ))}

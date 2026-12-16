@@ -1376,7 +1376,8 @@
         "seeBestSellers": "See best sellers",
         "previous": "Previous banner",
         "next": "Next banner",
-        "slideOf": "{current} of {total}"
+        "slideOf": "{current} of {total}",
+        "madeInHimmatnagar": "Fried fresh in Himmatnagar"
       },
       "categoryStrip": {
         "shopByCategory": "Shop by category",

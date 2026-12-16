@@ -9,16 +9,19 @@ import { useRealtime } from '@/providers/realtime-provider';
 import { useSession } from '@/providers/session-provider';
 import { useShop } from '@/providers/shop-provider';
 
-const ICON_BUTTON =
-  'hover:bg-cream relative size-10 items-center justify-center rounded-full transition-colors';
-
 export function HeaderActions({
   accountHref,
   onSearch,
+  overlay = false,
 }: {
   accountHref: string;
   onSearch: () => void;
+  overlay?: boolean;
 }) {
+  const ICON_BUTTON = cn(
+    'relative size-10 items-center justify-center rounded-full transition-colors',
+    overlay ? 'hover:bg-paper/10' : 'hover:bg-cream',
+  );
   const t = useTranslations('components.layout.headerActions');
   const { user } = useSession();
   const { cart, wishlist } = useShop();
@@ -32,7 +35,12 @@ export function HeaderActions({
       <button
         type="button"
         onClick={onSearch}
-        className="border-line bg-cream text-muted hover:border-line-strong mr-2 hidden h-10 w-56 items-center gap-2.5 rounded-full border px-4 text-[14.5px] transition-colors xl:flex"
+        className={cn(
+          'mr-2 hidden h-10 w-56 items-center gap-2.5 rounded-full border px-4 text-[14.5px] transition-colors xl:flex',
+          overlay
+            ? 'border-paper/25 bg-paper/10 text-paper/80 hover:border-paper/50 backdrop-blur-sm'
+            : 'border-line bg-cream text-muted hover:border-line-strong',
+        )}
       >
         <Search className="size-[17px]" strokeWidth={1.8} aria-hidden />
         <span className="flex-1 text-left">{t('searchSnacks')}</span>
@@ -97,8 +105,13 @@ export function HeaderActions({
         className={cn(
           'relative inline-flex h-10 items-center gap-2 rounded-full transition-colors',
           cartCount > 0
-            ? 'bg-herb text-paper hover:bg-herb-deep pr-3.5 pl-3'
-            : 'hover:bg-cream w-10 justify-center',
+            ? cn(
+                'pr-3.5 pl-3',
+                overlay
+                  ? 'bg-gold text-ink hover:brightness-105'
+                  : 'bg-herb text-paper hover:bg-herb-deep',
+              )
+            : cn('w-10 justify-center', overlay ? 'hover:bg-paper/10' : 'hover:bg-cream'),
         )}
       >
         <ShoppingBag className="size-[20px]" strokeWidth={1.8} />
@@ -108,7 +121,7 @@ export function HeaderActions({
           </span>
         )}
       </Link>
-      <LanguageSwitcher />
+      <LanguageSwitcher overlay={overlay} />
     </div>
   );
 }

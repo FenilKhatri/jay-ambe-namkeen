@@ -11,7 +11,7 @@ export function HowItWorksSection({ section }: { section: Section }) {
     <section aria-labelledby="home-how" className="pb-16 md:pb-24">
       <div className="container-page">
         <div className="border-line rounded-[24px] border px-6 py-8 md:px-10 md:py-10">
-          <h2 id="home-how" className="text-ink text-[1.6rem] md:text-[1.9rem]">
+          <h2 id="home-how" className="text-ink text-[2rem] md:text-[2.5rem]">
             {joinTitle(section.title, section.accent)}
           </h2>
           <ol

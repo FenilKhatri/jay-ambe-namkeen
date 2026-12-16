@@ -69,7 +69,7 @@ async function ProductContent({ params }: PageProps<'/products/[slug]'>) {
 
           <div>
             {product.isBestSeller && <p className="bg-gold text-ink mb-4 inline-block rounded-[6px] px-2.5 py-1 text-[13.5px] font-semibold">{t('bestSeller')}</p>}
-            <h1 className="text-ink text-[clamp(2.4rem,4.6vw,3.8rem)] leading-[0.95]">{product.name}</h1>
+            <h1 className="text-ink text-[clamp(2.8rem,5vw,4.4rem)] leading-[0.95]">{product.name}</h1>
             {reviewSummary.count > 0 && (
               <a href="#reviews" className="text-muted hover:text-ink mt-3 inline-flex items-center gap-2 text-[14.5px]">
                 <Rating value={reviewSummary.average} /> {reviewSummary.average.toFixed(1)} ({t('reviewCount', { count: reviewSummary.count })})
