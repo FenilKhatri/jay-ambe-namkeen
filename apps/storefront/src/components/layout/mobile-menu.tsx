@@ -30,14 +30,15 @@ export function MobileMenu({ open, onClose, storeName, categories, accountHref }
         {[
           ['/', 'Home'],
           ['/products', 'Shop all'],
+          ['/about', 'Our story'],
         ].map(([href, label]) => (
-          <Link key={href} href={href} className="border-b border-line py-3.5 font-serif text-2xl">
+          <Link key={href} href={href} className="border-b border-line py-3.5 text-[1.6rem] font-semibold tracking-[-0.02em] [font-stretch:86%]">
             {L(label)}
           </Link>
         ))}
         <p className="eyebrow mb-1 mt-6">{t('categories')}</p>
         {categories.map((c) => (
-          <Link key={c.slug} href={`/categories/${c.slug}`} className="border-b border-line py-3 font-serif text-xl text-ink-soft">
+          <Link key={c.slug} href={`/categories/${c.slug}`} className="border-b border-line py-3 text-[1.15rem] text-ink-soft">
             {c.name}
           </Link>
         ))}
@@ -55,8 +56,6 @@ export function MobileMenu({ open, onClose, storeName, categories, accountHref }
                 {t('notifications', { value: counts.unread > 0 ? `(${counts.unread})` : '' })}</Link>
             </>
           )}
-          <Link href="/about" className="rounded-md border border-line px-3 py-3">
-            {t('about')}</Link>
           <Link href="/contact" className="rounded-md border border-line px-3 py-3">
             {t('contact')}</Link>
         </div>

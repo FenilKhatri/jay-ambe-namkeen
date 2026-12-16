@@ -1,119 +1,174 @@
 import { getTranslations } from 'next-intl/server';
-import { ArrowUpRight, Heart } from 'lucide-react';
+import { MapPin, MessageCircle, Phone } from 'lucide-react';
 import Link from 'next/link';
+import type { ReactNode } from 'react';
+import { FacebookIcon, InstagramIcon, YoutubeIcon } from '@/components/ui/brand-icons';
 import { getCategories, getSettings } from '@/lib/api/server';
-import { FooterBrand } from './footer-brand';
-import { FooterContact } from './footer-contact';
-import { FooterColumn, FooterLink } from './footer-parts';
-import { LotusMark } from './logo';
+import { prettyPhone, STORE_LOCATION, whatsappHref } from '@/lib/contact';
+import { BrandMark } from './logo';
+import { NewsletterForm } from './newsletter-form';
+
+function Column({ title, children }: { title: string; children: ReactNode }) {
+  return (
+    <div>
+      <h2 className="text-paper text-[1.05rem] font-semibold tracking-normal [font-stretch:100%]">
+        {title}
+      </h2>
+      <ul className="mt-4 flex flex-col gap-2.5">{children}</ul>
+    </div>
+  );
+}
+
+function FooterLink({ href, children }: { href: string; children: ReactNode }) {
+  return (
+    <li>
+      <Link
+        href={href}
+        className="text-paper/70 hover:text-paper text-[15px] underline-offset-4 transition-colors hover:underline"
+      >
+        {children}
+      </Link>
+    </li>
+  );
+}
 
 export async function SiteFooter() {
   const t = await getTranslations('components.layout.siteFooter');
   const [settings, categories] = await Promise.all([getSettings(), getCategories()]);
-
-  const { store, contact } = settings;
+  const { store, contact, delivery } = settings;
+  const socials = [
+    { href: contact.instagram, label: 'Instagram', Icon: InstagramIcon },
+    { href: contact.facebook, label: 'Facebook', Icon: FacebookIcon },
+    { href: contact.youtube, label: 'YouTube', Icon: YoutubeIcon },
+  ].filter((s): s is { href: string; label: string; Icon: typeof InstagramIcon } =>
+    Boolean(s.href),
+  );
 
   return (
-    <footer className="relative isolate overflow-hidden bg-[#45101B] text-[#F7EFE2]">
-      {/* Atmospheric background */}
-      <div
-        aria-hidden="true"
-        className="pointer-events-none absolute inset-0 -z-10 overflow-hidden"
-      >
-        <div className="absolute -top-56 -right-48 h-[700px] w-[700px] rounded-full border border-[#D4B477]/[0.10]" />
-        <div className="absolute -top-32 -right-24 h-[500px] w-[500px] rounded-full border border-[#D4B477]/[0.08]" />
-        <div className="absolute -bottom-64 -left-48 h-[650px] w-[650px] rounded-full border border-[#D4B477]/[0.08]" />
+    <footer className="bg-herb-deep text-paper">
+      <div className="container-page grid gap-12 pt-16 pb-12 md:pt-20 lg:grid-cols-12 lg:gap-8">
+        <div className="lg:col-span-5 lg:pr-10">
+          <div className="flex items-center gap-3">
+            <BrandMark inverse className="size-11" />
+            <p className="text-[1.6rem] leading-none font-semibold tracking-[-0.03em] [font-stretch:82%]">
+              {store.storeName}
+            </p>
+          </div>
+          <p className="text-paper/70 mt-5 max-w-sm text-[15px] leading-relaxed">
+            {store.description}
+          </p>
 
-        <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_80%_0%,rgb(255_255_255/0.055),transparent_55%)]" />
+          <div className="mt-10 max-w-md">
+            <h2 className="text-[1.05rem] font-semibold tracking-normal [font-stretch:100%]">
+              {t('newsletterTitle')}
+            </h2>
+            <p className="text-paper/60 mt-1.5 mb-4 text-[14px]">{t('newsletterNote')}</p>
+            <NewsletterForm tone="dark" />
+          </div>
+        </div>
+
+        <div className="grid grid-cols-2 gap-x-6 gap-y-10 sm:grid-cols-3 lg:col-span-7">
+          <Column title={t('shop')}>
+            <FooterLink href="/products">{t('allSnacks')}</FooterLink>
+            {categories.map((c) => (
+              <FooterLink key={c.slug} href={`/categories/${c.slug}`}>
+                {c.name}
+              </FooterLink>
+            ))}
+          </Column>
+          <Column title={t('help')}>
+            <FooterLink href="/account/orders">{t('trackAnOrder')}</FooterLink>
+            <FooterLink href="/shipping-policy">{t('shippingPolicy')}</FooterLink>
+            <FooterLink href="/return-policy">{t('returnPolicy')}</FooterLink>
+            <FooterLink href="/contact">{t('contact')}</FooterLink>
+            <FooterLink href="/about">{t('ourStory')}</FooterLink>
+          </Column>
+          <div className="col-span-2 sm:col-span-1">
+            <Column title={t('talkToUs')}>
+              {contact.phone && (
+                <li>
+                  <a
+                    href={`tel:+91${contact.phone}`}
+                    className="text-paper/80 hover:text-paper flex items-center gap-2.5 text-[15px]"
+                  >
+                    <Phone className="text-gold size-4" aria-hidden />
+                    {prettyPhone(contact.phone)}
+                  </a>
+                </li>
+              )}
+              {contact.whatsapp && (
+                <li>
+                  <a
+                    href={whatsappHref(contact.whatsapp)}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="text-paper/80 hover:text-paper flex items-center gap-2.5 text-[15px]"
+                  >
+                    <MessageCircle className="text-gold size-4" aria-hidden />
+                    {t('whatsappUs')}
+                  </a>
+                </li>
+              )}
+              {contact.email && (
+                <li>
+                  <a
+                    href={`mailto:${contact.email}`}
+                    className="text-paper/80 hover:text-paper text-[15px] break-all"
+                  >
+                    {contact.email}
+                  </a>
+                </li>
+              )}
+              <li className="text-paper/80 flex gap-2.5 text-[15px] leading-snug">
+                <MapPin className="text-gold mt-0.5 size-4 shrink-0" aria-hidden />
+                <span>
+                  {STORE_LOCATION}
+                  {delivery.coverageNote && (
+                    <span className="text-paper/55 mt-1 block text-[13.5px]">
+                      {delivery.coverageNote}
+                    </span>
+                  )}
+                </span>
+              </li>
+            </Column>
+            {socials.length > 0 && (
+              <ul className="mt-6 flex gap-2" aria-label={t('socialMedia')}>
+                {socials.map(({ href, label, Icon }) => (
+                  <li key={label}>
+                    <a
+                      href={href}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      aria-label={label}
+                      className="border-paper/25 hover:bg-paper hover:text-herb-deep flex size-10 items-center justify-center rounded-full border transition-colors"
+                    >
+                      <Icon className="size-4" />
+                    </a>
+                  </li>
+                ))}
+              </ul>
+            )}
+          </div>
+        </div>
       </div>
 
-      <div className="container-page relative">
-        {/* Top brand statement */}
-        <div className="border-b border-[#D4B477]/25 py-14">
-          <div className="grid gap-10 lg:grid-cols-12 lg:items-end">
-            <div className="lg:col-span-8">
-              <span className="mb-6 flex items-center gap-3 text-[9px] font-semibold tracking-[0.3em] text-[#D9B77B] uppercase">
-                <span className="h-px w-9 bg-[#D9B77B]" />
-                {t('moreThanJustAStore')}</span>
-
-              <h2 className="max-w-4xl font-serif text-5xl leading-[1.06] tracking-[-0.035em] text-[#F8F0E4">
-                {t.rich('rootedInTraditionMadeFor', { br0: () => <br />, em1: (c) => <em className="font-normal text-[#D9B77B]">{c}</em> })}</h2>
-            </div>
-
-            <div className="lg:col-span-4">
-              <p className="max-w-sm text-[14px] leading-8 text-[#F7EFE2]/65">
-                {t('discoverThoughtfulCreationsTimelessTraditions')}</p>
-            </div>
-          </div>
-        </div>
-
-        {/* Main footer content */}
-        <div className="grid gap-14 py-14 sm:grid-cols-2 lg:grid-cols-12 lg:gap-10">
-          {/* Brand column */}
-          <FooterBrand store={store} contact={contact} />
-
-          {/* Quick links */}
-          <div className="lg:col-span-2">
-            <FooterColumn title={t('explore')}>
-              <FooterLink href="/">{t('home')}</FooterLink>
-              <FooterLink href="/products">{t('shopAll')}</FooterLink>
-              <FooterLink href="/categories">{t('categories')}</FooterLink>
-
-              {categories.slice(0, 2).map((c) => (
-                <FooterLink key={c.slug} href={`/categories/${c.slug}`}>
-                  {c.name}
-                </FooterLink>
-              ))}
-
-              <FooterLink href="/about">{t('ourStory')}</FooterLink>
-              <FooterLink href="/contact">{t('contact')}</FooterLink>
-            </FooterColumn>
-          </div>
-
-          {/* Policies */}
-          <div className="lg:col-span-2">
-            <FooterColumn title={t('information')}>
-              <FooterLink href="/privacy-policy">{t('privacyPolicy')}</FooterLink>
-              <FooterLink href="/terms">{t('termsConditions')}</FooterLink>
-              <FooterLink href="/return-policy">{t('returnPolicy')}</FooterLink>
-              <FooterLink href="/shipping-policy">{t('shippingPolicy')}</FooterLink>
-              <FooterLink href="/account/orders">{t('trackAnOrder')}</FooterLink>
-            </FooterColumn>
-          </div>
-
-          {/* Contact */}
-          <div className="lg:col-span-4">
-            <FooterContact contact={contact} />
-          </div>
-        </div>
-
-        {/* Decorative footer divider */}
-        <div className="relative flex items-center justify-center">
-          <span className="h-px flex-1 bg-[#D4B477]/30" />
-
-          <LotusMark className="mx-5 h-9 w-14 text-[#D9B77B]" />
-
-          <span className="h-px flex-1 bg-[#D4B477]/30" />
-        </div>
-
-        {/* Bottom copyright */}
-        <div className="flex flex-col gap-5 py-8 text-[11px] text-[#F7EFE2]/60 sm:flex-row sm:items-center sm:justify-between">
+      <div className="border-paper/15 border-t">
+        <div className="container-page text-paper/55 flex flex-col gap-3 py-6 text-[13.5px] sm:flex-row sm:items-center sm:justify-between">
           <p>
-            {t('allRightsReserved', { value: new Date().getFullYear(), storeName: store.storeName })}</p>
-
-          <p className="flex items-center gap-2">
-            {t('madeWith')}<Heart aria-label={t('love')} className="size-3.5 fill-[#E0393E] text-[#E0393E]" />
-            {t('inGujarat')}</p>
-
-          <Link
-            href="/"
-            className="group inline-flex items-center gap-2 transition-colors hover:text-[#D9B77B]"
-          >
-            {t('backToTop')}<ArrowUpRight
-              size={14}
-              className="transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5"
-            />
-          </Link>
+            {t('allRightsReserved', {
+              value: new Date().getFullYear(),
+              storeName: store.storeName,
+            })}
+          </p>
+          <nav aria-label={t('legal')} className="flex flex-wrap gap-x-5 gap-y-2">
+            <Link href="/privacy-policy" className="hover:text-paper">
+              {t('privacyPolicy')}
+            </Link>
+            <Link href="/terms" className="hover:text-paper">
+              {t('termsConditions')}
+            </Link>
+            <span>{t('madeInHimmatnagar')}</span>
+          </nav>
         </div>
       </div>
     </footer>

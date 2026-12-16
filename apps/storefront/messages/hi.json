@@ -305,16 +305,19 @@
             "home": "होम",
             "shop": "दुकान",
             "bestSeller": "बेस्ट सेलर",
-            "featured": "खास",
-            "review": "समीक्षा",
             "friedFreshInSmallBatches": "छोटी खेप में ताज़ा तला हुआ",
             "sealedTheSameDay": "उसी दिन सील किया गया",
             "payOnDelivery": "डिलीवरी पर भुगतान",
-            "fromTheSameShelf": "इसी शेल्फ़ से",
-            "youMayAlso": "आपको यह भी"
+            "reviewCount": "{count} समीक्षाएँ",
+            "youMayAlsoLike": "आपको यह भी पसंद आ सकता है",
+            "viewAllSnacks": "सभी स्नैक्स देखें"
           },
           "productDetails": {
-            "readTheFullPolicy": "पूरी नीति पढ़ें"
+            "readTheFullPolicy": "पूरी नीति पढ़ें",
+            "description": "विवरण",
+            "ingredients": "सामग्री",
+            "storageAndShelfLife": "भंडारण और शेल्फ लाइफ़",
+            "returnsAndReplacements": "वापसी और बदलाव"
           }
         }
       },
@@ -1073,7 +1076,8 @@
         "email": "ईमेल",
         "password": "पासवर्ड",
         "forgotYourPassword": "पासवर्ड भूल गए?",
-        "signIn": "साइन इन करें"
+        "signIn": "साइन इन करें",
+        "cartIsKept": "आपका कार्ट सुरक्षित है। ऑर्डर करने के लिए साइन इन करें या खाता बनाएँ।"
       },
       "orderActions": {
         "orderCancelled": "ऑर्डर रद्द हुआ",
@@ -1274,7 +1278,11 @@
         "proceedToCheckout": "चेकआउट करें",
         "pleaseResolveTheHighlightedItems": "चेकआउट से पहले कृपया हाइलाइट किए गए आइटम ठीक करें।",
         "payOnDeliveryUpiQr": "डिलीवरी पर भुगतान · UPI / QR या नकद",
-        "startShopping": "खरीदारी शुरू करें"
+        "startShopping": "खरीदारी शुरू करें",
+        "couponsAfterSignIn": "कूपन है? साइन इन करने के बाद लगा सकते हैं।",
+        "signInToCheckOut": "ऑर्डर करने के लिए साइन इन करें",
+        "newHere": "नए हैं?",
+        "createAnAccount": "खाता बनाएँ"
       },
       "checkoutSummary": {
         "yourOrder": "आपका ऑर्डर",
@@ -1360,67 +1368,39 @@
       }
     },
     "home": {
-      "categoryArches": {
-        "shopByCategory": "श्रेणी के अनुसार खरीदें"
+      "homeHero": {
+        "featured": "विशेष",
+        "friedFresh": "छोटे बैच में ताज़ा तला हुआ",
+        "payByUpiOrCash": "UPI या डिलीवरी पर नकद भुगतान",
+        "shopAllSnacks": "सभी स्नैक्स देखें",
+        "seeBestSellers": "बेस्ट सेलर देखें",
+        "previous": "पिछला बैनर",
+        "next": "अगला बैनर",
+        "slideOf": "{total} में से {current}"
       },
-      "heroBanners": {
-        "featured": "खास",
-        "carousel": "कैरोसेल"
+      "categoryStrip": {
+        "shopByCategory": "श्रेणी के अनुसार खरीदें",
+        "allSnacks": "सभी स्नैक्स",
+        "snackCount": "{count, plural, one {# स्नैक} other {# स्नैक्स}}"
       },
-      "heroCarousel": {
-        "featured": "खास"
+      "productsSection": {
+        "viewAll": "सभी स्नैक्स देखें"
       },
-      "heroControls": {
-        "showSlideOf": "स्लाइड {value} / {count} दिखाएँ",
-        "previousSlide": "पिछली स्लाइड",
-        "nextSlide": "अगली स्लाइड"
+      "storySection": {
+        "title": "छोटे बैच में, हिम्मतनगर में बना",
+        "readOurStory": "हमारी कहानी पढ़ें",
+        "photoAlt": "ताज़ा नमकीन से भरे पीतल के कटोरे"
       },
-      "heroSlide": {
-        "of": "{value} / {count}"
+      "reviewsSection": {
+        "whatCustomersSay": "ग्राहक क्या कहते हैं",
+        "ratedOutOf5": "5 में से {rating} रेटिंग",
+        "verifiedBuyer": "सत्यापित खरीदार"
       },
-      "sections": {
-        "categories": {
-          "categories": "श्रेणियाँ",
-          "carousel": "कैरोसेल"
-        },
-        "categoryArch": {
-          "explore": "देखें"
-        },
-        "categoryControls": {
-          "previousCategory": "पिछली श्रेणी",
-          "show": "{name} दिखाएँ",
-          "nextCategory": "अगली श्रेणी"
-        },
-        "cta": {
-          "aLittleSomethingSpecial": "कुछ खास"
-        },
-        "howItWorks": {
-          "theProcess": "प्रक्रिया",
-          "fromBrowsingToYourDoorstep": "देखने से लेकर आपके दरवाज़े तक, ऑर्डर करने में बस कुछ कदम।",
-          "browseProducts": "प्रोडक्ट देखें"
-        },
-        "products": {
-          "viewAllProducts": "सभी प्रोडक्ट देखें"
-        },
-        "reviewLetter": {
-          "outOf5Stars": "5 में से {rating} स्टार",
-          "verifiedPurchase": "सत्यापित खरीद",
-          "customer": "ग्राहक"
-        },
-        "reviews": {
-          "previousReview": "पिछली समीक्षा",
-          "nextReview": "अगली समीक्षा",
-          "of": "{value} / {total}"
-        },
-        "story": {
-          "brassBowlOfNamkeenBefore": "बलुआ पत्थर के मंदिर के सामने नमकीन का पीतल का कटोरा",
-          "ourStory": "हमारी कहानी",
-          "aLegacyOfTasteA": "स्वाद की विरासत,<br0></br0><em1>गुणवत्ता</em1> का वादा",
-          "knowMore": "और जानें"
-        },
-        "whyChooseUs": {
-          "whyChooseUs": "हमें ही क्यों चुनें"
-        }
+      "deliveryBand": {
+        "title": "हमारी अपनी टीम द्वारा डिलीवरी",
+        "freeOver": "{threshold} से ज़्यादा पर मुफ़्त डिलीवरी, वरना {charge}",
+        "alwaysFree": "हर ऑर्डर पर मुफ़्त डिलीवरी",
+        "payment": "UPI से या डिलीवरी पर नकद भुगतान करें"
       }
     },
     "layout": {
@@ -1428,22 +1408,9 @@
         "freeDeliveryOnOrdersAbove": "{paise} से ज़्यादा के ऑर्डर पर मुफ़्त डिलीवरी",
         "freeDeliveryOnEveryOrder": "हर ऑर्डर पर मुफ़्त डिलीवरी",
         "authenticGujaratiTaste": "असली गुजराती स्वाद",
-        "callWhatsapp91": "कॉल / WhatsApp: +91"
-      },
-      "footerBrand": {
-        "facebook": "Facebook",
-        "instagram": "Instagram",
-        "youtube": "YouTube",
-        "followOurJourney": "हमारे सफ़र से जुड़ें",
-        "socialMedia": "सोशल मीडिया"
-      },
-      "footerContact": {
-        "letSConnect": "आइए जुड़ें",
-        "haveAQuestionWeD": "कोई सवाल है? हमें आपसे सुनना अच्छा लगेगा।",
-        "callUs": "हमें कॉल करें",
-        "whatsapp": "WhatsApp",
-        "email": "ईमेल",
-        "location": "स्थान"
+        "callWhatsapp91": "कॉल / WhatsApp: +91",
+        "freeDeliveryOver": "{paise} से ज़्यादा के ऑर्डर पर मुफ़्त डिलीवरी",
+        "callOrWhatsapp": "कॉल या WhatsApp {phone}"
       },
       "headerActions": {
         "searchProducts": "प्रोडक्ट खोजें",
@@ -1453,12 +1420,14 @@
         "yourAccount": "आपका खाता",
         "signIn": "साइन इन करें",
         "cart": "कार्ट{value}",
-        "itemsInCart": "कार्ट में आइटम"
+        "itemsInCart": "कार्ट में आइटम",
+        "searchSnacks": "स्नैक्स खोजें"
       },
       "headerNav": {
         "primary": "मुख्य",
         "shop": "दुकान",
-        "categories": "श्रेणियाँ"
+        "categories": "श्रेणियाँ",
+        "allCategories": "सभी श्रेणियाँ"
       },
       "header": {
         "openMenu": "मेनू खोलें"
@@ -1485,20 +1454,6 @@
         "emailAddress": "ईमेल पता",
         "enterYourEmailAddress": "अपना ईमेल पता दर्ज करें",
         "subscribe": "सब्सक्राइब करें"
-      },
-      "newsletterSection": {
-        "stayConnected": "जुड़े रहें",
-        "aLittleInspirationDelivered": "थोड़ी प्रेरणा, आप तक।",
-        "aNoteFromUs": "हमारी ओर से एक नोट",
-        "beautifulThingsDeserveToBe": "सुंदर चीज़ें बाँटी जानी चाहिए।",
-        "theArtOfEverydayLiving": "रोज़मर्रा जीवन की कला",
-        "aLittleMoreInspiration": "थोड़ी और<br0></br0><em1>प्रेरणा।</em1>",
-        "getTheLatestCollectionsThoughtful": "नए संग्रह, उपयोगी अपडेट और खास ऑफ़र सीधे अपने इनबॉक्स में पाएँ।",
-        "somethingLovelyIsOnIts": "कुछ प्यारा आ रहा है",
-        "theNewsletter": "न्यूज़लेटर",
-        "stayInTheKnow": "जानकारी में रहें।",
-        "freshUpdatesExclusiveOffersAnd": "ताज़ा अपडेट, खास ऑफ़र और कुछ विशेष।",
-        "thoughtfulUpdatesOnlyNoUnnecessary": "केवल उपयोगी अपडेट। आपके इनबॉक्स में बेकार भीड़ नहीं।"
       },
       "pageHero": {
         "breadcrumb": "ब्रेडक्रंब",
@@ -1534,26 +1489,24 @@
         "chatWithUsOnWhatsapp": "WhatsApp पर हमसे बात करें"
       },
       "siteFooter": {
-        "moreThanJustAStore": "सिर्फ़ एक दुकान से ज़्यादा",
-        "rootedInTraditionMadeFor": "परंपरा में जड़ें,<br0></br0><em1>आज के लिए बना।</em1>",
-        "discoverThoughtfulCreationsTimelessTraditions": "सोच-समझकर बनी रचनाएँ, सदाबहार परंपराएँ और सुंदर बारीकियाँ खोजें जो रोज़ के पलों को और खास बनाती हैं।",
-        "explore": "देखें",
-        "home": "होम",
-        "shopAll": "सब खरीदें",
-        "categories": "श्रेणियाँ",
         "ourStory": "हमारी कहानी",
         "contact": "संपर्क",
-        "information": "जानकारी",
         "privacyPolicy": "गोपनीयता नीति",
         "termsConditions": "नियम और शर्तें",
         "returnPolicy": "वापसी नीति",
         "shippingPolicy": "शिपिंग नीति",
         "trackAnOrder": "ऑर्डर ट्रैक करें",
         "allRightsReserved": "© {value} {storeName}. सर्वाधिकार सुरक्षित।",
-        "madeWith": "बनाया",
-        "inGujarat": "गुजरात में",
-        "backToTop": "ऊपर जाएँ",
-        "love": "प्यार से"
+        "newsletterTitle": "नए बैच और ऑफ़र, ईमेल पर",
+        "newsletterNote": "कुछ नया तैयार होने पर एक ईमेल। जब चाहें बंद करें।",
+        "shop": "खरीदारी",
+        "allSnacks": "सभी स्नैक्स",
+        "help": "मदद",
+        "talkToUs": "हमसे बात करें",
+        "whatsappUs": "WhatsApp पर मैसेज करें",
+        "socialMedia": "सोशल मीडिया",
+        "legal": "कानूनी",
+        "madeInHimmatnagar": "हिम्मतनगर, गुजरात में बना"
       }
     },
     "notifications": {
@@ -1638,7 +1591,9 @@
         "regularPrice": "मूल कीमत",
         "currentlySoldOut": "फ़िलहाल बिक गया",
         "inCart": "{label} कार्ट में",
-        "addToCart": "कार्ट में जोड़ें"
+        "addToCart": "कार्ट में जोड़ें",
+        "add": "जोड़ें",
+        "addLabelToCart": "{label} कार्ट में जोड़ें"
       },
       "productCardMedia": {
         "soldOut": "बिक गया",
@@ -1648,25 +1603,28 @@
       "productCard": {
         "review": "({compactCount} समीक्षा)",
         "packSizeFor": "{name} के लिए पैक साइज़",
-        "onlyLeft": "केवल {availableQuantity} बाकी"
+        "onlyLeft": "केवल {availableQuantity} बाकी",
+        "outOf5": "5 में से, {count} समीक्षाओं से"
       },
       "purchasePanel": {
         "thisProductIsCurrentlyUnavailable": "यह प्रोडक्ट फ़िलहाल उपलब्ध नहीं है।",
         "linkCopied": "लिंक कॉपी हुआ",
-        "inclusiveOfAllTaxesPer": "सभी करों सहित · प्रति {packLabel} पैक",
         "chooseAPackSize": "पैक साइज़ चुनें",
         "soldOut": "बिक गया",
-        "outOfStockCheckBack": "स्टॉक में नहीं — जल्द फिर देखें।",
+        "outOfStockCheckBack": "स्टॉक में नहीं है। जल्द ही फिर देखें।",
         "onlyPacksLeft": "केवल {availableQuantity} पैक बाकी",
         "inStockPackedFresh": "स्टॉक में, ताज़ा पैक किया हुआ",
-        "inYourCart": "आपके कार्ट में",
         "buyNow": "अभी खरीदें",
         "quantity": "मात्रा",
-        "addToCart": "कार्ट में जोड़ें{value}",
-        "freeDeliveryOnOrdersOf": "{paise} या उससे ज़्यादा के ऑर्डर पर <strong0>मुफ़्त डिलीवरी</strong0>। उससे कम पर {paise2} डिलीवरी शुल्क लगता है।",
-        "freeDeliveryOnEveryOrder": "हर ऑर्डर पर मुफ़्त डिलीवरी।",
-        "payByUpiQrOr": "{estimatedDeliveryText}। डिलीवरी पर UPI/QR या नकद से भुगतान करें।",
-        "shareThisProduct": "यह प्रोडक्ट साझा करें"
+        "shareThisProduct": "यह प्रोडक्ट साझा करें",
+        "regularPrice": "मूल कीमत",
+        "youSave": "आप {amount} बचाते हैं",
+        "perPackInclTaxes": "एक {packLabel} पैक की कीमत, टैक्स सहित",
+        "addToCartTotal": "कार्ट में जोड़ें, {total}",
+        "addToCartShort": "कार्ट में जोड़ें",
+        "viewCartAndCheckout": "कार्ट देखें और ऑर्डर करें",
+        "checkDelivery": "डिलीवरी जाँचें",
+        "deliverySummary": "{estimate}. {threshold} से ज़्यादा पर मुफ़्त डिलीवरी, वरना {charge}."
       },
       "reportProduct": {
         "thanksForLettingUsKnow": "बताने के लिए धन्यवाद",
@@ -1711,19 +1669,18 @@
       "wishlistButton": {
         "removeFromWishlist": "{label} को विशलिस्ट से हटाएँ",
         "saveToWishlist": "{label} को विशलिस्ट में सहेजें"
+      },
+      "deliveryCheck": {
+        "pincode": "पिनकोड",
+        "enterPincode": "अपना पिनकोड डालें",
+        "check": "जाँचें",
+        "enterSixDigits": "6 अंकों का पिनकोड डालें।",
+        "couldNotCheck": "अभी जाँच नहीं हो सकी। फिर कोशिश करें या WhatsApp पर मैसेज करें।",
+        "weDeliverTo": "हाँ, हम {place} में डिलीवरी करते हैं।",
+        "notYet": "हम अभी {pincode} में डिलीवरी नहीं करते। WhatsApp पर मैसेज करें, हम कोशिश करेंगे।"
       }
     },
     "shop": {
-      "shopCounter": {
-        "freeDeliveryAbove": "{paise} से ऊपर मुफ़्त डिलीवरी",
-        "freeDelivery": "मुफ़्त डिलीवरी",
-        "payOnDelivery": "डिलीवरी पर भुगतान",
-        "friedFreshInSmallBatches": "छोटी खेप में ताज़ा तला हुआ",
-        "categories": "श्रेणियाँ",
-        "all": "सभी",
-        "allSnacks": "सभी नमकीन",
-        "everyFamily": "हर प्रकार"
-      },
       "shopExperience": {
         "products": "प्रोडक्ट",
         "product": "{length}{value} प्रोडक्ट",
@@ -1758,13 +1715,6 @@
         "availability": "उपलब्धता",
         "inStockOnly": "केवल स्टॉक में"
       },
-      "shopMasthead": {
-        "breadcrumb": "ब्रेडक्रंब",
-        "home": "होम",
-        "shop": "दुकान",
-        "theFarsanCounter": "फरसाण काउंटर",
-        "wafersSlicedThinBhakharwadiRolled": "पतले कटे वेफ़र्स, हाथ से लपेटी भाखरवड़ी, सही तरह से छौंका नमकीन — हर पैक छोटी खेप में तला और उसी दिन सील किया गया।"
-      },
       "shopProduct": {
         "soldOut": "बिक गया",
         "bestSeller": "बेस्ट सेलर",
@@ -1789,6 +1739,13 @@
         "sort": "क्रम:",
         "switchCategory": "श्रेणी बदलें",
         "allSnacks": "सभी नमकीन"
+      },
+      "shopHeader": {
+        "breadcrumb": "ब्रेडक्रम्ब",
+        "home": "होम",
+        "shop": "दुकान",
+        "categories": "श्रेणियाँ",
+        "allSnacks": "सभी स्नैक्स"
       }
     },
     "support": {
@@ -2063,7 +2020,9 @@
     "failed": "विफल",
     "visible": "दिख रहा है",
     "customer": "ग्राहक",
-    "inProgress": "प्रगति में"
+    "inProgress": "प्रगति में",
+    "contact": "संपर्क",
+    "ourStory": "हमारी कहानी"
   },
   "admin": {
     "columns": {

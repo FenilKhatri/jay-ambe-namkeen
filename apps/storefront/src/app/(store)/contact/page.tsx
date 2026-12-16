@@ -35,7 +35,7 @@ async function ContactContent() {
             {t.rich('talkToARealPerson', { em0: (c) => <em className="text-gold-deep">{c}</em> })}</h2>
           <p className="mb-2 max-w-md text-[15px] leading-relaxed text-ink-soft">{t('weReASmallFamily')}</p>
           {channels.map(({ Icon, label, value, note, href }) => (
-            <a key={label} href={href} target={href.startsWith('http') ? '_blank' : undefined} rel="noopener noreferrer" className="group flex items-center gap-4 rounded-2xl border border-line bg-paper p-5 transition-[border-color,box-shadow,transform] duration-200 hover:-translate-y-0.5 hover:border-herb/40 hover:shadow-[0_18px_36px_-26px_rgb(60_40_10/0.6)]">
+            <a key={label} href={href} target={href.startsWith('http') ? '_blank' : undefined} rel="noopener noreferrer" className="group flex items-center gap-4 rounded-2xl border border-line bg-paper p-5 transition-[border-color,box-shadow,transform] duration-200 hover:-translate-y-0.5 hover:border-herb/40 hover:shadow-[0_18px_36px_-26px_rgb(23_35_28/0.6)]">
               <span className="flex size-12 shrink-0 items-center justify-center rounded-full bg-herb text-gold transition-colors group-hover:bg-gold group-hover:text-herb-deep">
                 <Icon className="size-5" strokeWidth={1.6} />
               </span>
@@ -57,7 +57,7 @@ async function ContactContent() {
           </Link>
         </div>
 
-        <div className="relative overflow-hidden rounded-[28px] border border-line bg-paper p-6 shadow-[0_30px_60px_-40px_rgb(60_40_10/0.5)] md:p-10">
+        <div className="relative overflow-hidden rounded-[28px] border border-line bg-paper p-6 shadow-[0_30px_60px_-40px_rgb(23_35_28/0.5)] md:p-10">
           <Ornament name="sprig" className="absolute -right-3 -top-4 hidden w-[90px] opacity-70 md:block" flip />
           <h2 className="font-serif text-[1.9rem] leading-tight">{t('sendUsAMessage')}</h2>
           <p className="mb-7 mt-1 text-[15px] text-muted">{t('questionsBulkAndGiftingOrders')}</p>

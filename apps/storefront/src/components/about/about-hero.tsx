@@ -18,7 +18,7 @@ export function AboutHero() {
       />
       {/* Curved maroon panel over the left of the photo */}
       <svg aria-hidden viewBox="0 0 1000 600" preserveAspectRatio="none" className="absolute inset-y-0 left-0 -z-10 hidden h-full w-[62%] md:block">
-        <path d="M0 0H760C640 120 700 300 560 420C440 520 220 520 0 600Z" fill="#5a0e1c" />
+        <path d="M0 0H760C640 120 700 300 560 420C440 520 220 520 0 600Z" fill="#123524" />
       </svg>
 
       <div className="container-page relative pt-16 pb-36 md:pt-24 md:pb-44">

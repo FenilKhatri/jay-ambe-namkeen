@@ -2,14 +2,15 @@ import { getTranslations } from 'next-intl/server';
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
-import { Leaf, ShieldCheck, Truck } from 'lucide-react';
+import { Flame, PackageCheck, Wallet } from 'lucide-react';
 import { Suspense } from 'react';
 import { ProductGallery } from '@/components/product/gallery';
 import { ProductGrid } from '@/components/product/product-card';
 import { PurchasePanel } from '@/components/product/purchase-panel';
 import { ReportProductButton } from '@/components/product/report-product';
 import { ProductReviews } from '@/components/product/reviews';
-import { Badge, Rating, SectionHeading } from '@/components/ui/misc';
+import { SectionHeading } from '@/components/home/section-heading';
+import { Rating } from '@/components/ui/misc';
 import { Skeleton } from '@/components/ui/spinner';
 import { getProduct, getProductReviews, getSettings } from '@/lib/api/server';
 import { productJsonLd } from './product-json-ld';
@@ -44,51 +45,50 @@ async function ProductContent({ params }: PageProps<'/products/[slug]'>) {
   return (
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd).replace(/</g, '\\u003c') }} />
-      <div className="container-page pb-20 pt-6 md:pt-10">
-        <nav aria-label={t('breadcrumb')} className="mb-6 text-[13px] text-muted md:mb-10">
-          <Link href="/" className="transition-colors hover:text-herb">
-            {t('home')}</Link>
-          <span className="mx-2 text-faint">/</span>
-          <Link href="/products" className="transition-colors hover:text-herb">
-            {t('shop')}</Link>
+      <div className="container-page pt-6 pb-24 md:pt-8">
+        <nav aria-label={t('breadcrumb')} className="text-muted mb-6 text-[14px] md:mb-8">
+          <Link href="/" className="hover:text-ink transition-colors">
+            {t('home')}
+          </Link>
+          <span className="text-faint mx-2">/</span>
+          <Link href="/products" className="hover:text-ink transition-colors">
+            {t('shop')}
+          </Link>
           {product.category && (
             <>
-              <span className="mx-2 text-faint">/</span>
-              <Link href={`/categories/${product.category.slug}`} className="transition-colors hover:text-herb">
+              <span className="text-faint mx-2">/</span>
+              <Link href={`/categories/${product.category.slug}`} className="hover:text-ink transition-colors">
                 {product.category.name}
               </Link>
             </>
           )}
         </nav>
 
-        <div className="grid grid-cols-1 gap-10 lg:grid-cols-[minmax(0,1.1fr)_minmax(0,1fr)] lg:gap-16 xl:gap-24">
+        <div className="grid grid-cols-1 gap-8 lg:grid-cols-[minmax(0,1.1fr)_minmax(0,1fr)] lg:gap-14 xl:gap-20">
           <ProductGallery images={product.images} name={product.name} />
 
-          <div className="lg:sticky lg:top-24 lg:self-start">
-            <div className="flex flex-wrap gap-2">
-              {product.isBestSeller && <Badge tone="saffron">{t('bestSeller')}</Badge>}
-              {product.isFeatured && <Badge tone="herb">{t('featured')}</Badge>}
-            </div>
-            <h1 className="mt-4 text-[2.5rem] leading-[1.02] md:text-[3.25rem]">{product.name}</h1>
+          <div>
+            {product.isBestSeller && <p className="bg-gold text-ink mb-4 inline-block rounded-[6px] px-2.5 py-1 text-[13.5px] font-semibold">{t('bestSeller')}</p>}
+            <h1 className="text-ink text-[clamp(2.4rem,4.6vw,3.8rem)] leading-[0.95]">{product.name}</h1>
             {reviewSummary.count > 0 && (
-              <a href="#reviews" className="mt-3 inline-flex items-center gap-2 text-[13px] text-muted hover:text-ink">
-                <Rating value={reviewSummary.average} /> {reviewSummary.average.toFixed(1)} · {reviewSummary.count}  {t('review')}{reviewSummary.count === 1 ? '' : 's'}
+              <a href="#reviews" className="text-muted hover:text-ink mt-3 inline-flex items-center gap-2 text-[14.5px]">
+                <Rating value={reviewSummary.average} /> {reviewSummary.average.toFixed(1)} ({t('reviewCount', { count: reviewSummary.count })})
               </a>
             )}
-            {product.shortDescription && <p className="mt-5 text-[1.05rem] leading-relaxed text-ink-soft">{product.shortDescription}</p>}
+            {product.shortDescription && <p className="text-ink-soft mt-4 max-w-lg text-[17px] leading-relaxed">{product.shortDescription}</p>}
 
-            <div className="mt-8">
+            <div className="mt-7">
               <PurchasePanel product={product} delivery={settings.delivery} />
             </div>
 
-            <ul className="mt-8 grid grid-cols-3 gap-3 text-center text-[12.5px] text-ink-soft">
+            <ul className="text-ink-soft mt-8 flex flex-col gap-3 text-[15px] sm:flex-row sm:flex-wrap sm:gap-x-6">
               {[
-                { Icon: Leaf, text: t('friedFreshInSmallBatches') },
-                { Icon: ShieldCheck, text: t('sealedTheSameDay') },
-                { Icon: Truck, text: t('payOnDelivery') },
+                { Icon: Flame, text: t('friedFreshInSmallBatches') },
+                { Icon: PackageCheck, text: t('sealedTheSameDay') },
+                { Icon: Wallet, text: t('payOnDelivery') },
               ].map(({ Icon, text }) => (
-                <li key={text} className="flex flex-col items-center gap-2 rounded-2xl border border-line bg-cream/50 px-2 py-4">
-                  <Icon className="size-5 text-herb" strokeWidth={1.5} />
+                <li key={text} className="flex items-center gap-2">
+                  <Icon className="text-herb size-[18px]" strokeWidth={1.7} aria-hidden />
                   {text}
                 </li>
               ))}
@@ -106,8 +106,8 @@ async function ProductContent({ params }: PageProps<'/products/[slug]'>) {
         </div>
 
         {more.length > 0 && (
-          <section className="mt-20 border-t border-line pt-16 md:mt-28">
-            <SectionHeading eyebrow={t('fromTheSameShelf')} title={t('youMayAlso')} accent="like" />
+          <section className="border-line mt-20 border-t pt-16 md:mt-24">
+            <SectionHeading title={t('youMayAlsoLike')} action={{ href: '/products', label: t('viewAllSnacks') }} className="mb-8 md:mb-10" />
             <ProductGrid products={more} />
           </section>
         )}
@@ -121,7 +121,7 @@ export default function ProductPage(props: PageProps<'/products/[slug]'>) {
     <Suspense
       fallback={
         <div className="container-page grid grid-cols-1 gap-10 py-10 lg:grid-cols-[minmax(0,1.1fr)_minmax(0,1fr)] lg:gap-16">
-          <Skeleton className="aspect-[4/5] w-full" />
+          <Skeleton className="aspect-square w-full rounded-[24px]" />
           <div className="flex flex-col gap-4">
             <Skeleton className="h-12 w-3/4" />
             <Skeleton className="h-6 w-32" />

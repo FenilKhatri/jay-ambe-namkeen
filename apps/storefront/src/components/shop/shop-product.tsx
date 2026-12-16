@@ -21,10 +21,10 @@ function compactCount(n: number): string {
   return n >= 1000 ? `${(n / 1000).toFixed(n >= 10_000 ? 0 : 1)}k` : String(n);
 }
 
-function Photo({ product, sizes, priority, className, keyline = true }: { product: ProductCardDTO; sizes: string; priority?: boolean; className: string; keyline?: boolean }) {
+function Photo({ product, sizes, priority, className }: { product: ProductCardDTO; sizes: string; priority?: boolean; className: string }) {
   const [primary, secondary] = product.images;
   return (
-    <Link href={`/products/${product.slug}`} tabIndex={-1} aria-hidden className={cn('bg-sand relative block overflow-hidden', className)}>
+    <Link href={`/products/${product.slug}`} tabIndex={-1} aria-hidden className={cn('bg-cream relative block overflow-hidden rounded-[14px]', className)}>
       {primary ? (
         <>
           <Image
@@ -44,30 +44,28 @@ function Photo({ product, sizes, priority, className, keyline = true }: { produc
           )}
         </>
       ) : (
-        <span className="text-herb/50 flex h-full items-center justify-center font-serif text-4xl">{product.name.charAt(0)}</span>
+        <span className="text-herb/50 flex h-full items-center justify-center text-4xl font-semibold">{product.name.charAt(0)}</span>
       )}
-      {/* The same inset keyline as the counter compartments. */}
-      {keyline && <span aria-hidden className="border-paper/55 pointer-events-none absolute inset-2 border" />}
     </Link>
   );
 }
 
 function Badges({ product, saving, className }: { product: ProductCardDTO; saving: number; className?: string }) {
   const t = useTranslations('components.shop.shopProduct');
-  const base = 'rounded-sm px-2 py-1 text-[11.5px] leading-none font-semibold';
+  const base = 'rounded-[6px] px-2 py-1 text-[12.5px] leading-none font-semibold';
   if (!product.inStock) return <div className={className}><span className={cn(base, 'bg-ink text-paper')}>{t('soldOut')}</span></div>;
   if (!product.isBestSeller && saving <= 0) return null;
   return (
     <div className={cn('flex flex-wrap gap-1', className)}>
       {product.isBestSeller && <span className={cn(base, 'bg-gold text-herb-deep')}>{t('bestSeller')}</span>}
-      {saving > 0 && <span className={cn(base, 'bg-herb text-paper')}>{t('off', { saving })}</span>}
+      {saving > 0 && <span className={cn(base, 'bg-terracotta-soft text-terracotta')}>{t('off', { saving })}</span>}
     </div>
   );
 }
 
 function Name({ product, className }: { product: ProductCardDTO; className: string }) {
   return (
-    <h3 className={cn('text-herb-deep leading-[1.15]', className)}>
+    <h3 className={cn('text-ink leading-[1.15] tracking-[-0.01em] [font-stretch:100%]', className)}>
       <Link href={`/products/${product.slug}`} className={cn('decoration-gold decoration-2 underline-offset-4 hover:underline', focusRing)}>
         {product.name}
       </Link>
@@ -106,7 +104,7 @@ function Packs({ product, selected, onPick, scope }: Pick<Props, 'product' | 'se
               disabled={!v.inStock}
               onChange={() => onPick(v.id)}
             />
-            <span className="border-line-strong text-ink-soft peer-checked:border-herb peer-checked:bg-herb-soft peer-checked:text-herb peer-checked:shadow-[inset_0_0_0_1px_var(--color-herb)] peer-disabled:text-faint peer-focus-visible:outline-herb inline-flex h-9 items-center rounded-full border px-2.5 text-[12.5px] whitespace-nowrap tabular-nums transition-colors peer-checked:font-semibold peer-disabled:line-through peer-focus-visible:outline-2 peer-focus-visible:outline-offset-2 sm:px-3">
+            <span className="border-line-strong text-ink-soft peer-checked:border-herb peer-checked:bg-herb-soft peer-checked:text-herb peer-disabled:text-faint peer-focus-visible:outline-herb inline-flex h-9 items-center rounded-full border px-2.5 text-[12.5px] whitespace-nowrap tabular-nums transition-colors peer-checked:font-semibold peer-disabled:line-through peer-focus-visible:outline-2 peer-focus-visible:outline-offset-2 sm:px-3">
               {v.packLabel}
               {!v.inStock && <span className="sr-only"> {t('soldOut2')}</span>}
             </span>
@@ -127,14 +125,7 @@ function Buy({ product, selected }: Pick<Props, 'product' | 'selected'>) {
   const t = useTranslations('components.shop.shopProduct');
   return (
     <>
-      <ProductCardBuy
-        product={product}
-        selected={selected}
-        label={selected ? `${product.name} · ${selected.packLabel}` : product.name}
-        editorial={false}
-        saving={savingPercent(selected)}
-        showPackLabel={product.variants.length === 1}
-      />
+      <ProductCardBuy product={product} selected={selected} label={selected ? `${product.name}, ${selected.packLabel}` : product.name} saving={savingPercent(selected)} />
       {selected?.lowStock && selected.inStock && (
         <p className="text-terracotta mt-2 text-[12px] font-semibold">{t('onlyLeft', { availableQuantity: selected.availableQuantity })}</p>
       )}
@@ -142,67 +133,14 @@ function Buy({ product, selected }: Pick<Props, 'product' | 'selected'>) {
   );
 }
 
-export function ProductTile({ product, selected, onPick, priority }: Props) {
-  return (
-    <article className="group flex min-w-0 flex-col">
-      <div className="relative">
-        <Photo product={product} priority={priority} className="aspect-[4/5]" sizes="(min-width: 1280px) 24vw, (min-width: 768px) 31vw, 46vw" />
-        <Badges product={product} saving={savingPercent(selected)} className="pointer-events-none absolute bottom-4 left-4" />
-        <WishlistButton productId={product.id} label={product.name} className="absolute top-4 right-4" />
-      </div>
-      <div className="flex flex-1 flex-col pt-3.5">
-        <Name product={product} className="text-[1.08rem] sm:text-[1.35rem]" />
-        {product.shortDescription && (
-          <p className="text-muted mt-1.5 line-clamp-2 hidden text-[13.5px] leading-snug sm:[display:-webkit-box]">{product.shortDescription}</p>
-        )}
-        <Rating product={product} />
-        <div className="mt-auto flex flex-col pt-3">
-          <Packs product={product} selected={selected} onPick={onPick} scope="tile" />
-          <UnitPrice product={product} selected={selected} className="mt-2" />
-          <Buy product={product} selected={selected} />
-        </div>
-      </div>
-    </article>
-  );
-}
-
-/** The first result gets the wide spot: the photograph fills it and a packet-style label sits on top. */
-export function ProductSpotlight({ product, selected, onPick, priority }: Props) {
-  return (
-    <article className="group relative col-span-2 flex min-w-0 flex-col sm:min-h-[28rem]">
-      <Photo
-        product={product}
-        priority={priority}
-        className="aspect-[4/3] w-full sm:absolute sm:inset-0 sm:aspect-auto"
-        sizes="(min-width: 1280px) 48vw, (min-width: 768px) 64vw, 100vw"
-      />
-      <Badges product={product} saving={savingPercent(selected)} className="pointer-events-none absolute top-4 left-4" />
-      <WishlistButton productId={product.id} label={product.name} className="absolute top-4 right-4" />
-      <div className="bg-paper relative mx-3 -mt-12 p-1.5 shadow-[0_22px_40px_-24px_rgb(60_8_18/0.6)] sm:absolute sm:right-4 sm:bottom-4 sm:m-0 sm:w-[min(22rem,calc(100%-2rem))]">
-        <div className="border-gold/70 flex flex-col border p-4 sm:p-5">
-          {product.category && <p className="text-muted mb-1 text-[13px]">{product.category.name}</p>}
-          <Name product={product} className="text-[1.5rem] tracking-[-0.02em] xl:text-[2rem]" />
-          {product.shortDescription && <p className="text-ink-soft mt-2 line-clamp-2 text-[14px] leading-snug">{product.shortDescription}</p>}
-          <Rating product={product} />
-          <div className="flex flex-col pt-3">
-            <Packs product={product} selected={selected} onPick={onPick} scope="spot" />
-            <UnitPrice product={product} selected={selected} className="mt-2" />
-            <Buy product={product} selected={selected} />
-          </div>
-        </div>
-      </div>
-    </article>
-  );
-}
-
 /** One line of the rate list: quick scanning and quick re-ordering. */
 export function ProductRow({ product, selected, onPick, priority }: Props) {
   return (
     <article className="group border-line relative grid grid-cols-[5rem_minmax(0,1fr)] items-center gap-x-4 gap-y-1 border-b py-4 sm:grid-cols-[6.5rem_minmax(0,1fr)] lg:grid-cols-[6.5rem_minmax(0,1fr)_minmax(0,17rem)_15rem_2.25rem] lg:gap-x-8">
-      <Photo product={product} priority={priority} keyline={false} className="aspect-square self-start lg:self-center" sizes="104px" />
+      <Photo product={product} priority={priority} className="aspect-square self-start lg:self-center" sizes="104px" />
       <div className="min-w-0 self-start pr-11 lg:self-center lg:pr-0">
-        <Name product={product} className="text-[1.1rem] sm:text-[1.3rem]" />
-        {product.shortDescription && <p className="text-muted mt-1 line-clamp-2 max-w-md text-[13px] leading-snug">{product.shortDescription}</p>}
+        <Name product={product} className="text-[1.05rem] font-semibold sm:text-[1.2rem]" />
+        {product.shortDescription && <p className="text-muted mt-1 line-clamp-2 max-w-md text-[14px] leading-snug">{product.shortDescription}</p>}
         <Rating product={product} />
         <Badges product={product} saving={savingPercent(selected)} className="mt-2 inline-flex" />
       </div>

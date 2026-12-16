@@ -27,6 +27,21 @@ export const addToCartSchema = z.strictObject({
 });
 export type AddToCartInput = z.infer<typeof addToCartSchema>;
 
+/** Cart kept in the browser before sign-in: the API prices it but stores nothing. */
+export const MAX_GUEST_CART_LINES = 30;
+export const guestCartPreviewSchema = z.strictObject({
+  items: z
+    .array(
+      z.strictObject({
+        productId: objectIdSchema,
+        variantId: objectIdSchema,
+        quantity: z.number().int().min(1).max(MAX_CART_QUANTITY),
+      }),
+    )
+    .max(MAX_GUEST_CART_LINES),
+});
+export type GuestCartPreviewInput = z.infer<typeof guestCartPreviewSchema>;
+
 export const setCartQuantitySchema = z.strictObject({
   quantity: z.number().int().min(0).max(MAX_CART_QUANTITY),
 });

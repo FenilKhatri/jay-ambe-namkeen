@@ -8,44 +8,48 @@ import { cn } from '@/lib/cn';
 import type { NavCategory } from './header';
 import { dropLink, NavDropdown } from './nav-dropdown';
 
-const SHOP_LINKS = [
-  { href: '/products', label: 'All products' },
-  { href: '/products?sort=popular', label: 'Best sellers' },
-  { href: '/products?sort=newest', label: 'New arrivals' },
-  { href: '/products?sort=rating', label: 'Top rated' },
-];
-
+/** Shop and the categories it holds, then the two pages people look for before buying. */
 export function HeaderNav({ categories }: { categories: NavCategory[] }) {
   const t = useTranslations('components.layout.headerNav');
   const L = useLabel();
   const pathname = usePathname();
-  const navLink = (href: string, label: string, exact = false) => {
-    const active = exact ? pathname === href : pathname.startsWith(href);
+  const navLink = (href: string, label: string) => {
+    const active = pathname.startsWith(href);
     return (
-      <Link href={href} aria-current={active ? 'page' : undefined} className={cn('relative py-2 transition-colors hover:text-herb', active && 'font-semibold text-herb after:absolute after:inset-x-0 after:-bottom-2 after:h-[3px] after:rounded-full after:bg-herb')}>
+      <Link
+        href={href}
+        aria-current={active ? 'page' : undefined}
+        className={cn(
+          'hover:text-herb-deep relative py-2 transition-colors',
+          active &&
+            'text-herb-deep after:bg-gold after:absolute after:inset-x-0 after:-bottom-[3px] after:h-[3px] after:rounded-full',
+        )}
+      >
         {L(label)}
       </Link>
     );
   };
 
   return (
-    <nav aria-label={t('primary')} className="hidden items-center gap-10 text-[15px] font-medium text-ink-soft lg:flex">
-      {navLink('/', 'Home', true)}
-      <NavDropdown label={t('shop')} active={pathname.startsWith('/products')}>
-        {SHOP_LINKS.map((l) => (
-          <Link key={l.href} href={l.href} className={dropLink}>
-            {l.label}
-          </Link>
-        ))}
-      </NavDropdown>
+    <nav
+      aria-label={t('primary')}
+      className="text-ink-soft ml-6 hidden items-center gap-8 text-[15.5px] font-medium lg:flex xl:ml-10"
+    >
+      {navLink('/products', 'Shop all')}
       <NavDropdown label={t('categories')} active={pathname.startsWith('/categories')}>
         {categories.map((c) => (
           <Link key={c.slug} href={`/categories/${c.slug}`} className={dropLink}>
             {c.name}
           </Link>
         ))}
+        <Link
+          href="/categories"
+          className={cn(dropLink, 'text-herb border-line mt-1 border-t pt-3 font-semibold')}
+        >
+          {t('allCategories')}
+        </Link>
       </NavDropdown>
-      {navLink('/about', 'About')}
+      {navLink('/about', 'Our story')}
       {navLink('/contact', 'Contact')}
     </nav>
   );

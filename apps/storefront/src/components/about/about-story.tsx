@@ -9,11 +9,11 @@ export function AboutStory({ description }: { description: string }) {
   const t = useTranslations('components.about.aboutStory');
   return (
     <section id="our-story" className="relative isolate scroll-mt-24 overflow-hidden">
-      <Image src="/images/about/our-story.png" alt="" fill sizes="100vw" className="-z-10 object-cover object-right" />
-      <div aria-hidden className="absolute inset-0 -z-10 bg-[linear-gradient(90deg,transparent_35%,rgb(251_241_228/0.82)_60%,rgb(251_241_228/0.55))]" />
+      <Image src="/images/about/our-story.webp" alt="" fill sizes="100vw" className="-z-10 object-cover object-right" />
+      <div aria-hidden className="absolute inset-0 -z-10 bg-[linear-gradient(90deg,transparent_35%,rgb(255_255_255/0.82)_60%,rgb(255_255_255/0.55))]" />
       <div className="container-page grid items-center gap-12 py-16 md:py-24 lg:grid-cols-2 lg:gap-16">
         <div className="relative">
-          <div className="relative aspect-[3/2] overflow-hidden rounded-[28px] rounded-tl-[140px] shadow-[0_30px_60px_-30px_rgb(90_14_28/0.55)] ring-8 ring-paper/70">
+          <div className="relative aspect-[3/2] overflow-hidden rounded-[28px] rounded-tl-[140px] shadow-[0_30px_60px_-30px_rgb(18_53_36/0.55)] ring-8 ring-paper/70">
             <Image
               src="/images/hero/hero-1.jpg"
               alt={t('brassBowlOfGujaratiMixture')}

@@ -1,7 +1,7 @@
 import { useTranslations } from 'next-intl';
 import { Leaf } from 'lucide-react';
 import type { ContentItemDTO } from '@jan/shared';
-import { ICONS } from '@/components/home/sections/theme';
+import { ICONS } from '@/components/home/icons';
 
 /** Four trust cards; items come from the admin "Why choose us" homepage block. */
 export function AboutWhy({ items }: { items: ContentItemDTO[] }) {
@@ -15,7 +15,7 @@ export function AboutWhy({ items }: { items: ContentItemDTO[] }) {
         {items.slice(0, 4).map((item) => {
           const Icon = ICONS[item.icon] ?? Leaf;
           return (
-            <li key={item.title} className="flex flex-col items-center rounded-2xl bg-cream/70 px-4 py-7 text-center shadow-[0_14px_30px_-24px_rgb(90_14_28/0.5)] ring-1 ring-line">
+            <li key={item.title} className="flex flex-col items-center rounded-2xl bg-cream/70 px-4 py-7 text-center shadow-[0_14px_30px_-24px_rgb(18_53_36/0.5)] ring-1 ring-line">
               <Icon aria-hidden className="size-10 text-herb" strokeWidth={1.6} />
               <h3 className="mt-4 font-sans text-[16px] font-semibold text-herb-deep">{item.title}</h3>
               {item.description && <p className="mt-1 text-[13.5px] text-ink-soft">{item.description}</p>}

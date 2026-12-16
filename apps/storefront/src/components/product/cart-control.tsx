@@ -28,17 +28,17 @@ export function CartControl({ productId, variant, label, size = 'md', className 
   const h = size === 'sm' ? 'h-10' : 'h-12';
 
   if (!variant.inStock) {
-    return <div className={cn('flex items-center justify-center rounded-lg border border-line text-[13px] font-medium text-muted', h, className)}>{t('currentlySoldOut')}</div>;
+    return <div className={cn('flex items-center justify-center rounded-lg border border-line text-[14px] font-medium text-muted', h, className ?? 'w-full')}>{t('currentlySoldOut')}</div>;
   }
   if (qty === 0) {
     return (
-      <Button variant="primary" className={cn('w-full', h, className)} loading={pending} icon={<ShoppingCart className="size-4" />} onClick={() => void addToCart({ productId, variantId: variant.id, quantity: 1, label: `${label} · ${variant.packLabel}` })}>
+      <Button variant="primary" className={cn(h, className ?? 'w-full')} loading={pending} icon={<ShoppingCart className="size-4" />} onClick={() => void addToCart({ productId, variantId: variant.id, quantity: 1, label: `${label} · ${variant.packLabel}` })}>
         {t('addToCart')}</Button>
     );
   }
   return (
     <QuantityStepper
-      className={cn('w-full', h, className)}
+      className={cn(h, className ?? 'w-full')}
       size={size === 'sm' ? 'sm' : 'lg'}
       value={qty}
       min={0}

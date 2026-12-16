@@ -18,7 +18,7 @@ export function WishlistButton({ productId, label, className, variant = 'floatin
       aria-label={active ? t('removeFromWishlist', { label }) : t('saveToWishlist', { label })}
       className={cn(
         'inline-flex items-center justify-center transition-colors disabled:opacity-60',
-        variant === 'floating' ? "size-9 rounded-full bg-paper/90 text-ink after:absolute after:-inset-2 after:content-[''] shadow-[0_1px_2px_rgb(0_0_0/0.06)] backdrop-blur hover:bg-paper" : 'size-12 rounded-sm border border-line-strong hover:border-ink',
+        variant === 'floating' ? "size-9 rounded-full bg-paper text-ink after:absolute after:-inset-1.5 after:content-[''] hover:text-terracotta" : 'size-12 rounded-[12px] border border-line-strong hover:border-ink',
         className,
       )}
     >

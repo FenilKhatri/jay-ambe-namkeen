@@ -13,6 +13,8 @@ import { Skeleton } from '@/components/ui/spinner';
 import { useToast } from '@/components/ui/toast';
 import { api, errorMessage } from '@/lib/api/client';
 import { money } from '@/lib/format';
+import { loginUrl } from '@/lib/pending-action';
+import { useSession } from '@/providers/session-provider';
 import { useShop } from '@/providers/shop-provider';
 import { CartControl } from '@/components/product/cart-control';
 import { FreeDeliveryMeter, PricingSummary } from './order-summary';
@@ -28,7 +30,7 @@ function CartLine({ item }: { item: CartItemDTO }) {
   const t = useTranslations('components.checkout.cartView');
   const { setQuantity, busy } = useShop();
   return (
-    <li className="border-line bg-paper flex gap-4 rounded-2xl border p-4 transition-shadow duration-200 hover:shadow-[0_18px_36px_-28px_rgb(60_40_10/0.55)] sm:gap-6 sm:p-5">
+    <li className="border-line flex gap-4 border-b py-5 first:pt-0 sm:gap-6">
       <Link
         href={`/products/${item.slug}`}
         className="bg-cream relative aspect-square w-24 shrink-0 overflow-hidden rounded-xl sm:w-28"
@@ -48,14 +50,14 @@ function CartLine({ item }: { item: CartItemDTO }) {
           <div className="min-w-0">
             <Link
               href={`/products/${item.slug}`}
-              className="hover:text-herb font-serif text-[1.2rem] leading-snug transition-colors"
+              className="hover:text-herb text-[17px] leading-snug font-semibold transition-colors"
             >
               {item.name}
             </Link>
-            <p className="text-muted mt-0.5 text-[13px]">
+            <p className="text-muted mt-0.5 text-[14.5px]">
               {t('packEach', { packLabel: item.packLabel, money: money(item.unitPrice) })}</p>
           </div>
-          <p className="text-herb shrink-0 font-serif text-[1.15rem] tabular-nums">
+          <p className="text-ink shrink-0 text-[17px] font-semibold tabular-nums">
             {money(item.lineTotal)}
           </p>
         </div>
@@ -89,7 +91,7 @@ function CartLine({ item }: { item: CartItemDTO }) {
               }}
               label={item.name}
               size="sm"
-              className="w-36"
+              className="w-[124px]"
             />
           )}
           <button
@@ -184,6 +186,7 @@ function CouponBox({ cart }: { cart: CartDTO }) {
 export function CartView() {
   const t = useTranslations('components.checkout.cartView');
   const { cart, cartLoading } = useShop();
+  const { user } = useSession();
   if (!cart && cartLoading) {
     return (
       <div className="grid gap-10 lg:grid-cols-[1fr_380px]">
@@ -199,7 +202,7 @@ export function CartView() {
         title={t('yourCartIsEmpty')}
         description={t('freshWafersAndNamkeenAre')}
         action={
-          <ButtonLink href="/products" pill>
+          <ButtonLink href="/products">
             {t('startShopping')}
           </ButtonLink>
         }
@@ -210,7 +213,7 @@ export function CartView() {
   return (
     <div className="grid gap-10 lg:grid-cols-[minmax(0,1fr)_380px] lg:gap-16">
       <section aria-label={t('itemsInYourCart')}>
-        <ul className="flex flex-col gap-4">
+        <ul className="flex flex-col">
           {cart.items.map((item) => (
             <CartLine key={item.id} item={item} />
           ))}
@@ -228,25 +231,44 @@ export function CartView() {
           threshold={cart.deliveryRules.freeDeliveryThreshold}
           charge={cart.deliveryRules.deliveryCharge}
         />
-        <div className="border-line bg-paper rounded-2xl border p-6 shadow-[0_30px_60px_-44px_rgb(60_40_10/0.5)] md:p-7">
-          <h2 className="mb-5 text-[1.7rem]">{t('orderSummary')}</h2>
+        <div className="bg-cream rounded-[20px] p-6 md:p-7">
+          <h2 className="mb-5 text-[1.6rem]">{t('orderSummary')}</h2>
           <PricingSummary pricing={cart.pricing} couponCode={cart.coupon?.code} />
           <div className="mt-6">
-            <CouponBox cart={cart} />
+            {user ? <CouponBox cart={cart} /> : <p className="text-muted text-[14px]">{t('couponsAfterSignIn')}</p>}
           </div>
-          <ButtonLink
-            href="/checkout"
-            size="lg"
-            pill
-            className={`mt-6 h-12 w-full ${!cart.canCheckout ? 'pointer-events-none opacity-50' : ''}`}
-            aria-disabled={!cart.canCheckout}
-          >
-            {t('proceedToCheckout')}</ButtonLink>
+          {user ? (
+            <ButtonLink
+              href="/checkout"
+              size="lg"
+              className={`mt-6 w-full ${!cart.canCheckout ? 'pointer-events-none opacity-50' : ''}`}
+              aria-disabled={!cart.canCheckout}
+            >
+              {t('proceedToCheckout')}
+            </ButtonLink>
+          ) : (
+            <>
+              <ButtonLink
+                href={loginUrl('/checkout')}
+                size="lg"
+                className={`mt-6 w-full ${!cart.canCheckout ? 'pointer-events-none opacity-50' : ''}`}
+                aria-disabled={!cart.canCheckout}
+              >
+                {t('signInToCheckOut')}
+              </ButtonLink>
+              <p className="text-muted mt-3 text-center text-[14px]">
+                {t('newHere')}{' '}
+                <Link href={`/register?returnTo=${encodeURIComponent('/checkout')}`} className="text-herb font-semibold underline underline-offset-4">
+                  {t('createAnAccount')}
+                </Link>
+              </p>
+            </>
+          )}
           {blocked && (
             <p className="text-danger mt-3 text-[13px]">
               {t('pleaseResolveTheHighlightedItems')}</p>
           )}
-          <p className="text-muted mt-4 text-center text-[12px]">
+          <p className="text-muted mt-4 text-center text-[13px]">
             {t('payOnDeliveryUpiQr')}</p>
         </div>
       </aside>

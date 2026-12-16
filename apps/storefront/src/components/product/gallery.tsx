@@ -26,11 +26,11 @@ export function ProductGallery({ images, name }: { images: ImageDTO[]; name: str
   const go = (d: number) => setIndex((i) => (i + d + count) % count);
 
   if (!current) {
-    return <div className="flex aspect-square items-center justify-center rounded-2xl bg-cream font-serif text-6xl text-faint">{name.charAt(0)}</div>;
+    return <div className="flex aspect-square items-center justify-center rounded-[24px] bg-cream text-6xl font-semibold text-faint">{name.charAt(0)}</div>;
   }
 
   return (
-    <div className="flex flex-col-reverse gap-4 md:flex-row lg:sticky lg:top-24 lg:self-start">
+    <div className="flex flex-col-reverse gap-3 md:flex-row md:gap-4 lg:sticky lg:top-24 lg:self-start">
       {count > 1 && (
         <div className="flex gap-3 overflow-x-auto no-scrollbar md:w-20 md:flex-col md:overflow-visible" role="tablist" aria-label={t('productImages')}>
           {images.map((img, i) => (
@@ -41,7 +41,7 @@ export function ProductGallery({ images, name }: { images: ImageDTO[]; name: str
               aria-selected={i === index}
               aria-label={t('showImage', { value: i + 1 })}
               onClick={() => setIndex(i)}
-              className={cn('relative aspect-square w-16 shrink-0 overflow-hidden rounded-xl bg-cream ring-offset-2 ring-offset-ivory transition md:w-full', i === index ? 'ring-2 ring-herb' : 'opacity-70 hover:opacity-100')}
+              className={cn('relative aspect-square w-16 shrink-0 overflow-hidden rounded-[12px] bg-cream ring-offset-2 ring-offset-paper transition md:w-full', i === index ? 'ring-2 ring-ink' : 'opacity-75 hover:opacity-100')}
             >
               <Image src={img.url} alt="" fill sizes="80px" className="object-cover" />
             </button>
@@ -50,7 +50,7 @@ export function ProductGallery({ images, name }: { images: ImageDTO[]; name: str
       )}
 
       <div
-        className="group relative aspect-square min-w-0 flex-1 cursor-zoom-in overflow-hidden rounded-[28px] border border-line bg-cream shadow-[0_40px_70px_-50px_rgb(60_40_10/0.6)] md:max-h-[calc(100dvh-9.5rem)]"
+        className="group relative aspect-square min-w-0 flex-1 cursor-zoom-in overflow-hidden rounded-[24px] bg-cream md:max-h-[calc(100dvh-8rem)]"
         onMouseMove={(e) => {
           const r = e.currentTarget.getBoundingClientRect();
           setOrigin(`${((e.clientX - r.left) / r.width) * 100}% ${((e.clientY - r.top) / r.height) * 100}%`);
@@ -58,7 +58,7 @@ export function ProductGallery({ images, name }: { images: ImageDTO[]; name: str
         onClick={() => setZoomOpen(true)}
       >
         <Image src={current.url} alt={current.alt} fill priority sizes="(min-width: 1024px) 50vw, 100vw" className="object-cover transition-transform duration-500 ease-out md:group-hover:scale-[1.6]" style={{ transformOrigin: origin }} />
-        <button type="button" onClick={(e) => { e.stopPropagation(); setZoomOpen(true); }} aria-label={t('openFullScreenImage')} className="absolute bottom-4 right-4 inline-flex size-11 items-center justify-center rounded-full bg-paper/90 text-ink shadow-sm">
+        <button type="button" onClick={(e) => { e.stopPropagation(); setZoomOpen(true); }} aria-label={t('openFullScreenImage')} className="absolute bottom-4 right-4 inline-flex size-11 items-center justify-center rounded-full bg-paper/90 text-ink">
           <Expand className="size-4" />
         </button>
         {count > 1 && (
@@ -89,7 +89,7 @@ export function ProductGallery({ images, name }: { images: ImageDTO[]; name: str
               <button type="button" onClick={() => go(1)} aria-label={t('nextImage')} className="absolute right-4 inline-flex size-11 items-center justify-center rounded-full bg-paper/90 text-ink">
                 <ChevronRight className="size-5" />
               </button>
-              <p className="absolute bottom-6 font-serif text-sm text-paper/80 tabular-nums">
+              <p className="absolute bottom-6 text-sm text-paper/80 tabular-nums">
                 {index + 1} / {count}
               </p>
             </>

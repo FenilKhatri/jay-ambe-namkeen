@@ -1,0 +1,37 @@
+import {
+  Award,
+  ClipboardList,
+  Flame,
+  Gem,
+  Handshake,
+  Heart,
+  Leaf,
+  Package,
+  Search,
+  ShieldCheck,
+  ShoppingBag,
+  ShoppingCart,
+  Smile,
+  Truck,
+  Wallet,
+  type LucideIcon,
+} from 'lucide-react';
+
+/** Icon names an admin can pick for "Why choose us" and "How it works" items. */
+export const ICONS: Record<string, LucideIcon> = {
+  leaf: Leaf,
+  award: Award,
+  gem: Gem,
+  handshake: Handshake,
+  bag: ShoppingBag,
+  heart: Heart,
+  package: Package,
+  truck: Truck,
+  smile: Smile,
+  flame: Flame,
+  shield: ShieldCheck,
+  search: Search,
+  cart: ShoppingCart,
+  clipboard: ClipboardList,
+  wallet: Wallet,
+};

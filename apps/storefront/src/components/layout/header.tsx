@@ -22,12 +22,24 @@ interface HeaderProps {
   tagline: string | null;
   logoUrl: string | null;
   announcement: string | null;
+  coverageNote: string | null;
   categories: NavCategory[];
   freeDeliveryThreshold: number;
   phone: string | null;
 }
 
-export function Header({ storeName, tagline, logoUrl, announcement, categories, freeDeliveryThreshold, phone }: HeaderProps) {
+/** Sticky header height: keep in step with HEADER_OFFSET users (shop toolbar, scroll margins). */
+export const HEADER_HEIGHT = 'h-16 md:h-[72px]';
+
+export function Header({
+  storeName,
+  logoUrl,
+  announcement,
+  coverageNote,
+  categories,
+  freeDeliveryThreshold,
+  phone,
+}: HeaderProps) {
   const t = useTranslations('components.layout.header');
   const { user } = useSession();
   const [menuOpen, setMenuOpen] = useState(false);
@@ -41,30 +53,70 @@ export function Header({ storeName, tagline, logoUrl, announcement, categories, 
     return () => window.removeEventListener('scroll', onScroll);
   }, []);
 
+  // "/" opens search from anywhere, as on most large stores.
+  useEffect(() => {
+    const onKey = (e: KeyboardEvent) => {
+      const el = e.target as HTMLElement | null;
+      if (
+        e.key !== '/' ||
+        e.metaKey ||
+        e.ctrlKey ||
+        e.altKey ||
+        el?.closest('input, textarea, select, [contenteditable="true"]')
+      )
+        return;
+      e.preventDefault();
+      setSearchOpen(true);
+    };
+    window.addEventListener('keydown', onKey);
+    return () => window.removeEventListener('keydown', onKey);
+  }, []);
+
   const accountHref = user ? (user.kind === 'admin' ? '/admin' : '/account') : '/login';
 
   return (
     <>
-      <AnnouncementBar announcement={announcement} freeDeliveryThreshold={freeDeliveryThreshold} phone={phone} />
+      <AnnouncementBar
+        announcement={announcement}
+        coverageNote={coverageNote}
+        freeDeliveryThreshold={freeDeliveryThreshold}
+        phone={phone}
+      />
 
-      <header className={cn('sticky top-0 z-40 border-b bg-ivory/95 backdrop-blur-md transition-shadow duration-300', scrolled ? 'border-line shadow-[0_6px_20px_-14px_rgb(78_12_23/0.35)]' : 'border-transparent')}>
-        <div className="container-page flex h-[72px] items-center justify-between gap-4 md:h-[88px]">
-          <div className="flex items-center gap-2">
-            <button type="button" onClick={() => setMenuOpen(true)} aria-label={t('openMenu')} className="-ml-2 inline-flex size-10 items-center justify-center rounded-full hover:bg-cream lg:hidden">
-              <Menu className="size-5" strokeWidth={1.6} />
-            </button>
-            <Logo name={storeName} logoUrl={logoUrl} tone="brand" size="header" subtitle={tagline} />
-          </div>
-
+      <header
+        className={cn(
+          'bg-paper/95 sticky top-0 z-40 border-b backdrop-blur-md transition-colors duration-200',
+          scrolled ? 'border-line' : 'border-transparent',
+        )}
+      >
+        <div className={cn('container-page flex items-center gap-4', HEADER_HEIGHT)}>
+          <button
+            type="button"
+            onClick={() => setMenuOpen(true)}
+            aria-label={t('openMenu')}
+            className="hover:bg-cream -ml-2 inline-flex size-10 items-center justify-center rounded-full lg:hidden"
+          >
+            <Menu className="size-[22px]" strokeWidth={1.7} />
+          </button>
+          <Logo name={storeName} logoUrl={logoUrl} tone="brand" size="header" />
           <HeaderNav categories={categories} />
-
           <HeaderActions accountHref={accountHref} onSearch={() => setSearchOpen(true)} />
         </div>
       </header>
 
-      <MobileMenu open={menuOpen} onClose={() => setMenuOpen(false)} storeName={storeName} categories={categories} accountHref={accountHref} />
+      <MobileMenu
+        open={menuOpen}
+        onClose={() => setMenuOpen(false)}
+        storeName={storeName}
+        categories={categories}
+        accountHref={accountHref}
+      />
 
-      <SearchDialog open={searchOpen} onClose={() => setSearchOpen(false)} categories={categories} />
+      <SearchDialog
+        open={searchOpen}
+        onClose={() => setSearchOpen(false)}
+        categories={categories}
+      />
     </>
   );
 }

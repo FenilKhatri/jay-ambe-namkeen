@@ -1,7 +1,7 @@
 import { getTranslations } from 'next-intl/server';
-import { MessageCircle } from 'lucide-react';
 import { getCategories, getSettings } from '@/lib/api/server';
 import { whatsappHref } from '@/lib/contact';
+import { FloatingWhatsApp } from './floating-whatsapp';
 import { Header } from './header';
 import { Logo } from './logo';
 
@@ -15,6 +15,7 @@ export async function SiteHeader() {
       tagline={settings.store.tagline}
       logoUrl={settings.store.logo?.url ?? null}
       announcement={settings.store.announcement}
+      coverageNote={settings.delivery.coverageNote || null}
       categories={categories.map((c) => ({
         name: c.name,
         slug: c.slug,
@@ -28,9 +29,9 @@ export async function SiteHeader() {
 export function HeaderFallback() {
   return (
     <>
-      <div className="bg-herb-deep h-10" />
-      <header className="bg-ivory/95 sticky top-0 z-40">
-        <div className="container-page flex h-[72px] items-center md:h-[88px]">
+      <div className="bg-herb-deep h-9" />
+      <header className="bg-paper sticky top-0 z-40">
+        <div className="container-page flex h-16 items-center md:h-[72px]">
           <Logo tone="brand" />
         </div>
       </header>
@@ -48,15 +49,5 @@ export async function WhatsAppButton() {
 
   if (!contact.whatsapp) return null;
 
-  return (
-    <a
-      href={whatsappHref(contact.whatsapp)}
-      target="_blank"
-      rel="noopener noreferrer"
-      aria-label={t('chatWithUsOnWhatsapp')}
-      className="fixed right-5 bottom-5 z-30 inline-flex size-13 items-center justify-center rounded-full bg-[#25D366] text-white shadow-[0_8px_28px_rgb(0_0_0/0.2)] transition-transform duration-300 hover:-translate-y-1"
-    >
-      <MessageCircle className="size-6" strokeWidth={1.8} />
-    </a>
-  );
+  return <FloatingWhatsApp href={whatsappHref(contact.whatsapp)} label={t('chatWithUsOnWhatsapp')} />;
 }

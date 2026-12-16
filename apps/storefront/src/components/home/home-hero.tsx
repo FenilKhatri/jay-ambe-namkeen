@@ -1,77 +1,146 @@
-import type { BannerDTO, CategoryDTO } from '@jan/shared';
-import { CategoryArches } from './category-arches';
-import { HeroBanners, type HeroBanner } from './hero-banners';
+'use client';
+
+import { useTranslations } from 'next-intl';
+import { ChevronLeft, ChevronRight, Clock, Flame, Wallet } from 'lucide-react';
+import Image from 'next/image';
+import Link from 'next/link';
+import { useState } from 'react';
+import type { BannerDTO } from '@jan/shared';
+import { joinTitle } from './section-heading';
+
+type HeroBanner = Pick<
+  BannerDTO,
+  | 'id'
+  | 'headline'
+  | 'accent'
+  | 'description'
+  | 'image'
+  | 'mobileImage'
+  | 'ctaLabel'
+  | 'ctaHref'
+  | 'secondaryCtaLabel'
+  | 'secondaryCtaHref'
+>;
 
 /** Shown only when admin has no active banners. */
 const FALLBACK: HeroBanner = {
   id: 'fallback',
-  eyebrow: 'Tradition in Every Bite',
-  headline: 'The Authentic Taste of',
-  accent: 'Gujarat',
-  description: 'A perfect blend of tradition, taste and purity in every delicious bite.',
-  image: { url: '/images/hero/hero-2.jpg', alt: 'Brass bowl heaped with Gujarati mixture' } as BannerDTO['image'],
-  ctaLabel: 'Explore Our Range',
+  headline: 'Gujarati snacks,',
+  accent: 'fried fresh',
+  description: 'Small-batch wafers, bhakharwadi and namkeen from Himmatnagar.',
+  image: { url: '/images/hero/hero-2.jpg', alt: 'Brass bowl heaped with Gujarati mixture' },
+  mobileImage: null,
+  ctaLabel: 'Shop all snacks',
   ctaHref: '/products',
+  secondaryCtaLabel: null,
+  secondaryCtaHref: null,
 };
 
-/** Gold pill used for the main calls to action on maroon. */
-export const GOLD_PILL =
-  'inline-flex h-12 items-center gap-2 rounded-full bg-[linear-gradient(180deg,#EDCB8A,#C9974B)] px-7 text-[15px] font-semibold text-[#3A0A14] shadow-[0_12px_26px_-14px_rgb(0_0_0/0.7)] transition-[filter] hover:brightness-105 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-gold';
+/**
+ * Methi-green hero. The brand name in Gujarati, set huge in haldi yellow, runs along the
+ * bottom edge behind the photograph: the one loud moment on the page. Banners come from
+ * admin; with more than one, shoppers page through them by hand (no autoplay).
+ */
+export function HomeHero({
+  banners,
+  deliveryText,
+}: {
+  banners: BannerDTO[];
+  deliveryText: string | null;
+}) {
+  const t = useTranslations('components.home.homeHero');
+  const slides: HeroBanner[] = banners.length ? banners : [FALLBACK];
+  const [index, setIndex] = useState(0);
+  const banner = slides[index] ?? slides[0]!;
+  const go = (step: number) => setIndex((i) => (i + step + slides.length) % slides.length);
+  const facts = [
+    { Icon: Flame, text: t('friedFresh') },
+    ...(deliveryText ? [{ Icon: Clock, text: deliveryText }] : []),
+    { Icon: Wallet, text: t('payByUpiOrCash') },
+  ];
 
-/** Faded temple sketch cropped from the story backdrop. */
-function TempleSketch({ className, flip = false }: { className: string; flip?: boolean }) {
   return (
-    <div
-      aria-hidden
-      className={`pointer-events-none absolute bg-[url('/images/about/our-story.png')] bg-[length:auto_100%] bg-right bg-no-repeat ${flip ? '-scale-x-100' : ''} ${className}`}
-    />
-  );
-}
+    <section
+      aria-roledescription={slides.length > 1 ? 'carousel' : undefined}
+      aria-label={t('featured')}
+      className="bg-herb-deep text-paper relative isolate overflow-hidden"
+    >
+      {/* "Jay Ambe" in Gujarati: a supergraphic, cropped by the section's bottom edge. */}
+      <p
+        aria-hidden
+        lang="gu"
+        className="text-gold pointer-events-none absolute -bottom-[0.14em] left-1/2 -z-10 -translate-x-1/2 text-[clamp(6.5rem,22vw,20rem)] leading-[0.8] font-bold tracking-[-0.02em] whitespace-nowrap [font-stretch:78%] select-none"
+      >
+        જય અંબે
+      </p>
 
-/** Maroon hero with the bowl on the right, closed by a cream wave that carries the category arches. */
-export function HomeHero({ categories, banners }: { categories: CategoryDTO[]; banners: BannerDTO[] }) {
-  return (
-    <section className="relative isolate overflow-hidden bg-[#4A0C18]">
-      <div className="text-paper relative min-h-[520px] md:min-h-[580px] lg:min-h-[620px]">
-        <div
-          aria-hidden
-          className="absolute inset-0 -z-10 bg-[linear-gradient(90deg,#4A0C18_0%,rgb(74_12_24/0.85)_30%,transparent_62%)]"
-        />
-        <TempleSketch
-          flip
-          className="top-[8%] left-0 -z-10 hidden h-[80%] w-[20%] [mask-image:radial-gradient(closest-side,#000_35%,transparent)] opacity-30 mix-blend-soft-light lg:block"
-        />
-
-        <div className="container-page pt-16 pb-40 md:pt-24 md:pb-48 lg:pl-[8%]">
-          <HeroBanners banners={banners.length ? banners : [FALLBACK]} ctaClassName={GOLD_PILL} />
-        </div>
-      </div>
-
-      {/* Cream band: rises to the right under the bowl, then holds the category arches */}
-      <div className="relative -mt-28 md:-mt-32">
-        <svg
-          aria-hidden
-          viewBox="0 0 1440 160"
-          preserveAspectRatio="none"
-          className="block h-28 w-full md:h-32"
-        >
-          <path
-            d="M0 96C320 60 720 52 1020 58C1220 62 1340 38 1440 0V160H0Z"
-            className="fill-ivory"
-          />
-        </svg>
-        <div className="bg-ivory relative -mt-px pb-14 md:pb-20">
-          <TempleSketch
-            flip
-            className="bottom-0 left-0 h-full w-[14%] [mask-image:radial-gradient(closest-side,#000_35%,transparent)] opacity-35 mix-blend-multiply"
-          />
-          <TempleSketch className="right-0 bottom-0 h-full w-[14%] [mask-image:radial-gradient(closest-side,#000_35%,transparent)] opacity-35 mix-blend-multiply" />
-          <div aria-hidden className="container-page flex items-center justify-center gap-3 pb-8">
-            <span className="h-px w-32 bg-[#D2AE73]/70" />
-            <span className="size-2 rotate-45 border border-[#C9974B]" />
-            <span className="h-px w-32 bg-[#D2AE73]/70" />
+      <div className="container-page grid items-center gap-10 pt-10 pb-[clamp(6.5rem,19vw,16rem)] md:pt-14 lg:grid-cols-[minmax(0,1.05fr)_minmax(0,1fr)] lg:gap-16 lg:pt-14 lg:pb-[clamp(8rem,14vw,13rem)]">
+        <div key={banner.id} className="animate-fade-in">
+          <h1 className="max-w-[12ch] text-[clamp(3rem,7vw,6rem)] leading-[0.92] font-[680] tracking-[-0.035em] [font-stretch:78%]">
+            {joinTitle(banner.headline, banner.accent)}
+          </h1>
+          <p className="text-paper/80 mt-6 max-w-md text-[17px] leading-relaxed md:text-[18px]">
+            {banner.description}
+          </p>
+          <div className="mt-8 flex flex-wrap gap-3">
+            <Link
+              href={banner.ctaHref || '/products'}
+              className="bg-gold text-ink inline-flex h-13 items-center rounded-[12px] px-7 text-[16px] font-semibold transition-[filter] hover:brightness-95"
+            >
+              {banner.ctaLabel || t('shopAllSnacks')}
+            </Link>
+            <Link
+              href={banner.secondaryCtaHref || '/products?sort=popular'}
+              className="border-paper/35 hover:border-paper inline-flex h-13 items-center rounded-[12px] border px-6 text-[16px] font-semibold transition-colors"
+            >
+              {banner.secondaryCtaLabel || t('seeBestSellers')}
+            </Link>
           </div>
-          <CategoryArches categories={categories} />
+          <ul className="text-paper/75 mt-10 flex flex-col gap-2.5 text-[15px] sm:flex-row sm:flex-wrap sm:gap-x-6">
+            {facts.map(({ Icon, text }) => (
+              <li key={text} className="flex items-center gap-2">
+                <Icon className="text-gold size-4" aria-hidden />
+                {text}
+              </li>
+            ))}
+          </ul>
+        </div>
+
+        <div className="relative lg:-mb-[clamp(3rem,7vw,7rem)]">
+          <div className="bg-herb relative aspect-[4/3] overflow-hidden rounded-[24px] sm:aspect-[16/11] lg:aspect-[1/1]">
+            <Image
+              key={banner.id}
+              src={banner.mobileImage?.url ?? banner.image.url}
+              alt={banner.image.alt}
+              fill
+              priority={index === 0}
+              sizes="(min-width: 1024px) 45vw, 100vw"
+              className="animate-fade-in object-cover object-[78%_center]"
+            />
+          </div>
+          {slides.length > 1 && (
+            <div className="bg-paper text-ink absolute right-4 bottom-4 flex items-center gap-1 rounded-full p-1 text-[14px] font-medium">
+              <button
+                type="button"
+                onClick={() => go(-1)}
+                aria-label={t('previous')}
+                className="hover:bg-cream inline-flex size-9 items-center justify-center rounded-full"
+              >
+                <ChevronLeft className="size-4" />
+              </button>
+              <span className="min-w-12 text-center tabular-nums" aria-live="polite">
+                {t('slideOf', { current: index + 1, total: slides.length })}
+              </span>
+              <button
+                type="button"
+                onClick={() => go(1)}
+                aria-label={t('next')}
+                className="hover:bg-cream inline-flex size-9 items-center justify-center rounded-full"
+              >
+                <ChevronRight className="size-4" />
+              </button>
+            </div>
+          )}
         </div>
       </div>
     </section>

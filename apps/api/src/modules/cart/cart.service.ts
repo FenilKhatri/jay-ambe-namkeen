@@ -22,6 +22,8 @@ export interface ResolvedCartLine {
   dto: CartItemDTO;
 }
 
+type PricedCart = Pick<ICart, 'items' | 'couponCode'>;
+
 async function loadCart(userId: Types.ObjectId): Promise<ICart> {
   const cart = await Cart.findOneAndUpdate({ userId }, { $setOnInsert: { userId, items: [] } }, { upsert: true, returnDocument: 'after' }).lean<ICart>();
   if (!cart) throw new Error('Failed to load cart');
@@ -29,7 +31,7 @@ async function loadCart(userId: Types.ObjectId): Promise<ICart> {
 }
 
 /** Re-reads live product data for every cart line; nothing stored in the cart is trusted for pricing. */
-export async function resolveCartLines(cart: ICart): Promise<ResolvedCartLine[]> {
+export async function resolveCartLines(cart: Pick<ICart, 'items'>): Promise<ResolvedCartLine[]> {
   if (cart.items.length === 0) return [];
   const [products, categoryIds] = await Promise.all([
     Product.find({ _id: { $in: cart.items.map((i) => i.productId) } }).lean<IProduct[]>(),
@@ -73,7 +75,30 @@ export async function resolveCartLines(cart: ICart): Promise<ResolvedCartLine[]>
 }
 
 export async function buildCartDTO(userId: Types.ObjectId): Promise<CartDTO> {
-  const [cart, settings] = await Promise.all([loadCart(userId), getSettings()]);
+  return priceCart(await loadCart(userId), userId);
+}
+
+/**
+ * Prices a cart that lives in a guest's browser, with the same rules as a saved cart (live prices,
+ * stock and delivery charges). Nothing is stored; coupons need an account, so none apply here.
+ * Repeated pack sizes are merged and quantities capped, so the preview matches what adding the
+ * same items after sign-in would give.
+ */
+export async function buildGuestCartDTO(items: { productId: string; variantId: string; quantity: number }[]): Promise<CartDTO> {
+  const merged = new Map<string, ICart['items'][number]>();
+  for (const item of items) {
+    const existing = merged.get(item.variantId);
+    if (existing) existing.quantity = Math.min(existing.quantity + item.quantity, MAX_CART_QUANTITY);
+    else {
+      const variantId = new Types.ObjectId(item.variantId);
+      merged.set(item.variantId, { _id: variantId, productId: new Types.ObjectId(item.productId), variantId, quantity: item.quantity, addedAt: new Date(0) });
+    }
+  }
+  return priceCart({ items: [...merged.values()], couponCode: null }, null);
+}
+
+async function priceCart(cart: PricedCart, userId: Types.ObjectId | null): Promise<CartDTO> {
+  const settings = await getSettings();
   const lines = await resolveCartLines(cart);
   const purchasable = lines.filter((l) => l.dto.issue === null);
   const rules: DeliveryRules = { freeDeliveryThreshold: settings.delivery.freeDeliveryThreshold, deliveryCharge: settings.delivery.deliveryCharge };
@@ -81,7 +106,7 @@ export async function buildCartDTO(userId: Types.ObjectId): Promise<CartDTO> {
   const base = calculatePricing(pricingLines, rules);
 
   let couponCheck: CouponCheck | null = null;
-  if (cart.couponCode && base.merchandiseSubtotal > 0) couponCheck = await evaluateCoupon(cart.couponCode, userId, base.merchandiseSubtotal);
+  if (userId && cart.couponCode && base.merchandiseSubtotal > 0) couponCheck = await evaluateCoupon(cart.couponCode, userId, base.merchandiseSubtotal);
   const pricing = couponCheck?.ok
     ? calculatePricing(pricingLines, rules, { discountType: couponCheck.coupon.discountType, value: couponCheck.coupon.value, maxDiscount: couponCheck.coupon.maxDiscount })
     : base;

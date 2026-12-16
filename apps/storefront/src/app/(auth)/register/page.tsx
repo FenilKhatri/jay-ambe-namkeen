@@ -1,8 +1,8 @@
 import { getTranslations } from 'next-intl/server';
 import { useTranslations } from 'next-intl';
 import type { Metadata } from 'next';
-import Link from 'next/link';
 import { Suspense } from 'react';
+import { AuthSwitchLink } from '@/components/account/auth-switch-link';
 import { RegisterForm } from '@/components/account/register-form';
 
 export async function generateMetadata(): Promise<Metadata> {
@@ -21,8 +21,11 @@ export default function RegisterPage() {
       <Suspense>
         <RegisterForm />
       </Suspense>
-      <p className="mt-8 text-[14px] text-muted">
-        {t.rich('alreadyHaveAnAccountSign', { link0: (c) => <Link href="/login" className="font-medium text-ink underline underline-offset-4">{c}</Link> })}</p>
+      <Suspense>
+        <p className="mt-8 text-[14px] text-muted">
+          {t.rich('alreadyHaveAnAccountSign', { link0: (c) => <AuthSwitchLink to="/login" className="font-medium text-ink underline underline-offset-4">{c}</AuthSwitchLink> })}
+        </p>
+      </Suspense>
     </>
   );
 }

@@ -80,44 +80,97 @@
 }
 
 /*
- * Storefront palette (maroon, gold, warm cream), scoped to the store and sign-in layouts so the
- * admin panel keeps the tokens above. Token names are shared with admin: "herb" carries the
- * brand maroon and "gold" the brass accent here.
+ * Anek (Ek Type, Mumbai): one variable family for Latin, Gujarati and Devanagari, with a width
+ * axis (75–125%) that the storefront uses for its condensed display type. Self-hosted so the
+ * build never depends on a font CDN. Each script file only downloads when the page uses it.
  */
-.theme-store {
-  --color-ivory: #fbf1e4;
-  --color-paper: #fffaf2;
-  --color-cream: #f8ead6;
-  --color-sand: #f0dcc0;
-  --color-line: #efdcc2;
-  --color-line-strong: #dcbf95;
-  --color-ink: #2b1416;
-  --color-ink-soft: #4f3235;
-  --color-muted: #7d6264;
-  --color-faint: #ad958e;
-  --color-herb: #6e1224;
-  --color-herb-deep: #5a0e1c;
-  --color-herb-soft: #f6e1dc;
-  --color-gold: #e3ae4a;
-  --color-gold-deep: #a8701c;
-  --color-gold-soft: #f9e5bf;
-  --color-sage: #f3e3d0;
-  --color-olive: #8c5a3c;
-  --color-saffron: #d98c26;
-  --color-terracotta: #b4462e;
-  --font-serif: var(--font-playfair), var(--font-noto-serif-gu), var(--font-noto-serif-hi), 'Georgia', serif;
-  background: var(--color-ivory);
-  color: var(--color-ink);
+@font-face {
+  font-family: 'Anek';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 100 800;
+  font-stretch: 75% 125%;
+  src: url('/fonts/anek-latin.woff2') format('woff2-variations');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: 'Anek';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 100 800;
+  font-stretch: 75% 125%;
+  src: url('/fonts/anek-latin-ext.woff2') format('woff2-variations');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* The rupee sign stays with the Latin file above, so a price never pulls in a whole Indic font. */
+@font-face {
+  font-family: 'Anek';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 100 800;
+  font-stretch: 75% 125%;
+  src: url('/fonts/anek-gujarati.woff2') format('woff2-variations');
+  unicode-range: U+0951-0952, U+0964-0965, U+0A80-0AFF, U+200C-200D, U+25CC, U+A830-A839;
+}
+@font-face {
+  font-family: 'Anek';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 100 800;
+  font-stretch: 75% 125%;
+  src: url('/fonts/anek-devanagari.woff2') format('woff2-variations');
+  unicode-range: U+0900-097F, U+1CD0-1CF9, U+20A8, U+20F0, U+A8E0-A8FF;
 }
 
-/* Section headings: the accent phrase is maroon, italic by default, upright when marked. */
-.theme-store .accent {
-  color: var(--color-herb);
-  font-style: italic;
-  font-weight: 600;
+/*
+ * Storefront palette, scoped to the store and sign-in layouts so the admin panel keeps the
+ * tokens above. Names are shared with admin, so here "herb" is methi (curry-leaf) green, the
+ * brand colour; "gold" is haldi (turmeric) yellow; "terracotta" is mirchi red for alerts; and
+ * "cream" is the chalk-white ground behind product photographs. The page itself is white.
+ */
+.theme-store {
+  --color-ivory: #ffffff;
+  --color-paper: #ffffff;
+  --color-cream: #f4f3ee;
+  --color-sand: #e9e7df;
+  --color-line: #e7e5dd;
+  --color-line-strong: #cfccc1;
+  --color-ink: #17231c;
+  --color-ink-soft: #3b4741;
+  --color-muted: #646e68;
+  --color-faint: #98a09b;
+  --color-herb: #1d4a33;
+  --color-herb-deep: #123524;
+  --color-herb-soft: #e5eee7;
+  --color-gold: #f2b630;
+  --color-gold-deep: #8f6305;
+  --color-gold-soft: #fdf0c8;
+  --color-sage: #eef1ea;
+  --color-olive: #5c6b4f;
+  --color-saffron: #e0901a;
+  --color-saffron-soft: #fdf0dc;
+  --color-terracotta: #b8361b;
+  --color-terracotta-soft: #fbe6df;
+  --color-success: #1d6b40;
+  --color-danger: #b8321a;
+  --font-serif: 'Anek', var(--font-noto-sans-gu), var(--font-noto-sans-hi), ui-sans-serif, system-ui, sans-serif;
+  --font-sans: 'Anek', var(--font-noto-sans-gu), var(--font-noto-sans-hi), ui-sans-serif, system-ui, sans-serif;
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 14px;
+  --shadow-card: 0 1px 2px rgb(23 35 28 / 0.06);
+  --shadow-pop: 0 24px 48px -24px rgb(18 53 36 / 0.35);
+  background: var(--color-ivory);
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+  font-feature-settings: normal;
 }
-.theme-store .accent-upright {
+
+/* Headings run condensed and tight; the width axis does the work a second typeface would. */
+.theme-store .accent {
+  color: inherit;
   font-style: normal;
+  font-weight: inherit;
 }
 
 @layer base {
@@ -144,6 +197,20 @@
   }
   p {
     text-wrap: pretty;
+  }
+  .theme-store :is(h1, h2, h3, h4) {
+    font-weight: 620;
+    font-stretch: 86%;
+    letter-spacing: -0.02em;
+    line-height: 1.04;
+  }
+  /* Anek has no italic: emphasis inside store headings stays upright and the same colour. */
+  .theme-store :is(h1, h2, h3, h4) em {
+    color: inherit;
+    font-style: normal;
+  }
+  .theme-store :focus-visible {
+    outline-color: var(--color-herb);
   }
   ::selection {
     background: var(--color-herb);
@@ -175,6 +242,13 @@
     text-transform: uppercase;
     color: var(--color-muted);
   }
+  /* In the store the small label above a heading reads as plain text, not a shouted tag. */
+  .theme-store .eyebrow {
+    font-size: 0.875rem;
+    font-weight: 500;
+    letter-spacing: 0;
+    text-transform: none;
+  }
   .container-page {
     width: 100%;
     max-width: 88rem;
@@ -182,12 +256,26 @@
     padding-inline: 1.25rem;
   }
   @media (min-width: 768px) {
-    .container-page {
+    /* In the store the small label above a heading reads as plain text, not a shouted tag. */
+  .theme-store .eyebrow {
+    font-size: 0.875rem;
+    font-weight: 500;
+    letter-spacing: 0;
+    text-transform: none;
+  }
+  .container-page {
       padding-inline: 2rem;
     }
   }
   @media (min-width: 1280px) {
-    .container-page {
+    /* In the store the small label above a heading reads as plain text, not a shouted tag. */
+  .theme-store .eyebrow {
+    font-size: 0.875rem;
+    font-weight: 500;
+    letter-spacing: 0;
+    text-transform: none;
+  }
+  .container-page {
       padding-inline: 3rem;
     }
   }

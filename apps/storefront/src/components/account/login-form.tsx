@@ -94,6 +94,11 @@ export function LoginForm({ audience = 'customer' }: { audience?: 'customer' | '
 
   return (
     <div>
+      {audience === 'customer' && returnTo.startsWith('/checkout') && (
+        <p role="status" className="bg-herb-soft text-herb-deep mb-5 rounded-[12px] px-4 py-3 text-[14.5px] leading-snug">
+          {t('cartIsKept')}
+        </p>
+      )}
       {audience === 'customer' && <GoogleButton returnTo={returnTo} />}
       <form onSubmit={onCredentials} noValidate className="flex flex-col gap-5">
         <Input label={t('email')} type="email" autoComplete="email" {...creds.register('email')} error={creds.formState.errors.email?.message} />

@@ -22,7 +22,7 @@ export function AboutValues({ photos }: { photos: ImageDTO[] }) {
   const t = useTranslations('components.about.aboutValues');
   return (
     <section className="relative isolate overflow-hidden">
-      <Image src="/images/about/about-2.png" alt="" fill sizes="100vw" className="-z-10 object-cover object-left opacity-70" />
+      <Image src="/images/about/about-2.webp" alt="" fill sizes="100vw" className="-z-10 object-cover object-left opacity-70" />
       <div aria-hidden className="absolute inset-0 -z-10 bg-ivory/75 lg:hidden" />
       <div className="container-page grid items-center gap-12 py-16 md:py-24 lg:grid-cols-[minmax(0,5fr)_minmax(0,7fr)]">
         <div className="max-w-[28rem]">
@@ -40,7 +40,7 @@ export function AboutValues({ photos }: { photos: ImageDTO[] }) {
             {DIAMONDS.slice(0, photos.length).map((d, i) => (
               <div
                 key={i}
-                className="absolute aspect-square rotate-45 overflow-hidden rounded-[18%] bg-cream shadow-[0_18px_36px_-18px_rgb(90_14_28/0.55)] ring-4 ring-paper md:ring-[6px]"
+                className="absolute aspect-square rotate-45 overflow-hidden rounded-[18%] bg-cream shadow-[0_18px_36px_-18px_rgb(18_53_36/0.55)] ring-4 ring-paper md:ring-[6px]"
                 style={{ left: `${d.left}%`, top: `${d.top}%`, width: `${d.s}%` }}
               >
                 {/* Counter-rotate and scale by √2 so the photo fills the diamond. */}

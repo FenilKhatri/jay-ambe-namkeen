@@ -1,7 +1,7 @@
 'use client';
 
 import { useTranslations } from 'next-intl';
-import { ArrowRight, Check } from 'lucide-react';
+import { Check } from 'lucide-react';
 import { useState, type FormEvent } from 'react';
 import { api, errorMessage } from '@/lib/api/client';
 import { cn } from '@/lib/cn';
@@ -35,7 +35,7 @@ export function NewsletterForm({ tone = 'light' }: { tone?: 'light' | 'dark' | '
         role="status"
         className={cn(
           'flex items-center gap-2 text-[15px]',
-          dark ? 'text-gold' : line ? 'text-[#35291F]' : 'text-success',
+          dark ? 'text-gold' : line ? 'text-ink' : 'text-success',
         )}
       >
         <Check className="size-4" />  {t('youReSubscribedWatchYour')}</p>
@@ -47,12 +47,12 @@ export function NewsletterForm({ tone = 'light' }: { tone?: 'light' | 'dark' | '
         className={cn(
           'flex overflow-hidden transition-colors',
           line
-            ? 'items-center gap-3 border-b border-[#35291F]/35 focus-within:border-[#650D1B]'
+            ? 'items-center gap-3 border-b border-ink/35 focus-within:border-herb'
             : 'rounded-full border',
           line
             ? ''
             : dark
-              ? 'bg-paper focus-within:ring-gold border-transparent shadow-[0_14px_30px_-18px_rgb(0_0_0/0.55)] focus-within:ring-2'
+              ? 'bg-paper focus-within:ring-gold border-transparent p-1 focus-within:ring-2'
               : 'border-line-strong/70 bg-paper focus-within:border-gold p-1.5',
         )}
       >
@@ -71,7 +71,7 @@ export function NewsletterForm({ tone = 'light' }: { tone?: 'light' | 'dark' | '
             line
               ? 'h-14 px-0 text-[16px] placeholder:text-[#958573]'
               : dark
-                ? 'h-[52px] w-full px-4 sm:h-[54px] sm:px-6'
+                ? 'h-11 w-full px-4'
                 : 'h-11 px-4',
           )}
         />
@@ -81,14 +81,14 @@ export function NewsletterForm({ tone = 'light' }: { tone?: 'light' | 'dark' | '
           className={cn(
             'inline-flex shrink-0 items-center gap-2 font-semibold transition-colors disabled:opacity-60',
             line
-              ? 'h-14 text-[11px] tracking-[0.22em] text-[#650D1B] uppercase hover:text-[#35291F]'
+              ? 'h-14 text-[11px] tracking-[0.22em] text-herb uppercase hover:text-ink'
               : dark
-                ? 'bg-gold text-ink h-[52px] px-5 text-[14px] hover:bg-[#efb653] sm:h-[54px] sm:px-7 sm:text-[15px]'
+                ? 'bg-gold text-ink h-11 px-5 text-[15px] hover:brightness-95'
                 : 'bg-herb text-paper hover:bg-herb-deep h-11 rounded-full px-5 text-[14px]',
             dark && 'rounded-full',
           )}
         >
-          {t('subscribe')} <ArrowRight className="size-4" />
+          {t('subscribe')}
         </button>
       </div>
       {error && (

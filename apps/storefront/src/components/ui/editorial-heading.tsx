@@ -55,7 +55,7 @@ export function EditorialHeading({
         {eyebrow && <EditorialEyebrow>{eyebrow}</EditorialEyebrow>}
         <h2
           id={id}
-          className="font-serif text-[2.5rem] leading-[1.08] tracking-[-0.04em] text-[#35291F] sm:text-5xl md:text-[3.6rem]"
+          className="font-serif text-[2.5rem] leading-[1.08] tracking-[-0.04em] text-ink sm:text-5xl md:text-[3.6rem]"
         >
           {title} {accent && <em className="font-normal text-[#92775A]">{accent}</em>}
         </h2>
@@ -73,7 +73,7 @@ export function EditorialLink({ href, children }: { href: string; children: Reac
   return (
     <Link
       href={href}
-      className="group inline-flex items-center gap-3 text-[11px] font-semibold tracking-[0.22em] text-[#35291F] uppercase transition-colors hover:text-[#650D1B]"
+      className="group inline-flex items-center gap-3 text-[11px] font-semibold tracking-[0.22em] text-ink uppercase transition-colors hover:text-herb"
     >
       <span
         aria-hidden

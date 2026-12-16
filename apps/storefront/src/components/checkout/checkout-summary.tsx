@@ -24,7 +24,7 @@ export function CheckoutSummary({
   const t = useTranslations('components.checkout.checkoutSummary');
   return (
     <aside className="lg:sticky lg:top-24 lg:self-start">
-      <div className="rounded-2xl border border-line bg-paper p-6 shadow-[0_30px_60px_-44px_rgb(60_40_10/0.5)] md:p-7">
+      <div className="rounded-2xl border border-line bg-paper p-6 shadow-[0_30px_60px_-44px_rgb(23_35_28/0.5)] md:p-7">
         <h2 className="mb-5 text-[1.7rem]">{t('yourOrder')}</h2>
         <ul className="mb-6 flex max-h-72 flex-col gap-4 overflow-y-auto pr-1">
           {cart.items.map((i) => (

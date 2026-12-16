@@ -69,15 +69,15 @@ interface StepperProps {
 
 export function QuantityStepper({ value, onChange, min = 1, max, label, busy, size = 'md', tone = 'outline', removeLabel, className }: StepperProps) {
   const t = useTranslations('components.ui.choice');
-  const h = { sm: 'h-9', md: 'h-11', lg: 'h-12' }[size];
-  const w = { sm: 'w-9', md: 'w-11', lg: 'w-12' }[size];
+  const h = { sm: 'h-10', md: 'h-11', lg: 'h-12' }[size];
+  const w = { sm: 'w-10', md: 'w-11', lg: 'w-12' }[size];
   const solid = tone === 'solid';
   return (
     <div role="group" aria-label={label} className={cn('inline-flex items-center justify-between overflow-hidden rounded-lg', solid ? 'bg-herb text-paper' : 'border border-line-strong bg-paper text-ink', h, className)}>
       <button type="button" onClick={() => onChange(value - 1)} disabled={busy || value <= min} aria-label={value - 1 < 1 && removeLabel ? removeLabel : t('decreaseQuantity')} className={cn('inline-flex h-full items-center justify-center transition-colors disabled:opacity-35', w, solid ? 'hover:bg-herb-deep' : 'hover:bg-cream')}>
         <Minus className="size-4" />
       </button>
-      <span className="min-w-8 flex-1 text-center text-[14px] font-semibold tabular-nums" aria-live="polite">
+      <span className="min-w-8 flex-1 text-center text-[15px] font-semibold tabular-nums" aria-live="polite">
         {busy ? <Spinner className="mx-auto size-4" /> : value}
       </span>
       <button type="button" onClick={() => onChange(value + 1)} disabled={busy || value >= max} aria-label={t('increaseQuantity')} className={cn('inline-flex h-full items-center justify-center transition-colors disabled:opacity-35', w, solid ? 'hover:bg-herb-deep' : 'hover:bg-cream')}>

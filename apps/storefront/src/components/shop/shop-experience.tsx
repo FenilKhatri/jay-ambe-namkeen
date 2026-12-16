@@ -12,10 +12,10 @@ import { Dialog } from '@/components/ui/dialog';
 import { EmptyState } from '@/components/ui/misc';
 import { Spinner } from '@/components/ui/spinner';
 import { cn } from '@/lib/cn';
-import { ShopCounter } from './shop-counter';
+import { ProductCard } from '@/components/product/product-card';
 import { ShopFilters } from './shop-filters';
-import { ShopMasthead } from './shop-masthead';
-import { ProductRow, ProductSpotlight, ProductTile } from './shop-product';
+import { ShopHeader } from './shop-header';
+import { ProductRow } from './shop-product';
 import { ShopToolbar } from './shop-toolbar';
 import { focusRing, selectedVariant, type ShopCategory, type ShopView } from './shop-utils';
 
@@ -53,14 +53,13 @@ export function ShopExperience({
   facets,
   categories,
   query,
-  freeDeliveryThreshold,
 }: {
   initial: CursorPage<ProductCardDTO>;
   facets: ProductFacets | null;
   categories: ShopCategory[];
   /** Current query string (already validated server-side). */
   query: Record<string, string>;
-  freeDeliveryThreshold: number;
+  freeDeliveryThreshold?: number;
 }) {
   const tl = useTranslations('components.shop.shopExperience');
   const router = useRouter();
@@ -162,18 +161,10 @@ export function ShopExperience({
 
   return (
     <>
-      <ShopMasthead>
-        <ShopCounter
-          ref={counter}
-          categories={categories}
-          active={shownQuery.category ?? ''}
-          onSelect={chooseCategory}
-          freeDeliveryThreshold={freeDeliveryThreshold}
-        />
-      </ShopMasthead>
+      <ShopHeader ref={counter} heading={heading} description={category?.description} categories={categories} active={shownQuery.category ?? ''} onSelect={chooseCategory} />
 
       {/* The toolbar sticks for as long as this wrapper is on screen. */}
-      <section ref={results} aria-label={tl('products')} className="scroll-mt-[73px] md:scroll-mt-[89px]">
+      <section ref={results} aria-label={tl('products')} className="mt-6 scroll-mt-16 md:scroll-mt-[72px]">
         <ShopToolbar
           search={search}
           setSearch={setSearch}
@@ -189,15 +180,10 @@ export function ShopExperience({
           onOpenSheet={() => setSheetOpen(true)}
         />
 
-        <div className="container-page pt-14 pb-8 md:pt-16">
-          <div className="mb-5 flex flex-wrap items-end justify-between gap-x-8 gap-y-1 md:mb-7">
-            <div>
-              <h2 className="text-herb-deep text-[1.7rem] leading-tight md:text-[2.25rem]">{heading}</h2>
-              {category?.description && <p className="text-ink-soft mt-2 max-w-xl text-[15px] leading-relaxed">{category.description}</p>}
-            </div>
-            <p className="text-muted pb-1 text-[14px] tabular-nums" aria-live="polite">
-              {tl('product', { length: items.length, value: cursor ? '+' : '', value2: items.length === 1 ? '' : 's' })}</p>
-          </div>
+        <div className="container-page pt-6 pb-8 md:pt-8">
+          <p className="text-muted mb-6 text-[15px] tabular-nums" aria-live="polite">
+            {tl('product', { length: items.length, value: cursor ? '+' : '', value2: items.length === 1 ? '' : 's' })}
+          </p>
 
           {chips.length > 0 && (
             <ul aria-label={tl('appliedFilters')} className="-mt-1 mb-6 flex flex-wrap items-center gap-2">
@@ -209,7 +195,7 @@ export function ShopExperience({
                       if (k === 'q') setSearch('');
                       update({ [k]: null });
                     }}
-                    className={cn('border-herb/30 bg-herb-soft text-herb hover:bg-herb hover:text-paper inline-flex h-9 items-center gap-2 rounded-full border pr-3 pl-3.5 text-[13px] font-medium transition-colors', focusRing)}
+                    className={cn('bg-herb-soft text-herb-deep hover:bg-herb hover:text-paper inline-flex h-9 items-center gap-2 rounded-full pr-3 pl-3.5 text-[14px] font-medium transition-colors', focusRing)}
                   >
                     {chipLabel(k, shownQuery[k] ?? '', categories)}
                     <X className="size-3.5" aria-label={tl('removeFilter')} />
@@ -217,7 +203,7 @@ export function ShopExperience({
                 </li>
               ))}
               <li>
-                <button type="button" onClick={clearAll} className={cn('text-herb h-9 px-2 text-[13px] font-semibold underline underline-offset-4', focusRing)}>
+                <button type="button" onClick={clearAll} className={cn('text-herb h-9 px-2 text-[14px] font-semibold underline underline-offset-4', focusRing)}>
                   {tl('clearAll')}</button>
               </li>
             </ul>
@@ -236,20 +222,17 @@ export function ShopExperience({
                 }
               />
             ) : view === 'list' ? (
-              <div className="border-herb-deep border-t-2">
+              <div className="border-ink border-t">
                 {items.map((p, i) => (
                   <ProductRow key={p.id} {...productProps(p)} priority={i < 3} />
                 ))}
               </div>
             ) : (
-              <div className="grid grid-cols-2 gap-x-3 gap-y-10 sm:gap-x-6 md:grid-cols-3 xl:grid-cols-4 xl:gap-x-7 xl:gap-y-14">
-                {items.map((p, i) =>
-                  i === 0 ? (
-                    <ProductSpotlight key={p.id} {...productProps(p)} priority />
-                  ) : (
-                    <ProductTile key={p.id} {...productProps(p)} priority={i < 3} />
-                  ),
-                )}
+              <div className="grid grid-cols-2 gap-x-4 gap-y-10 sm:gap-x-6 md:grid-cols-3 lg:grid-cols-4 xl:gap-y-12">
+                {items.map((p, i) => {
+                  const { selected, onPick } = productProps(p);
+                  return <ProductCard key={p.id} product={p} priority={i < 4} selectedId={selected?.id} onPick={onPick} />;
+                })}
               </div>
             )}
           </div>
@@ -260,7 +243,7 @@ export function ShopExperience({
               <Button variant="outline" size="sm" pill onClick={() => setLoadError(false)}>
                 {tl('couldnTLoadMoreRetry')}</Button>
             )}
-            {!cursor && items.length > 6 && <p className="text-muted font-serif text-lg">{tl('thatSEverythingOnThe')}</p>}
+            {!cursor && items.length > 6 && <p className="text-muted text-[15px]">{tl('thatSEverythingOnThe')}</p>}
           </div>
         </div>
       </section>

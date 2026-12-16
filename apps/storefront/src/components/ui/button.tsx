@@ -4,20 +4,21 @@ import { cn } from '@/lib/cn';
 import { Spinner } from './spinner';
 
 /**
- * Brand button system. Primary = deep olive (main actions), gold = high-emphasis commerce
- * actions on dark/photo backgrounds (Shop now, Buy now), outline/ghost for secondary.
+ * Brand button system. Primary = methi green (main actions), gold = haldi yellow for the
+ * high-emphasis commerce action on green (Shop now, Buy now), outline/ghost for secondary.
+ * Flat: no drop shadows, so colour alone carries the hierarchy.
  */
 export type ButtonVariant = 'primary' | 'gold' | 'secondary' | 'outline' | 'ghost' | 'danger' | 'link' | 'light';
 export type ButtonSize = 'xs' | 'sm' | 'md' | 'lg';
 
 const base =
-  'inline-flex items-center justify-center gap-2 font-semibold tracking-[0.01em] transition-[background-color,color,border-color,box-shadow,transform] duration-200 ease-out disabled:pointer-events-none disabled:opacity-50 select-none whitespace-nowrap active:translate-y-px focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-gold-deep';
+  'inline-flex items-center justify-center gap-2 font-semibold transition-[background-color,color,border-color,filter,transform] duration-150 ease-out disabled:pointer-events-none disabled:opacity-50 select-none whitespace-nowrap active:translate-y-px focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-herb';
 
 const variants: Record<ButtonVariant, string> = {
-  primary: 'bg-herb text-paper shadow-[0_8px_18px_-12px_rgb(42_54_24/0.9)] hover:bg-herb-deep',
-  gold: 'bg-gold text-herb-deep shadow-[0_10px_22px_-12px_rgb(168_121_42/0.9)] hover:bg-[#d9a84f]',
+  primary: 'bg-herb text-paper hover:bg-herb-deep',
+  gold: 'bg-gold text-ink hover:brightness-95',
   secondary: 'bg-ink text-paper hover:bg-ink-soft',
-  outline: 'border border-herb/70 text-herb hover:border-herb hover:bg-herb hover:text-paper',
+  outline: 'border border-line-strong text-ink hover:border-ink',
   ghost: 'text-ink-soft hover:bg-cream hover:text-ink',
   danger: 'bg-danger text-paper hover:bg-danger/90',
   link: 'h-auto! px-0! text-ink underline decoration-line-strong underline-offset-4 hover:decoration-gold-deep',
@@ -25,10 +26,10 @@ const variants: Record<ButtonVariant, string> = {
 };
 
 const sizes: Record<ButtonSize, string> = {
-  xs: 'h-8 px-3 text-[12px]',
-  sm: 'h-9 px-4 text-[13px]',
-  md: 'h-11 px-5 text-[14px]',
-  lg: 'h-13 px-7 text-[15px]',
+  xs: 'h-8 px-3 text-[13px]',
+  sm: 'h-10 px-4 text-[14px]',
+  md: 'h-11 px-5 text-[15px]',
+  lg: 'h-13 px-7 text-[16px]',
 };
 
 export function buttonClass(variant: ButtonVariant = 'primary', size: ButtonSize = 'md', className?: string, pill = false) {
@@ -76,14 +77,14 @@ export function IconButton({ label, tone = 'default', className, children, type 
   const tones = {
     default: 'text-ink hover:bg-cream',
     light: 'border border-paper/45 text-paper hover:bg-paper hover:text-herb-deep',
-    solid: 'bg-paper text-ink shadow-[0_2px_8px_-2px_rgb(60_40_10/0.25)] hover:bg-gold-soft',
+    solid: 'bg-paper text-ink ring-1 ring-line hover:bg-cream',
   };
   return (
     <button
       type={type}
       aria-label={label}
       title={label}
-      className={cn('relative inline-flex size-10 items-center justify-center rounded-full transition-colors duration-200 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-gold-deep disabled:opacity-40', tones[tone], className)}
+      className={cn('relative inline-flex size-10 items-center justify-center rounded-full transition-colors duration-200 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-herb disabled:opacity-40', tones[tone], className)}
       {...rest}
     >
       {children}

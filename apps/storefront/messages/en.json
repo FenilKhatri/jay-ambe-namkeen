@@ -305,16 +305,19 @@
             "home": "Home",
             "shop": "Shop",
             "bestSeller": "Best seller",
-            "featured": "Featured",
-            "review": "review",
             "friedFreshInSmallBatches": "Fried fresh in small batches",
             "sealedTheSameDay": "Sealed the same day",
             "payOnDelivery": "Pay on delivery",
-            "fromTheSameShelf": "From the same shelf",
-            "youMayAlso": "You may also"
+            "reviewCount": "{count, plural, one {# review} other {# reviews}}",
+            "youMayAlsoLike": "You may also like",
+            "viewAllSnacks": "View all snacks"
           },
           "productDetails": {
-            "readTheFullPolicy": "Read the full policy"
+            "readTheFullPolicy": "Read the full policy",
+            "description": "Description",
+            "ingredients": "Ingredients",
+            "storageAndShelfLife": "Storage and shelf life",
+            "returnsAndReplacements": "Returns and replacements"
           }
         }
       },
@@ -1073,7 +1076,8 @@
         "email": "Email",
         "password": "Password",
         "forgotYourPassword": "Forgot your password?",
-        "signIn": "Sign in"
+        "signIn": "Sign in",
+        "cartIsKept": "Your cart is saved. Sign in, or create an account, to place your order."
       },
       "orderActions": {
         "orderCancelled": "Order cancelled",
@@ -1274,7 +1278,11 @@
         "proceedToCheckout": "Proceed to checkout",
         "pleaseResolveTheHighlightedItems": "Please resolve the highlighted items before checking out.",
         "payOnDeliveryUpiQr": "Pay on delivery · UPI / QR or cash",
-        "startShopping": "Start shopping"
+        "startShopping": "Start shopping",
+        "couponsAfterSignIn": "Have a coupon? You can apply it after signing in.",
+        "signInToCheckOut": "Sign in to check out",
+        "newHere": "New here?",
+        "createAnAccount": "Create an account"
       },
       "checkoutSummary": {
         "yourOrder": "Your order",
@@ -1360,67 +1368,39 @@
       }
     },
     "home": {
-      "categoryArches": {
-        "shopByCategory": "Shop by category"
-      },
-      "heroBanners": {
+      "homeHero": {
         "featured": "Featured",
-        "carousel": "carousel"
+        "friedFresh": "Fried fresh in small batches",
+        "payByUpiOrCash": "Pay by UPI or cash on delivery",
+        "shopAllSnacks": "Shop all snacks",
+        "seeBestSellers": "See best sellers",
+        "previous": "Previous banner",
+        "next": "Next banner",
+        "slideOf": "{current} of {total}"
       },
-      "heroCarousel": {
-        "featured": "Featured"
+      "categoryStrip": {
+        "shopByCategory": "Shop by category",
+        "allSnacks": "All snacks",
+        "snackCount": "{count, plural, one {# snack} other {# snacks}}"
       },
-      "heroControls": {
-        "showSlideOf": "Show slide {value} of {count}",
-        "previousSlide": "Previous slide",
-        "nextSlide": "Next slide"
+      "productsSection": {
+        "viewAll": "View all snacks"
       },
-      "heroSlide": {
-        "of": "{value} of {count}"
+      "storySection": {
+        "title": "Small batches, made in Himmatnagar",
+        "readOurStory": "Read our story",
+        "photoAlt": "Brass bowls of fresh namkeen"
       },
-      "sections": {
-        "categories": {
-          "categories": "Categories",
-          "carousel": "carousel"
-        },
-        "categoryArch": {
-          "explore": "Explore"
-        },
-        "categoryControls": {
-          "previousCategory": "Previous category",
-          "show": "Show {name}",
-          "nextCategory": "Next category"
-        },
-        "cta": {
-          "aLittleSomethingSpecial": "A little something special"
-        },
-        "howItWorks": {
-          "theProcess": "The process",
-          "fromBrowsingToYourDoorstep": "From browsing to your doorstep, ordering takes just a few steps.",
-          "browseProducts": "Browse products"
-        },
-        "products": {
-          "viewAllProducts": "View all products"
-        },
-        "reviewLetter": {
-          "outOf5Stars": "{rating} out of 5 stars",
-          "verifiedPurchase": "Verified purchase",
-          "customer": "Customer"
-        },
-        "reviews": {
-          "previousReview": "Previous review",
-          "nextReview": "Next review",
-          "of": "{value} of {total}"
-        },
-        "story": {
-          "brassBowlOfNamkeenBefore": "Brass bowl of namkeen before a sandstone temple",
-          "ourStory": "Our Story",
-          "aLegacyOfTasteA": "A Legacy of Taste,<br0></br0>A Promise of <em1>Quality</em1>",
-          "knowMore": "Know More"
-        },
-        "whyChooseUs": {
-          "whyChooseUs": "Why choose us"
-        }
+      "reviewsSection": {
+        "whatCustomersSay": "What customers say",
+        "ratedOutOf5": "Rated {rating} out of 5",
+        "verifiedBuyer": "Verified buyer"
+      },
+      "deliveryBand": {
+        "title": "Delivered by our own team",
+        "freeOver": "Free delivery over {threshold}, otherwise {charge}",
+        "alwaysFree": "Free delivery on every order",
+        "payment": "Pay by UPI or cash when it arrives"
       }
     },
     "layout": {
@@ -1428,22 +1408,9 @@
         "freeDeliveryOnOrdersAbove": "Free Delivery on Orders Above {paise}",
         "freeDeliveryOnEveryOrder": "Free Delivery on Every Order",
         "authenticGujaratiTaste": "Authentic Gujarati Taste",
-        "callWhatsapp91": "Call / WhatsApp: +91"
-      },
-      "footerBrand": {
-        "facebook": "Facebook",
-        "instagram": "Instagram",
-        "youtube": "YouTube",
-        "followOurJourney": "FOLLOW OUR JOURNEY",
-        "socialMedia": "Social media"
-      },
-      "footerContact": {
-        "letSConnect": "Let's Connect",
-        "haveAQuestionWeD": "Have a question? We'd love to hear from you.",
-        "callUs": "Call us",
-        "whatsapp": "WhatsApp",
-        "email": "Email",
-        "location": "Location"
+        "callWhatsapp91": "Call / WhatsApp: +91",
+        "freeDeliveryOver": "Free delivery on orders over {paise}",
+        "callOrWhatsapp": "Call or WhatsApp {phone}"
       },
       "headerActions": {
         "searchProducts": "Search products",
@@ -1453,12 +1420,14 @@
         "yourAccount": "Your account",
         "signIn": "Sign in",
         "cart": "Cart{value}",
-        "itemsInCart": "items in cart"
+        "itemsInCart": "items in cart",
+        "searchSnacks": "Search snacks"
       },
       "headerNav": {
         "primary": "Primary",
         "shop": "Shop",
-        "categories": "Categories"
+        "categories": "Categories",
+        "allCategories": "All categories"
       },
       "header": {
         "openMenu": "Open menu"
@@ -1485,20 +1454,6 @@
         "emailAddress": "Email address",
         "enterYourEmailAddress": "Enter your email address",
         "subscribe": "Subscribe"
-      },
-      "newsletterSection": {
-        "stayConnected": "Stay connected",
-        "aLittleInspirationDelivered": "A little inspiration, delivered.",
-        "aNoteFromUs": "A NOTE FROM US",
-        "beautifulThingsDeserveToBe": "Beautiful things deserve to be shared.",
-        "theArtOfEverydayLiving": "THE ART OF EVERYDAY LIVING",
-        "aLittleMoreInspiration": "A little more<br0></br0><em1>inspiration.</em1>",
-        "getTheLatestCollectionsThoughtful": "Get the latest collections, thoughtful updates and special offers delivered straight to your inbox.",
-        "somethingLovelyIsOnIts": "SOMETHING LOVELY IS ON ITS WAY",
-        "theNewsletter": "THE NEWSLETTER",
-        "stayInTheKnow": "Stay in the know.",
-        "freshUpdatesExclusiveOffersAnd": "Fresh updates, exclusive offers and a little something special.",
-        "thoughtfulUpdatesOnlyNoUnnecessary": "Thoughtful updates only. No unnecessary clutter in your inbox."
       },
       "pageHero": {
         "breadcrumb": "Breadcrumb",
@@ -1534,26 +1489,24 @@
         "chatWithUsOnWhatsapp": "Chat with us on WhatsApp"
       },
       "siteFooter": {
-        "moreThanJustAStore": "MORE THAN JUST A STORE",
-        "rootedInTraditionMadeFor": "Rooted in tradition,<br0></br0><em1>made for today.</em1>",
-        "discoverThoughtfulCreationsTimelessTraditions": "Discover thoughtful creations, timeless traditions and beautiful details that make everyday moments more meaningful.",
-        "explore": "Explore",
-        "home": "Home",
-        "shopAll": "Shop All",
-        "categories": "Categories",
-        "ourStory": "Our Story",
+        "ourStory": "Our story",
         "contact": "Contact",
-        "information": "Information",
-        "privacyPolicy": "Privacy Policy",
-        "termsConditions": "Terms & Conditions",
-        "returnPolicy": "Return Policy",
-        "shippingPolicy": "Shipping Policy",
-        "trackAnOrder": "Track an Order",
+        "privacyPolicy": "Privacy policy",
+        "termsConditions": "Terms and conditions",
+        "returnPolicy": "Return policy",
+        "shippingPolicy": "Shipping policy",
+        "trackAnOrder": "Track an order",
         "allRightsReserved": "© {value} {storeName}. All rights reserved.",
-        "madeWith": "Made with",
-        "inGujarat": "in Gujarat",
-        "backToTop": "Back to top",
-        "love": "love"
+        "newsletterTitle": "New batches and offers, by email",
+        "newsletterNote": "One email when something new is ready. Unsubscribe any time.",
+        "shop": "Shop",
+        "allSnacks": "All snacks",
+        "help": "Help",
+        "talkToUs": "Talk to us",
+        "whatsappUs": "Message us on WhatsApp",
+        "socialMedia": "Social media",
+        "legal": "Legal",
+        "madeInHimmatnagar": "Made in Himmatnagar, Gujarat"
       }
     },
     "notifications": {
@@ -1638,35 +1591,40 @@
         "regularPrice": "Regular price",
         "currentlySoldOut": "Currently sold out",
         "inCart": "{label} in cart",
-        "addToCart": "Add to Cart"
+        "addToCart": "Add to Cart",
+        "add": "Add",
+        "addLabelToCart": "Add {label} to cart"
       },
       "productCardMedia": {
         "soldOut": "Sold out",
-        "bestSeller": "Best Seller",
+        "bestSeller": "Best seller",
         "off": "{saving}% off"
       },
       "productCard": {
         "review": "({compactCount} review{value})",
         "packSizeFor": "Pack size for {name}",
-        "onlyLeft": "Only {availableQuantity} left"
+        "onlyLeft": "Only {availableQuantity} left",
+        "outOf5": "out of 5, from {count} reviews"
       },
       "purchasePanel": {
         "thisProductIsCurrentlyUnavailable": "This product is currently unavailable.",
         "linkCopied": "Link copied",
-        "inclusiveOfAllTaxesPer": "Inclusive of all taxes · per {packLabel} pack",
         "chooseAPackSize": "Choose a pack size",
         "soldOut": "Sold out",
-        "outOfStockCheckBack": "Out of stock — check back soon.",
+        "outOfStockCheckBack": "Out of stock. Check back soon.",
         "onlyPacksLeft": "Only {availableQuantity} packs left",
         "inStockPackedFresh": "In stock, packed fresh",
-        "inYourCart": "In your cart",
-        "buyNow": "Buy Now",
+        "buyNow": "Buy now",
         "quantity": "Quantity",
-        "addToCart": "Add to Cart{value}",
-        "freeDeliveryOnOrdersOf": "<strong0>Free delivery</strong0> on orders of {paise} or more. Below that, a {paise2} delivery charge applies.",
-        "freeDeliveryOnEveryOrder": "Free delivery on every order.",
-        "payByUpiQrOr": "{estimatedDeliveryText}. Pay by UPI/QR or cash on delivery.",
-        "shareThisProduct": "Share this product"
+        "shareThisProduct": "Share this product",
+        "regularPrice": "Regular price",
+        "youSave": "You save {amount}",
+        "perPackInclTaxes": "Price for one {packLabel} pack, including taxes",
+        "addToCartTotal": "Add to cart, {total}",
+        "addToCartShort": "Add to cart",
+        "viewCartAndCheckout": "View cart and check out",
+        "checkDelivery": "Check delivery",
+        "deliverySummary": "{estimate}. Free delivery over {threshold}, otherwise {charge}."
       },
       "reportProduct": {
         "thanksForLettingUsKnow": "Thanks for letting us know",
@@ -1711,19 +1669,18 @@
       "wishlistButton": {
         "removeFromWishlist": "Remove {label} from wishlist",
         "saveToWishlist": "Save {label} to wishlist"
+      },
+      "deliveryCheck": {
+        "pincode": "Pincode",
+        "enterPincode": "Enter your pincode",
+        "check": "Check",
+        "enterSixDigits": "Enter a 6-digit pincode.",
+        "couldNotCheck": "Could not check right now. Try again, or message us on WhatsApp.",
+        "weDeliverTo": "Yes, we deliver to {place}.",
+        "notYet": "We don’t deliver to {pincode} yet. Message us on WhatsApp and we’ll see what we can do."
       }
     },
     "shop": {
-      "shopCounter": {
-        "freeDeliveryAbove": "Free delivery above {paise}",
-        "freeDelivery": "Free delivery",
-        "payOnDelivery": "Pay on delivery",
-        "friedFreshInSmallBatches": "Fried fresh in small batches",
-        "categories": "Categories",
-        "all": "All",
-        "allSnacks": "All snacks",
-        "everyFamily": "Every family"
-      },
       "shopExperience": {
         "products": "Products",
         "product": "{length}{value} product{value2}",
@@ -1758,13 +1715,6 @@
         "availability": "Availability",
         "inStockOnly": "In stock only"
       },
-      "shopMasthead": {
-        "breadcrumb": "Breadcrumb",
-        "home": "Home",
-        "shop": "Shop",
-        "theFarsanCounter": "The farsan counter",
-        "wafersSlicedThinBhakharwadiRolled": "Wafers sliced thin, bhakharwadi rolled by hand, namkeen tempered the way it should be — every pack fried in small batches and sealed the same day."
-      },
       "shopProduct": {
         "soldOut": "Sold out",
         "bestSeller": "Best seller",
@@ -1788,6 +1738,13 @@
         "chooseView": "Choose view",
         "sort": "Sort:",
         "switchCategory": "Switch category",
+        "allSnacks": "All snacks"
+      },
+      "shopHeader": {
+        "breadcrumb": "Breadcrumb",
+        "home": "Home",
+        "shop": "Shop",
+        "categories": "Categories",
         "allSnacks": "All snacks"
       }
     },
@@ -2063,7 +2020,9 @@
     "failed": "Failed",
     "visible": "Visible",
     "customer": "Customer",
-    "inProgress": "In progress"
+    "inProgress": "In progress",
+    "contact": "Contact",
+    "ourStory": "Our story"
   },
   "admin": {
     "columns": {

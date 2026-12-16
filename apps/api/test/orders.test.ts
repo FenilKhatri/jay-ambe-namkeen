@@ -4,7 +4,7 @@ import { afterAll, beforeAll, describe, expect, it } from 'vitest';
 import { Product } from '../src/models/catalog';
 import { Order } from '../src/models/commerce';
 import { AuditLog, Notification } from '../src/models/engagement';
-import { ADDRESS, adminClient, createProduct, createServiceArea, customerClient, placeOrder, setupApp, teardownApp } from './helpers';
+import { ADDRESS, adminClient, Client, createProduct, createServiceArea, customerClient, placeOrder, setupApp, teardownApp } from './helpers';
 
 let app: Express;
 beforeAll(async () => {
@@ -33,6 +33,34 @@ describe('cart', () => {
     const res = await client.post('/api/account/cart/items', { productId, variantId, quantity: 5 });
     expect(res.body.items[0].quantity).toBe(2);
     expect((await client.put(`/api/account/cart/items/${variantId}`, { quantity: 3 })).status).toBe(400);
+  });
+});
+
+describe('guest cart preview', () => {
+  it('prices a browser cart with live prices and delivery, without saving anything', async () => {
+    const guest = await new Client(app).init();
+    const p = await createProduct({ price: 12000, salePrice: 9000, stock: 5 });
+    const res = await guest.post('/api/cart/preview', { items: [{ productId: p.productId, variantId: p.variantId, quantity: 1 }] });
+    expect(res.status).toBe(200);
+    expect(res.body.items[0].unitPrice).toBe(9000);
+    expect(res.body.pricing.deliveryCharge).toBe(2000);
+    expect(res.body.coupon).toBeNull();
+  });
+
+  it('merges repeated packs and flags quantities above stock', async () => {
+    const guest = await new Client(app).init();
+    const p = await createProduct({ stock: 2 });
+    const line = { productId: p.productId, variantId: p.variantId, quantity: 2 };
+    const res = await guest.post('/api/cart/preview', { items: [line, line] });
+    expect(res.body.items).toHaveLength(1);
+    expect(res.body.items[0].quantity).toBe(4);
+    expect(res.body.items[0].issue).toBe('insufficient_stock');
+    expect(res.body.canCheckout).toBe(false);
+  });
+
+  it('rejects malformed items', async () => {
+    const guest = await new Client(app).init();
+    expect((await guest.post('/api/cart/preview', { items: [{ productId: 'nope', variantId: 'nope', quantity: 1 }] })).status).toBe(400);
   });
 });
 

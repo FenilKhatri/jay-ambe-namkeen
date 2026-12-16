@@ -10,6 +10,7 @@ import { Switch } from '@/components/ui/choice';
 import { Dropdown } from '@/components/ui/dropdown';
 import { cn } from '@/lib/cn';
 import { ShopFilters } from './shop-filters';
+import { CategoryChip } from './shop-header';
 import { focusRing, type ShopCategory, type ShopView } from './shop-utils';
 import styles from './shop.module.css';
 
@@ -78,7 +79,7 @@ export function ShopToolbar({
   );
 
   return (
-    <div ref={bar} className="border-line bg-ivory/95 sticky top-[73px] z-30 border-b backdrop-blur-md md:top-[89px]">
+    <div ref={bar} className="border-line bg-paper/95 sticky top-16 z-30 border-y backdrop-blur-md md:top-[72px]">
       {pending && (
         <span aria-hidden className="absolute inset-x-0 top-0 h-0.5 overflow-hidden">
           <span className={cn(styles.progress, 'bg-herb block h-full w-1/4')} />
@@ -86,8 +87,8 @@ export function ShopToolbar({
       )}
 
       <div className="container-page flex h-16 items-center gap-2 md:gap-3">
-        <label className="border-line-strong bg-paper focus-within:border-herb focus-within:ring-gold/40 flex h-11 min-w-0 flex-1 items-center gap-2.5 rounded-full border px-4 focus-within:ring-3 lg:max-w-[22rem]">
-          <Search className="text-herb size-[18px] shrink-0" strokeWidth={1.7} aria-hidden />
+        <label className="border-line bg-cream focus-within:border-herb focus-within:bg-paper flex h-11 min-w-0 flex-1 items-center gap-2.5 rounded-full border px-4 lg:max-w-[22rem]">
+          <Search className="text-muted size-[18px] shrink-0" strokeWidth={1.8} aria-hidden />
           <span className="sr-only">{t('searchProducts')}</span>
           <input
             type="search"
@@ -107,7 +108,7 @@ export function ShopToolbar({
           type="button"
           onClick={onOpenSheet}
           aria-label={filterCount ? t('sortAndFilterApplied', { filterCount }) : t('sortAndFilter')}
-          className={cn('border-line-strong bg-paper text-herb inline-flex h-11 min-w-11 shrink-0 items-center justify-center gap-1.5 rounded-full border px-3 lg:hidden', focusRing)}
+          className={cn('border-line-strong bg-paper text-ink inline-flex h-11 min-w-11 shrink-0 items-center justify-center gap-1.5 rounded-full border px-3 lg:hidden', focusRing)}
         >
           <SlidersHorizontal className="size-[18px]" aria-hidden />
           {badge}
@@ -127,8 +128,8 @@ export function ShopToolbar({
           aria-expanded={drawer}
           aria-controls="shop-filter-drawer"
           className={cn(
-            'hidden h-11 items-center gap-2 rounded-full border px-5 text-[14px] font-semibold transition-colors lg:inline-flex',
-            drawer ? 'border-herb bg-herb text-paper' : 'border-line-strong bg-paper text-herb hover:border-herb',
+            'hidden h-11 items-center gap-2 rounded-full border px-5 text-[15px] font-semibold transition-colors lg:inline-flex',
+            drawer ? 'border-herb bg-herb text-paper' : 'border-line-strong bg-paper text-ink hover:border-ink',
             focusRing,
           )}
         >
@@ -141,7 +142,7 @@ export function ShopToolbar({
         </div>
 
         <div className="flex shrink-0 items-center gap-3 lg:ml-auto">
-          <div role="group" aria-label={t('chooseView')} className="border-line-strong bg-paper flex h-11 items-center rounded-full border p-1">
+          <div role="group" aria-label={t('chooseView')} className="border-line bg-cream flex h-11 items-center rounded-full border p-1">
             {VIEWS.map(({ value, label, Icon }) => (
               <button
                 key={value}
@@ -150,8 +151,8 @@ export function ShopToolbar({
                 aria-pressed={view === value}
                 aria-label={L(label)}
                 className={cn(
-                  'inline-flex h-full items-center gap-2 rounded-full px-2.5 text-[13px] font-semibold transition-colors xl:px-3.5',
-                  view === value ? 'bg-herb-soft text-herb' : 'text-muted hover:text-herb',
+                  'inline-flex h-full items-center gap-2 rounded-full px-2.5 text-[14px] font-semibold transition-colors xl:px-3.5',
+                  view === value ? 'bg-paper text-ink shadow-[0_1px_2px_rgb(23_35_28/0.12)]' : 'text-muted hover:text-ink',
                   focusRing,
                 )}
               >
@@ -176,7 +177,7 @@ export function ShopToolbar({
       </div>
 
       {drawer && (
-        <div id="shop-filter-drawer" role="region" aria-label={t('filters')} className="border-line bg-paper absolute inset-x-0 top-full hidden border-y shadow-[0_30px_40px_-28px_rgb(60_8_18/0.45)] lg:block">
+        <div id="shop-filter-drawer" role="region" aria-label={t('filters')} className="border-line bg-paper shadow-pop absolute inset-x-0 top-full hidden border-b lg:block">
           <div className="container-page max-h-[60vh] overflow-y-auto py-7">
             <ShopFilters layout="columns" query={query} facets={facets} update={update} />
           </div>
@@ -187,29 +188,18 @@ export function ShopToolbar({
         aria-label={t('switchCategory')}
         inert={!categoriesVisible}
         className={cn(
-          'border-herb-deep bg-herb-deep absolute inset-x-0 top-full border-t transition-[opacity,translate,visibility] duration-200 motion-reduce:transition-none',
+          'border-line bg-paper/95 absolute inset-x-0 top-full border-b backdrop-blur-md transition-[opacity,translate,visibility] duration-200 motion-reduce:transition-none',
           categoriesVisible ? 'visible translate-y-0 opacity-100' : 'invisible -translate-y-2 opacity-0',
         )}
       >
-        <ul className="container-page no-scrollbar flex gap-1 overflow-x-auto py-1.5">
-          {[{ slug: '', name: t('allSnacks') }, ...categories].map((c) => {
-            const active = (query.category ?? '') === c.slug;
-            return (
-              <li key={c.slug || 'all'} className="shrink-0">
-                <button
-                  type="button"
-                  onClick={() => onCategory(c.slug)}
-                  aria-pressed={active}
-                  className={cn(
-                    'focus-visible:outline-gold h-8 rounded-full px-3.5 text-[13.5px] transition-colors focus-visible:outline-2',
-                    active ? 'bg-gold text-herb-deep font-semibold' : 'text-paper/85 hover:text-gold',
-                  )}
-                >
-                  {c.name}
-                </button>
-              </li>
-            );
-          })}
+        <ul className="container-page no-scrollbar flex gap-1.5 overflow-x-auto py-2">
+          {[{ slug: '', name: t('allSnacks') }, ...categories].map((c) => (
+            <li key={c.slug || 'all'} className="shrink-0">
+              <CategoryChip tone="compact" active={(query.category ?? '') === c.slug} onClick={() => onCategory(c.slug)}>
+                {c.name}
+              </CategoryChip>
+            </li>
+          ))}
         </ul>
       </nav>
     </div>

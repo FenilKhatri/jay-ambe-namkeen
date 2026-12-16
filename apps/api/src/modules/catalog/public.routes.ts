@@ -1,8 +1,10 @@
 import { Router, type Response } from 'express';
 import { z } from 'zod';
-import { paginationQuerySchema, pincodeSchema, productListQuerySchema, slugSchema } from '@jan/shared';
+import { guestCartPreviewSchema, paginationQuerySchema, pincodeSchema, productListQuerySchema, slugSchema } from '@jan/shared';
 import { notFound } from '../../lib/errors';
-import { parseQuery, parseWith } from '../../lib/http';
+import { parseBody, parseQuery, parseWith } from '../../lib/http';
+import { writeLimiter } from '../../middleware/rate-limit';
+import { buildGuestCartDTO } from '../cart/cart.service';
 import { ServiceArea } from '../../models/commerce';
 import { getHome } from '../content/home.service';
 import { listProductReviews, getReviewSummary } from '../reviews/review.service';
@@ -76,4 +78,11 @@ publicRouter.get('/storefront/service-areas/check', async (req, res) => {
   const { pincode } = parseQuery(req, z.object({ pincode: pincodeSchema }));
   const areas = await ServiceArea.find({ pincode, isActive: true }).select('locality city').lean();
   res.json({ serviceable: areas.length > 0, localities: areas.map((a) => a.locality) });
+});
+
+/** Prices the cart a guest keeps in their browser. Read-only: nothing is saved until they sign in. */
+publicRouter.post('/cart/preview', writeLimiter, async (req, res) => {
+  const { items } = parseBody(req, guestCartPreviewSchema);
+  res.set('Cache-Control', 'no-store');
+  res.json(await buildGuestCartDTO(items));
 });

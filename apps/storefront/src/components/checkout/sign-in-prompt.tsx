@@ -15,7 +15,20 @@ import { useSession } from '@/providers/session-provider';
  * Client-side gate for customer pages. It only improves UX — every request behind it is
  * independently authenticated and authorised by the API.
  */
-export function CustomerOnly({ children, returnTo, title = 'Sign in to continue', description }: { children: ReactNode; returnTo?: string; title?: string; description?: string }) {
+export function CustomerOnly({
+  children,
+  returnTo,
+  title = 'Sign in to continue',
+  description,
+  allowGuests = false,
+}: {
+  children: ReactNode;
+  returnTo?: string;
+  title?: string;
+  description?: string;
+  /** The cart works without an account; only staff accounts are turned away. */
+  allowGuests?: boolean;
+}) {
   const L = useLabel();
   const t = useTranslations('components.checkout.signInPrompt');
   const { user, status } = useSession();
@@ -29,6 +42,7 @@ export function CustomerOnly({ children, returnTo, title = 'Sign in to continue'
       </div>
     );
   }
+  if (!user && allowGuests) return <>{children}</>;
   if (!user) {
     return (
       <EmptyState
